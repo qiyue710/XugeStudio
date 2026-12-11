@@ -1,0 +1,561 @@
+{
+ "format": "xuge-studio",
+ "schema": 2,
+ "name": "机械结构 · 入门工程",
+ "fps": 24,
+ "width": 1920,
+ "height": 1080,
+ "style": "午夜青",
+ "assets": {
+  "assets/dde65353b958a1ba2f13.glb": {
+   "name": "coupling.glb",
+   "kind": "model"
+  }
+ },
+ "tracks": {
+  "audio": [],
+  "captions": []
+ },
+ "captionStyle": {
+  "enabled": true,
+  "size": 44,
+  "position": "bottom",
+  "box": true
+ },
+ "shots": [
+  {
+   "id": "062d8f5965f5",
+   "name": "分件与轴线",
+   "duration": 3,
+   "style": "午夜青",
+   "background": {
+    "type": "bgLegacy",
+    "props": {
+     "kind": "渐变",
+     "vignette": 0,
+     "grain": 0
+    },
+    "z": 1000000
+   },
+   "camera": {
+    "x": 0,
+    "y": 0,
+    "zoom": 1,
+    "keys": {
+     "x": [
+      [
+       0,
+       0,
+       "smooth"
+      ],
+      [
+       3,
+       19.2
+      ]
+     ],
+     "y": [
+      [
+       0,
+       0,
+       "smooth"
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     "zoom": [
+      [
+       0,
+       1,
+       "smooth"
+      ],
+      [
+       3,
+       1.04
+      ]
+     ]
+    },
+    "rot": 0,
+    "focus": 0,
+    "dof": 0,
+    "shake": 0
+   },
+   "transition": {
+    "type": "cut",
+    "duration": 0.5,
+    "ease": "smooth"
+   },
+   "layers": [
+    {
+     "id": "48b5b282be1d",
+     "type": "particles",
+     "name": "微尘光场",
+     "x": 960,
+     "y": 540,
+     "w": 1920,
+     "h": 1080,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 0.33,
+     "z": 3,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "count": 92,
+      "speed": 0.25,
+      "angle": -30,
+      "seed": 7,
+      "streak": 0.6,
+      "size": 1,
+      "color": "主题主色",
+      "glow": 0.24,
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      }
+     ],
+     "keys": {},
+     "fx": {}
+    },
+    {
+     "id": "f8c0125e0bc7",
+     "type": "plate3d",
+     "name": "密封接头",
+     "x": 1272,
+     "y": 529.1999999999999,
+     "w": 1278,
+     "h": 960,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "dir": "cache/51b0a7aa683d9ccd9b0575c6e44adbd75108ccc8c4e181c3f91147eb448634ed",
+      "frames": 72,
+      "fps": 24,
+      "model": null,
+      "fit": "contain"
+     },
+     "anim": [],
+     "keys": {},
+     "fx": {}
+    },
+    {
+     "id": "0056b9ae9afd",
+     "type": "text",
+     "name": "结构解剖",
+     "x": 381.59999999999997,
+     "y": 246,
+     "w": 576,
+     "h": 86.39999999999999,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "结构解剖",
+      "size": 33.6,
+      "weight": 700,
+      "family": "sans",
+      "color": "主题主色",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": true,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "737ed406fd45",
+     "type": "text",
+     "name": "密封接头",
+     "x": 450,
+     "y": 404.4,
+     "w": 726,
+     "h": 174,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 3,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "密封接头",
+      "size": 130.79999999999998,
+      "weight": 700,
+      "family": "sans",
+      "color": "象牙白",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {}
+    },
+    {
+     "id": "90263b549f2b",
+     "type": "text",
+     "name": "同一根轴线上的四个部件，",
+     "x": 427.2,
+     "y": 592.8,
+     "w": 669.6,
+     "h": 154.79999999999998,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 3,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "同一根轴线上的四个部件，\n拆开后看见密封环的位置。",
+      "size": 39.6,
+      "weight": 400,
+      "family": "sans",
+      "color": "灰蓝",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      }
+     ],
+     "keys": {},
+     "fx": {}
+    },
+    {
+     "id": "0b97eae9a369",
+     "type": "text",
+     "name": "座体   /   密封环   /   隔圈 ",
+     "x": 540,
+     "y": 945.5999999999999,
+     "w": 900,
+     "h": 78,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "座体   /   密封环   /   隔圈   /   压套",
+      "size": 28.799999999999997,
+      "weight": 400,
+      "family": "sans",
+      "color": "主题辅色",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "049c4a3a40ec",
+   "name": "关系与流动",
+   "duration": 4,
+   "style": "深海蓝（旧版）",
+   "background": {
+    "type": "bgLegacy",
+    "props": {
+     "kind": "精密网格",
+     "vignette": 0,
+     "grain": 0
+    },
+    "z": 1000000
+   },
+   "camera": {
+    "x": 0,
+    "y": 0,
+    "zoom": 1,
+    "keys": {
+     "x": [
+      [
+       0,
+       0,
+       "smooth"
+      ],
+      [
+       4,
+       0
+      ]
+     ],
+     "y": [
+      [
+       0,
+       0,
+       "smooth"
+      ],
+      [
+       4,
+       0
+      ]
+     ],
+     "zoom": [
+      [
+       0,
+       1,
+       "smooth"
+      ],
+      [
+       4,
+       1.06
+      ]
+     ]
+    },
+    "rot": 0,
+    "focus": 0,
+    "dof": 0,
+    "shake": 0
+   },
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.5,
+    "ease": "smooth"
+   },
+   "layers": [
+    {
+     "id": "9fa2816e7ff0",
+     "type": "graph",
+     "name": "分拣路径",
+     "x": 984,
+     "y": 612,
+     "w": 1692,
+     "h": 630,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "nodes": [
+       [
+        "a",
+        "来件"
+       ],
+       [
+        "b",
+        "读取标签"
+       ],
+       [
+        "c",
+        "东线"
+       ],
+       [
+        "d",
+        "西线"
+       ]
+      ],
+      "edges": [
+       [
+        "a",
+        "b",
+        1
+       ],
+       [
+        "b",
+        "c",
+        2
+       ],
+       [
+        "b",
+        "d",
+        2
+       ]
+      ],
+      "layout": "横向",
+      "radius": 1,
+      "color": "主题主色",
+      "glow": 0.24,
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      }
+     ],
+     "keys": {},
+     "fx": {}
+    },
+    {
+     "id": "eee7563148ec",
+     "type": "text",
+     "name": "一个节点，两个去向。",
+     "x": 900,
+     "y": 198,
+     "w": 1584,
+     "h": 162,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "一个节点，两个去向。",
+      "size": 93.6,
+      "weight": 700,
+      "family": "sans",
+      "color": "象牙白",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      }
+     ],
+     "keys": {},
+     "fx": {}
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "meta": {
+  "migratedFrom": "schema1",
+  "migratedAt": "2026-12-06T13:18:43.561Z",
+  "plateDevices": {
+   "a58718e16565b217d6e10b7a475a8fd18f30884793faa559616f66c33c60bfc0": [
+    "CPU"
+   ]
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+  "version": "1.0.1-rc.1",
+  "engine_sha256": "e79a94d66bf484b6bfa4be385258450fad134352fa5e048a4e397a1ffbe00d06",
+  "project": "等车的长间隔",
+  "project_sha256": "f88f0ca0087fd5c0392c9dbb41312d488b9b7bcc2727cd46ad699d76209d9a3f",
+  "format": [
+    1920,
+    1080,
+    24
+  ],
+  "frames": 264,
+  "seconds": 11.0,
+  "elapsed_seconds": 4.219,
+  "created": "2026-12-01T11:35:03.660628+08:00",
+  "audio": false,
+  "bakes": [],
+  "shots": [
+    {
+      "shot": "两段时间",
+      "frames": 132,
+      "composite_seconds": 2.281
+    },
+    {
+      "shot": "长间隔占比",
+      "frames": 132,
+      "composite_seconds": 1.854
+    }
+  ],
+  "video_sha256": "696c434909bdf8ce2bab2123f4a46b193f914aaf8fb9cfcb99f4b299cc83e4e7"
+}

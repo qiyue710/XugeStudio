@@ -1,0 +1,93 @@
+{
+ "id": "title-left",
+ "name": "开场标题（左对齐）",
+ "category": "标题与字幕",
+ "desc": "栏目标签 + 引导短线 + 大标题 + 副标题，依次出现。占满整个画面左侧。",
+ "asGroup": false,
+ "layers": [
+  {
+   "id": "kicker",
+   "type": "text",
+   "x": 560,
+   "y": 330,
+   "w": 800,
+   "h": 50,
+   "props": {
+    "text": "栏目 / 主题",
+    "size": 28,
+    "weight": 700,
+    "color": "accent",
+    "align": "left",
+    "letterSpacing": 0.08
+   },
+   "anim": [
+    {
+     "preset": "fadeIn",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "type": "rect",
+   "x": 200,
+   "y": 372,
+   "w": 80,
+   "h": 6,
+   "props": {
+    "radius": 3,
+    "fill": "accent"
+   },
+   "anim": [
+    {
+     "preset": "wipeIn",
+     "at": 0.35,
+     "dur": 0.5
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "text",
+   "x": 560,
+   "y": 470,
+   "w": 800,
+   "h": 170,
+   "props": {
+    "text": "一句话说清**核心问题**",
+    "size": 90,
+    "weight": 900,
+    "color": "text",
+    "align": "left"
+   },
+   "anim": [
+    {
+     "preset": "drawOn",
+     "at": 0.5,
+     "dur": 1
+    }
+   ]
+  },
+  {
+   "id": "sub",
+   "type": "text",
+   "x": 560,
+   "y": 600,
+   "w": 800,
+   "h": 90,
+   "props": {
+    "text": "用一句副标题交代背景或悬念",
+    "size": 38,
+    "weight": 400,
+    "color": "muted",
+    "align": "left"
+   },
+   "anim": [
+    {
+     "preset": "rise",
+     "at": 1.3
+    }
+   ]
+  }
+ ]
+}

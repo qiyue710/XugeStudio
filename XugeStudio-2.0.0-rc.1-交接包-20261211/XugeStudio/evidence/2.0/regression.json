@@ -1,0 +1,234 @@
+{
+ "started": "2026-12-06 13:31:04",
+ "platform": "linux",
+ "python": "3.13.18",
+ "冻结校验": {
+  "ok": true,
+  "out": "一致：147 个文件，清单摘要 f4f5e57e859109b0abd0592b71ac5a91943cff088bd83693936986e62034a51c",
+  "seconds": 0.1
+ },
+ "后端单元测试": {
+  "ok": true,
+  "tail": [
+   "Ran 17 tests in 0.192s",
+   "",
+   "OK"
+  ],
+  "seconds": 0.3
+ },
+ "确定性": {
+  "ok": true,
+  "frames": [
+   [
+    "0d900388e5373c3f21112c830d130db279b3212c797aad8a49bf2035e6033cc5",
+    "ababa4caf2510272ea440a0df015d05ec01b5dd749ec2935e6da5672cbb85831"
+   ],
+   [
+    "0d900388e5373c3f21112c830d130db279b3212c797aad8a49bf2035e6033cc5",
+    "ababa4caf2510272ea440a0df015d05ec01b5dd749ec2935e6da5672cbb85831"
+   ]
+  ]
+ },
+ "旧工程保真度": {
+  "ok": true,
+  "projects": {
+   "听见拍频": {
+    "times": [
+     5.833333333333333,
+     12.083333333333334,
+     18.125
+    ],
+    "psnr_db": [
+     21.09,
+     21.38,
+     18.56
+    ],
+    "ssim_480p": [
+     0.952,
+     0.965,
+     0.933
+    ]
+   },
+   "机械结构_入门": {
+    "times": [
+     2.0833333333333335,
+     4.333333333333333,
+     6.5
+    ],
+    "psnr_db": [
+     19.66,
+     22.23,
+     22.04
+    ],
+    "ssim_480p": [
+     0.952,
+     0.969,
+     0.969
+    ]
+   },
+   "等车的长间隔": {
+    "times": [
+     3.2916666666666665,
+     6.833333333333333,
+     10.25
+    ],
+    "psnr_db": [
+     18.37,
+     19.04,
+     19.04
+    ],
+    "ssim_480p": [
+     0.931,
+     0.937,
+     0.937
+    ]
+   },
+   "翠鸟的四色套印": {
+    "times": [
+     5.708333333333333,
+     11.791666666666666,
+     17.666666666666668
+    ],
+    "psnr_db": [
+     21.55,
+     24.55,
+     22.32
+    ],
+    "ssim_480p": [
+     0.959,
+     0.976,
+     0.965
+    ]
+   },
+   "莫尔条纹": {
+    "times": [
+     3.2916666666666665,
+     6.833333333333333,
+     10.25
+    ],
+    "psnr_db": [
+     20.21,
+     20.77,
+     20.79
+    ],
+    "ssim_480p": [
+     0.951,
+     0.959,
+     0.958
+    ]
+   }
+  },
+  "note": "以 480p 灰度结构相似度 SSIM ≥ 0.90 判为同一画面；PSNR 受字体抗锯齿与亚像素位置影响，仅供参考"
+ },
+ "引擎检查耗时": 31.8,
+ "编辑器端到端（联网）": {
+  "ok": true,
+  "tail": [
+   "ALL PASS 40.3 s; console errors: 1"
+  ],
+  "seconds": 40.4
+ },
+ "编辑器端到端（断网，仅回环）": {
+  "ok": true,
+  "tail": [
+   "ALL PASS 39.8 s; console errors: 1"
+  ],
+  "seconds": 39.9
+ },
+ "故障注入": {
+  "ok": true,
+  "seconds": 28.0,
+  "detail": {
+   "导出中途渲染浏览器被杀": {
+    "state": "failed",
+    "message": "导出失败：渲染器意外退出（浏览器进程结束）",
+    "frames_before": 30,
+    "mp4": [],
+    "stage_dirs_left": [],
+    "ok": true
+   },
+   "导出中途取消": {
+    "state": "cancelled",
+    "message": "已取消，未生成成片",
+    "frames_before": 31,
+    "mp4": [],
+    "stage_dirs_left": [],
+    "ok": true
+   },
+   "程序被强制结束后重新导出": {
+    "after_kill": {
+     "mp4": [],
+     "stage_dirs_left": [
+      ".render-e939b037bc70438c9e6c30cfdfd05379"
+     ]
+    },
+    "rerun_state": "done",
+    "mp4": [
+     "强退测试.mp4"
+    ],
+    "stage_dirs_left": [],
+    "ok": true
+   }
+  }
+ },
+ "磁盘写满": {
+  "ok": true,
+  "seconds": 20.6,
+  "detail": {
+   "磁盘写满": {
+    "state": "failed",
+    "message": "导出失败：磁盘空间不足，导出未完成（原项目不受影响）。",
+    "frames": 178,
+    "ffmpeg_tail": "[vost#0:0/libx264 @ 0x5617abfa14c0] Error submitting a packet to the muxer: No space left on device\n[out#0/mp4 @ 0x5617abfa0080] Error muxing a packet\n[out#0/mp4 @ 0x5617abfa0080] Error writing trailer: No space left on device\n[out#0/mp4 @ 0x5617abfa0080] Error closing file: No space left on device",
+    "mp4": [],
+    "project_intact": true,
+    "stage_dirs_left": [],
+    "ok": true
+   }
+  }
+ },
+ "自检（真实导出 2 秒视频）": {
+  "ok": true,
+  "seconds": 5.7,
+  "detail": {
+   "version": "2.0.0-rc.1",
+   "python": "3.13.18",
+   "platform": "linux",
+   "root": "/home/claude/xs2/XugeStudio",
+   "ffmpeg": "/usr/local/bin/ffmpeg",
+   "browser": "/usr/bin/google-chrome",
+   "fonts": [
+    "NotoSansSC-Black.otf",
+    "NotoSansSC-Bold.otf",
+    "NotoSansSC-Medium.otf",
+    "NotoSansSC-Regular.otf",
+    "NotoSerifSC-Bold.otf"
+   ],
+   "icon_files": [
+    "fc.json",
+    "md.json",
+    "pi.json",
+    "sets.json",
+    "tb.json",
+    "zh.json"
+   ],
+   "render": {
+    "state": "done",
+    "message": "已完成：自检.mp4",
+    "elapsed": 5.5,
+    "gpu_renderer": "ANGLE (Mesa, Vulkan 1.4.335 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)",
+    "probe": {
+     "duration": 2.0,
+     "width": 960,
+     "height": 540,
+     "fps": 24.0,
+     "video": true,
+     "audio": false
+    }
+   },
+   "ok": true
+  }
+ },
+ "all_pass": true,
+ "finished": "2026-12-06 13:33:51"
+}

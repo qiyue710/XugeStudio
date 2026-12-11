@@ -1,0 +1,240 @@
+{
+ "id": "hub",
+ "name": "中心辐射图",
+ "category": "图解",
+ "desc": "中心概念 + 四个关联要素，连线依次点亮。",
+ "asGroup": true,
+ "size": [
+  1500,
+  800
+ ],
+ "layers": [
+  {
+   "id": "core",
+   "type": "icon",
+   "x": 750,
+   "y": 400,
+   "w": 220,
+   "h": 220,
+   "props": {
+    "icon": "tb:bulb",
+    "badge": "circle",
+    "badgeColor": "accent",
+    "color": "bg",
+    "padding": 0.26
+   },
+   "anim": [
+    {
+     "preset": "popIn",
+     "at": 0
+    }
+   ],
+   "fx": {
+    "glow": 0.25
+   }
+  },
+  {
+   "id": "coreT",
+   "type": "text",
+   "x": 750,
+   "y": 550,
+   "w": 400,
+   "h": 60,
+   "props": {
+    "text": "核心概念",
+    "size": 40,
+    "weight": 900,
+    "color": "text",
+    "align": "center"
+   },
+   "anim": [
+    {
+     "preset": "fadeIn",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "a",
+   "type": "card",
+   "x": 230,
+   "y": 140,
+   "w": 380,
+   "h": 140,
+   "props": {
+    "title": "要素一",
+    "icon": "tb:user",
+    "accentBar": "left"
+   },
+   "anim": [
+    {
+     "preset": "fadeIn",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "type": "card",
+   "x": 1270,
+   "y": 140,
+   "w": 380,
+   "h": 140,
+   "props": {
+    "title": "要素二",
+    "icon": "tb:world",
+    "accentBar": "left",
+    "accent": "accent2",
+    "iconColor": "accent2"
+   },
+   "anim": [
+    {
+     "preset": "fadeIn",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "type": "card",
+   "x": 230,
+   "y": 660,
+   "w": 380,
+   "h": 140,
+   "props": {
+    "title": "要素三",
+    "icon": "tb:server",
+    "accentBar": "left",
+    "accent": "accent3",
+    "iconColor": "accent3"
+   },
+   "anim": [
+    {
+     "preset": "fadeIn",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "type": "card",
+   "x": 1270,
+   "y": 660,
+   "w": 380,
+   "h": 140,
+   "props": {
+    "title": "要素四",
+    "icon": "tb:shield-check",
+    "accentBar": "left",
+    "accent": "good",
+    "iconColor": "good"
+   },
+   "anim": [
+    {
+     "preset": "fadeIn",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "id": "ka",
+   "type": "connector",
+   "x": 0,
+   "y": 0,
+   "w": 10,
+   "h": 10,
+   "props": {
+    "from": "core",
+    "to": "a",
+    "route": "straight",
+    "dash": true,
+    "flow": 1,
+    "arrowEnd": "dot",
+    "color": "muted",
+    "gap": 14
+   },
+   "anim": [
+    {
+     "preset": "drawOn",
+     "at": 0.5,
+     "dur": 0.5
+    }
+   ]
+  },
+  {
+   "id": "kb",
+   "type": "connector",
+   "x": 0,
+   "y": 0,
+   "w": 10,
+   "h": 10,
+   "props": {
+    "from": "core",
+    "to": "b",
+    "route": "straight",
+    "dash": true,
+    "flow": 1,
+    "arrowEnd": "dot",
+    "color": "muted",
+    "gap": 14
+   },
+   "anim": [
+    {
+     "preset": "drawOn",
+     "at": 0.7,
+     "dur": 0.5
+    }
+   ]
+  },
+  {
+   "id": "kc",
+   "type": "connector",
+   "x": 0,
+   "y": 0,
+   "w": 10,
+   "h": 10,
+   "props": {
+    "from": "core",
+    "to": "c",
+    "route": "straight",
+    "dash": true,
+    "flow": 1,
+    "arrowEnd": "dot",
+    "color": "muted",
+    "gap": 14
+   },
+   "anim": [
+    {
+     "preset": "drawOn",
+     "at": 0.9,
+     "dur": 0.5
+    }
+   ]
+  },
+  {
+   "id": "kd",
+   "type": "connector",
+   "x": 0,
+   "y": 0,
+   "w": 10,
+   "h": 10,
+   "props": {
+    "from": "core",
+    "to": "d",
+    "route": "straight",
+    "dash": true,
+    "flow": 1,
+    "arrowEnd": "dot",
+    "color": "muted",
+    "gap": 14
+   },
+   "anim": [
+    {
+     "preset": "drawOn",
+     "at": 1.1,
+     "dur": 0.5
+    }
+   ]
+  }
+ ]
+}

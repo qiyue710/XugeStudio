@@ -1,0 +1,321 @@
+{
+"format": "xuge-studio",
+"schema": 2,
+"name": "雨是怎么形成的",
+"fps": 24,
+"style": "深海蓝",
+"assets": {},
+"tracks": {
+"audio": [],
+"captions": [
+{
+"start": 0.4,
+"end": 3.6,
+"text": "雨，来自地面蒸发的水。"
+},
+{
+"start": 5.2,
+"end": 10.5,
+"text": "水汽上升、遇冷凝结，云滴长大到托不住，就落了下来。"
+}
+]
+},
+"shots": [
+{
+"id": "s1",
+"name": "提问",
+"duration": 5,
+"background": {
+"type": "bgBlobs",
+"props": {}
+},
+"camera": {
+"keys": {
+"zoom": [
+[
+0,
+1
+],
+[
+5,
+1.05
+]
+]
+}
+},
+"notes": "雨，来自地面蒸发的水。",
+"layers": [
+{
+"id": "kick",
+"type": "text",
+"x": 560,
+"y": 380,
+"w": 800,
+"h": 50,
+"props": {
+"text": "天气 / 水循环",
+"size": 28,
+"weight": 700,
+"color": "accent",
+"letterSpacing": 0.08
+},
+"anim": [
+{
+"preset": "fadeIn",
+"at": 0.2
+}
+]
+},
+{
+"id": "title",
+"type": "text",
+"x": 560,
+"y": 480,
+"w": 800,
+"h": 130,
+"props": {
+"text": "雨是**怎么**形成的？",
+"size": 92,
+"weight": 900
+},
+"anim": [
+{
+"preset": "drawOn",
+"at": 0.4,
+"dur": 1
+}
+]
+},
+{
+"id": "sub",
+"type": "text",
+"x": 560,
+"y": 590,
+"w": 800,
+"h": 70,
+"props": {
+"text": "从一滴水的旅程说起",
+"size": 38,
+"weight": 400,
+"color": "muted"
+},
+"anim": [
+{
+"preset": "rise",
+"at": 1.2
+}
+]
+},
+{
+"id": "cloud",
+"type": "icon",
+"x": 1380,
+"y": 470,
+"w": 320,
+"h": 320,
+"props": {
+"icon": "pi:cloud-rain-duotone",
+"color": "accent",
+"color2": "accent"
+},
+"anim": [
+{
+"preset": "popIn",
+"at": 1.4
+},
+{
+"preset": "float",
+"at": 2,
+"amp": 8
+}
+]
+}
+]
+},
+{
+"id": "s2",
+"name": "三个阶段",
+"duration": 7,
+"transition": {
+"type": "crossfade",
+"duration": 0.6
+},
+"notes": "水汽上升、遇冷凝结，云滴长大到托不住，就落了下来。",
+"layers": [
+{
+"id": "head",
+"type": "text",
+"x": 960,
+"y": 170,
+"w": 1400,
+"h": 90,
+"props": {
+"text": "一滴水的三个阶段",
+"size": 60,
+"weight": 900,
+"align": "center"
+},
+"anim": [
+{
+"preset": "fadeIn",
+"at": 0.1
+}
+]
+},
+{
+"id": "a",
+"type": "card",
+"x": 360,
+"y": 470,
+"w": 400,
+"h": 180,
+"props": {
+"title": "蒸发",
+"subtitle": "太阳加热，水变成水汽",
+"icon": "tb:sun",
+"iconColor": "accent2",
+"accentBar": "left",
+"accent": "accent2"
+},
+"anim": [
+{
+"preset": "slideIn",
+"at": 0.5,
+"dir": "left"
+}
+],
+"fx": {
+"shadow": 0.5
+}
+},
+{
+"id": "b",
+"type": "card",
+"x": 960,
+"y": 470,
+"w": 400,
+"h": 180,
+"props": {
+"title": "凝结",
+"subtitle": "高空变冷，凝成小云滴",
+"icon": "tb:cloud",
+"accentBar": "left"
+},
+"anim": [
+{
+"preset": "popIn",
+"at": 1.4
+}
+],
+"fx": {
+"shadow": 0.5
+}
+},
+{
+"id": "c",
+"type": "card",
+"x": 1560,
+"y": 470,
+"w": 400,
+"h": 180,
+"props": {
+"title": "降落",
+"subtitle": "云滴长大，重力胜过上升气流",
+"icon": "tb:cloud-rain",
+"iconColor": "accent3",
+"accentBar": "left",
+"accent": "accent3"
+},
+"anim": [
+{
+"preset": "slideIn",
+"at": 2.3,
+"dir": "right"
+}
+],
+"fx": {
+"shadow": 0.5
+}
+},
+{
+"id": "ab",
+"type": "connector",
+"props": {
+"from": "a",
+"to": "b",
+"packets": 3,
+"label": "上升"
+},
+"anim": [
+{
+"preset": "drawOn",
+"at": 1.1,
+"dur": 0.6
+}
+]
+},
+{
+"id": "bc",
+"type": "connector",
+"props": {
+"from": "b",
+"to": "c",
+"packets": 3,
+"color": "accent3",
+"label": "增大"
+},
+"anim": [
+{
+"preset": "drawOn",
+"at": 2,
+"dur": 0.6
+}
+]
+},
+{
+"id": "n",
+"type": "counter",
+"x": 960,
+"y": 730,
+"w": 900,
+"h": 160,
+"props": {
+"from": 0,
+"to": 100,
+"suffix": " 万个云滴",
+"size": 96,
+"align": "center",
+"color": "accent2"
+},
+"anim": [
+{
+"preset": "drawOn",
+"at": 3.2,
+"dur": 2
+}
+]
+},
+{
+"id": "note",
+"type": "text",
+"x": 960,
+"y": 820,
+"w": 1200,
+"h": 50,
+"props": {
+"text": "约 100 万个云滴才合成一颗雨滴",
+"size": 30,
+"align": "center",
+"color": "muted"
+},
+"anim": [
+{
+"preset": "fadeIn",
+"at": 4.6
+}
+]
+}
+]
+}
+]
+}

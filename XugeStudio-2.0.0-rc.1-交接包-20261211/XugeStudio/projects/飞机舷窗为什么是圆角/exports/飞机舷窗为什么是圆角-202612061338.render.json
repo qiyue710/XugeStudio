@@ -1,0 +1,27 @@
+{
+ "app": "XugeStudio",
+ "version": "2.0.0-rc.1",
+ "engine_sha256": "1f54d531c2443114b3b89f78a67a7a1b4f3f83696da565bbcc9f3a716cbd6014",
+ "project": "飞机舷窗为什么是圆角",
+ "project_sha256": "aa05013d3908d3584722b75b7b83a1c8121948e0db7062857f14470d07556061",
+ "format": [
+  1920,
+  1080,
+  24
+ ],
+ "frames": 1320,
+ "seconds": 55.0,
+ "shots": [
+  1,
+  7
+ ],
+ "quality": "final",
+ "elapsed_seconds": 146.276,
+ "created": "2026-12-06T13:40:35.612468+00:00",
+ "audio_inputs": 0,
+ "captions": 19,
+ "browser": "/usr/bin/google-chrome",
+ "gpu_renderer": "ANGLE (Mesa, Vulkan 1.4.335 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)",
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+ "video_sha256": "0833d325a3d1b20f86546fdbe945a8c838037c85b2bb7d4fa9b1b0dec3c08a61"
+}

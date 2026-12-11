@@ -1,0 +1,8332 @@
+{
+ "version": "2.0.0-rc.1",
+ "components": [
+  {
+   "type": "text",
+   "name": "文字",
+   "category": "文字",
+   "desc": "标题、正文与说明文字。支持自动换行、自动缩放和行内强调：**主色**、==辅色==、~~次要~~。",
+   "aliases": [
+    "标题",
+    "正文",
+    "title",
+    "label"
+   ],
+   "size": [
+    1000,
+    160
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "text",
+     "label": "文字内容",
+     "type": "longtext",
+     "default": "在这里输入文字",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "size",
+     "label": "字号",
+     "type": "number",
+     "default": 64,
+     "min": 8,
+     "max": 400,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "weight",
+     "label": "字重",
+     "type": "choice",
+     "default": 700,
+     "min": null,
+     "max": null,
+     "options": [
+      400,
+      500,
+      700,
+      900
+     ],
+     "labels": [
+      "常规",
+      "中等",
+      "粗体",
+      "特粗"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "family",
+     "label": "字体",
+     "type": "choice",
+     "default": "sans",
+     "min": null,
+     "max": null,
+     "options": [
+      "sans",
+      "serif"
+     ],
+     "labels": [
+      "黑体（思源黑体）",
+      "宋体（思源宋体）"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "color",
+     "label": "颜色",
+     "type": "color",
+     "default": "text",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "align",
+     "label": "水平对齐",
+     "type": "choice",
+     "default": "left",
+     "min": null,
+     "max": null,
+     "options": [
+      "left",
+      "center",
+      "right"
+     ],
+     "labels": [
+      "左",
+      "中",
+      "右"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "valign",
+     "label": "垂直对齐",
+     "type": "choice",
+     "default": "middle",
+     "min": null,
+     "max": null,
+     "options": [
+      "top",
+      "middle",
+      "bottom"
+     ],
+     "labels": [
+      "上",
+      "中",
+      "下"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "lineHeight",
+     "label": "行高",
+     "type": "number",
+     "default": 1.35,
+     "min": 0.8,
+     "max": 3,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "letterSpacing",
+     "label": "字距",
+     "type": "number",
+     "default": 0,
+     "min": -0.2,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "autoFit",
+     "label": "放不下时自动缩小",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "markColor",
+     "label": "强调色（**）",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "markColor2",
+     "label": "强调色（==）",
+     "type": "color",
+     "default": "accent2",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "markStyle",
+     "label": "强调样式",
+     "type": "choice",
+     "default": "color",
+     "min": null,
+     "max": null,
+     "options": [
+      "color",
+      "marker",
+      "underline"
+     ],
+     "labels": [
+      "变色",
+      "荧光笔",
+      "下划线"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "revealMode",
+     "label": "显现方式",
+     "type": "choice",
+     "default": "chars",
+     "min": null,
+     "max": null,
+     "options": [
+      "chars",
+      "typewriter",
+      "lines",
+      "words",
+      "fade"
+     ],
+     "labels": [
+      "逐字浮现",
+      "打字",
+      "逐行升起",
+      "逐词",
+      "整体淡入"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "box",
+     "label": "底框",
+     "type": "choice",
+     "default": "none",
+     "min": null,
+     "max": null,
+     "options": [
+      "none",
+      "pill",
+      "card",
+      "bar"
+     ],
+     "labels": [
+      "无",
+      "胶囊",
+      "卡片",
+      "左侧竖条"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "boxColor",
+     "label": "底框颜色",
+     "type": "color",
+     "default": "panel",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "boxOpacity",
+     "label": "底框不透明度",
+     "type": "number",
+     "default": 0.85,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "stroke",
+     "label": "描边宽度",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 30,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "strokeColor",
+     "label": "描边颜色",
+     "type": "color",
+     "default": "bg",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "rule",
+     "label": "标题引导短线",
+     "type": "bool",
+     "default": false,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "ruleColor",
+     "label": "短线颜色（空=同文字）",
+     "type": "color",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "counter",
+   "name": "数字滚动",
+   "category": "文字",
+   "desc": "数值从“起始值”滚动到“目标值”。配合“描绘”动画即可计数；也可对目标值打关键帧。",
+   "aliases": [
+    "数字",
+    "计数器"
+   ],
+   "size": [
+    600,
+    220
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "from",
+     "label": "起始值",
+     "type": "number",
+     "default": 0,
+     "min": -1000000000000,
+     "max": 1000000000000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "to",
+     "label": "目标值",
+     "type": "number",
+     "default": 100,
+     "min": -1000000000000,
+     "max": 1000000000000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "decimals",
+     "label": "小数位",
+     "type": "int",
+     "default": 0,
+     "min": 0,
+     "max": 6,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "prefix",
+     "label": "前缀",
+     "type": "text",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "suffix",
+     "label": "后缀",
+     "type": "text",
+     "default": "%",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "thousands",
+     "label": "千位分隔",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "size",
+     "label": "字号",
+     "type": "number",
+     "default": 160,
+     "min": 10,
+     "max": 600,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "weight",
+     "label": "字重",
+     "type": "choice",
+     "default": 900,
+     "min": null,
+     "max": null,
+     "options": [
+      400,
+      500,
+      700,
+      900
+     ],
+     "labels": [
+      "常规",
+      "中等",
+      "粗体",
+      "特粗"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "color",
+     "label": "颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "suffixScale",
+     "label": "前后缀相对大小",
+     "type": "number",
+     "default": 0.5,
+     "min": 0.2,
+     "max": 1.5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "align",
+     "label": "对齐",
+     "type": "choice",
+     "default": "left",
+     "min": null,
+     "max": null,
+     "options": [
+      "left",
+      "center",
+      "right"
+     ],
+     "labels": [
+      "左",
+      "中",
+      "右"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    }
+   ]
+  },
+  {
+   "type": "rect",
+   "name": "矩形",
+   "category": "基础图形",
+   "desc": "矩形与圆角矩形，可做面板、色块、底框。",
+   "aliases": [
+    "圆角矩形",
+    "方块",
+    "面板"
+   ],
+   "size": [
+    420,
+    260
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "radius",
+     "label": "圆角",
+     "type": "number",
+     "default": 24,
+     "min": 0,
+     "max": 2000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "fill",
+     "label": "填充色",
+     "type": "color",
+     "default": "panel",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "fillType",
+     "label": "填充方式",
+     "type": "choice",
+     "default": "solid",
+     "min": null,
+     "max": null,
+     "options": [
+      "solid",
+      "linear",
+      "radial",
+      "none"
+     ],
+     "labels": [
+      "纯色",
+      "线性渐变",
+      "径向渐变",
+      "无填充"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "fill2",
+     "label": "渐变第二色",
+     "type": "color",
+     "default": "accent3",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "gradAngle",
+     "label": "渐变角度",
+     "type": "number",
+     "default": 90,
+     "min": -180,
+     "max": 180,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "fillOpacity",
+     "label": "填充不透明度",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "stroke",
+     "label": "描边色",
+     "type": "color",
+     "default": "none",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "strokeWidth",
+     "label": "描边宽度",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 80,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "dash",
+     "label": "虚线",
+     "type": "bool",
+     "default": false,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "flow",
+     "label": "虚线流动速度",
+     "type": "number",
+     "default": 0,
+     "min": -20,
+     "max": 20,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "ellipse",
+   "name": "圆形",
+   "category": "基础图形",
+   "desc": "圆与椭圆。",
+   "aliases": [
+    "圆",
+    "椭圆"
+   ],
+   "size": [
+    260,
+    260
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "fill",
+     "label": "填充色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "fillType",
+     "label": "填充方式",
+     "type": "choice",
+     "default": "solid",
+     "min": null,
+     "max": null,
+     "options": [
+      "solid",
+      "linear",
+      "radial",
+      "none"
+     ],
+     "labels": [
+      "纯色",
+      "线性渐变",
+      "径向渐变",
+      "无填充"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "fill2",
+     "label": "渐变第二色",
+     "type": "color",
+     "default": "accent3",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "gradAngle",
+     "label": "渐变角度",
+     "type": "number",
+     "default": 90,
+     "min": -180,
+     "max": 180,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "fillOpacity",
+     "label": "填充不透明度",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "stroke",
+     "label": "描边色",
+     "type": "color",
+     "default": "none",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "strokeWidth",
+     "label": "描边宽度",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 80,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "dash",
+     "label": "虚线",
+     "type": "bool",
+     "default": false,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "flow",
+     "label": "虚线流动速度",
+     "type": "number",
+     "default": 0,
+     "min": -20,
+     "max": 20,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "polygon",
+   "name": "多边形",
+   "category": "基础图形",
+   "desc": "正多边形与星形（三角形、六边形、五角星等）。",
+   "aliases": [
+    "星形",
+    "六边形",
+    "三角形"
+   ],
+   "size": [
+    260,
+    260
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "sides",
+     "label": "边数",
+     "type": "int",
+     "default": 6,
+     "min": 3,
+     "max": 64,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "star",
+     "label": "星形",
+     "type": "bool",
+     "default": false,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "inner",
+     "label": "星形内径",
+     "type": "number",
+     "default": 0.5,
+     "min": 0.05,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "angle",
+     "label": "起始角度",
+     "type": "number",
+     "default": 0,
+     "min": -180,
+     "max": 180,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "fill",
+     "label": "填充色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "fillType",
+     "label": "填充方式",
+     "type": "choice",
+     "default": "solid",
+     "min": null,
+     "max": null,
+     "options": [
+      "solid",
+      "linear",
+      "radial",
+      "none"
+     ],
+     "labels": [
+      "纯色",
+      "线性渐变",
+      "径向渐变",
+      "无填充"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "fill2",
+     "label": "渐变第二色",
+     "type": "color",
+     "default": "accent3",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "gradAngle",
+     "label": "渐变角度",
+     "type": "number",
+     "default": 90,
+     "min": -180,
+     "max": 180,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "fillOpacity",
+     "label": "填充不透明度",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "stroke",
+     "label": "描边色",
+     "type": "color",
+     "default": "none",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "strokeWidth",
+     "label": "描边宽度",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 80,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "dash",
+     "label": "虚线",
+     "type": "bool",
+     "default": false,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "flow",
+     "label": "虚线流动速度",
+     "type": "number",
+     "default": 0,
+     "min": -20,
+     "max": 20,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "line",
+   "name": "直线",
+   "category": "基础图形",
+   "desc": "从框的左端画到右端的直线，可加箭头、虚线与流动效果。旋转图层即可改变方向。",
+   "aliases": [
+    "线条",
+    "箭头线"
+   ],
+   "size": [
+    500,
+    40
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "color",
+     "label": "颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "width",
+     "label": "线宽",
+     "type": "number",
+     "default": 5,
+     "min": 0.5,
+     "max": 80,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "arrowStart",
+     "label": "起点样式",
+     "type": "choice",
+     "default": "none",
+     "min": null,
+     "max": null,
+     "options": [
+      "none",
+      "arrow",
+      "open",
+      "dot",
+      "bar"
+     ],
+     "labels": [
+      "无",
+      "实心箭头",
+      "开口箭头",
+      "圆点",
+      "短横"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "arrowEnd",
+     "label": "终点样式",
+     "type": "choice",
+     "default": "arrow",
+     "min": null,
+     "max": null,
+     "options": [
+      "none",
+      "arrow",
+      "open",
+      "dot",
+      "bar"
+     ],
+     "labels": [
+      "无",
+      "实心箭头",
+      "开口箭头",
+      "圆点",
+      "短横"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "arrowSize",
+     "label": "箭头大小",
+     "type": "number",
+     "default": 26,
+     "min": 4,
+     "max": 200,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "dash",
+     "label": "虚线",
+     "type": "bool",
+     "default": false,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "flow",
+     "label": "流动速度",
+     "type": "number",
+     "default": 0,
+     "min": -20,
+     "max": 20,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "arrow",
+   "name": "粗箭头",
+   "category": "基础图形",
+   "desc": "实心粗箭头，常用于表示流向、因果与步骤推进。",
+   "aliases": [
+    "大箭头",
+    "方向箭头"
+   ],
+   "size": [
+    420,
+    180
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "head",
+     "label": "箭头头部比例",
+     "type": "number",
+     "default": 0.38,
+     "min": 0.1,
+     "max": 0.9,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "shaft",
+     "label": "箭身粗细",
+     "type": "number",
+     "default": 0.46,
+     "min": 0.1,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "double",
+     "label": "双向",
+     "type": "bool",
+     "default": false,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "radius",
+     "label": "圆角",
+     "type": "number",
+     "default": 6,
+     "min": 0,
+     "max": 60,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "fill",
+     "label": "填充色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "fillType",
+     "label": "填充方式",
+     "type": "choice",
+     "default": "solid",
+     "min": null,
+     "max": null,
+     "options": [
+      "solid",
+      "linear",
+      "radial",
+      "none"
+     ],
+     "labels": [
+      "纯色",
+      "线性渐变",
+      "径向渐变",
+      "无填充"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "fill2",
+     "label": "渐变第二色",
+     "type": "color",
+     "default": "accent3",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "gradAngle",
+     "label": "渐变角度",
+     "type": "number",
+     "default": 90,
+     "min": -180,
+     "max": 180,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "fillOpacity",
+     "label": "填充不透明度",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "stroke",
+     "label": "描边色",
+     "type": "color",
+     "default": "none",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "strokeWidth",
+     "label": "描边宽度",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 80,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "dash",
+     "label": "虚线",
+     "type": "bool",
+     "default": false,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "flow",
+     "label": "虚线流动速度",
+     "type": "number",
+     "default": 0,
+     "min": -20,
+     "max": 20,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "arc",
+   "name": "圆弧/进度环",
+   "category": "基础图形",
+   "desc": "圆弧、圆环与进度环。“显现进度”或对“结束角”打关键帧即可做环形进度动画。",
+   "aliases": [
+    "进度环",
+    "圆环",
+    "扇形"
+   ],
+   "size": [
+    300,
+    300
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "start",
+     "label": "起始角",
+     "type": "number",
+     "default": -90,
+     "min": -720,
+     "max": 720,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "end",
+     "label": "结束角",
+     "type": "number",
+     "default": 270,
+     "min": -720,
+     "max": 720,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "thickness",
+     "label": "环宽（0 为扇形）",
+     "type": "number",
+     "default": 0.16,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "color",
+     "label": "颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "track",
+     "label": "底环颜色",
+     "type": "color",
+     "default": "line",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "trackOpacity",
+     "label": "底环不透明度",
+     "type": "number",
+     "default": 0.5,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "round",
+     "label": "圆头",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "label",
+     "label": "中心文字",
+     "type": "text",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "labelSize",
+     "label": "中心字号",
+     "type": "number",
+     "default": 64,
+     "min": 8,
+     "max": 300,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "path",
+   "name": "路径/轨迹",
+   "category": "基础图形",
+   "desc": "自由曲线或折线，可描绘、流动、带光点，也可作为其他图层“沿路径运动”的轨道。控制点使用框内 0–1 坐标。",
+   "aliases": [
+    "轨迹",
+    "曲线",
+    "路线"
+   ],
+   "size": [
+    800,
+    360
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "points",
+     "label": "控制点",
+     "type": "points",
+     "default": [
+      [
+       0,
+       0.8
+      ],
+      [
+       0.33,
+       0.2
+      ],
+      [
+       0.66,
+       0.7
+      ],
+      [
+       1,
+       0.25
+      ]
+     ],
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "smooth",
+     "label": "平滑曲线",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "closed",
+     "label": "闭合",
+     "type": "bool",
+     "default": false,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "d",
+     "label": "SVG 路径（可选，优先）",
+     "type": "text",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "stroke",
+     "label": "线条颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "strokeWidth",
+     "label": "线宽",
+     "type": "number",
+     "default": 6,
+     "min": 0,
+     "max": 80,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "trackOpacity",
+     "label": "底轨不透明度",
+     "type": "number",
+     "default": 0.18,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "fill",
+     "label": "填充色（闭合时）",
+     "type": "color",
+     "default": "none",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "fillOpacity",
+     "label": "填充不透明度",
+     "type": "number",
+     "default": 0.25,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "dash",
+     "label": "虚线",
+     "type": "bool",
+     "default": false,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "flow",
+     "label": "虚线流动速度",
+     "type": "number",
+     "default": 0,
+     "min": -20,
+     "max": 20,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "arrowEnd",
+     "label": "终点样式",
+     "type": "choice",
+     "default": "none",
+     "min": null,
+     "max": null,
+     "options": [
+      "none",
+      "arrow",
+      "open",
+      "dot",
+      "bar"
+     ],
+     "labels": [
+      "无",
+      "实心箭头",
+      "开口箭头",
+      "圆点",
+      "短横"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "arrowSize",
+     "label": "箭头大小",
+     "type": "number",
+     "default": 26,
+     "min": 4,
+     "max": 200,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "pulses",
+     "label": "光点数量",
+     "type": "int",
+     "default": 0,
+     "min": 0,
+     "max": 40,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "pulseSpeed",
+     "label": "光点速度（圈/秒）",
+     "type": "number",
+     "default": 0.25,
+     "min": -5,
+     "max": 5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "pulseSize",
+     "label": "光点大小",
+     "type": "number",
+     "default": 8,
+     "min": 1,
+     "max": 60,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "pulseColor",
+     "label": "光点颜色",
+     "type": "color",
+     "default": "accent2",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "bracket",
+   "name": "括号",
+   "category": "基础图形",
+   "desc": "大括号/方括号，用于把多项归为一组或标注范围。默认竖向开口朝左，旋转可改方向。",
+   "aliases": [
+    "大括号",
+    "花括号"
+   ],
+   "size": [
+    80,
+    400
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "style",
+     "label": "样式",
+     "type": "choice",
+     "default": "curly",
+     "min": null,
+     "max": null,
+     "options": [
+      "curly",
+      "square"
+     ],
+     "labels": [
+      "花括号",
+      "方括号"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "color",
+     "label": "颜色",
+     "type": "color",
+     "default": "muted",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "width",
+     "label": "线宽",
+     "type": "number",
+     "default": 4,
+     "min": 0.5,
+     "max": 40,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "cellGrid",
+   "name": "方格阵列",
+   "category": "数据图表",
+   "desc": "行列方格。可按“数量”自动涂色（百分比/华夫饼图），或按编号区间指定颜色（如磁盘数据块、座位、像素）。编号从 0 开始，按行排列。",
+   "aliases": [
+    "华夫饼图",
+    "方格",
+    "存储块",
+    "格子"
+   ],
+   "size": [
+    640,
+    400
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "rows",
+     "label": "行数",
+     "type": "int",
+     "default": 10,
+     "min": 1,
+     "max": 100,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "cols",
+     "label": "列数",
+     "type": "int",
+     "default": 16,
+     "min": 1,
+     "max": 100,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "gap",
+     "label": "间隙比例",
+     "type": "number",
+     "default": 0.18,
+     "min": 0,
+     "max": 0.8,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "radius",
+     "label": "圆角比例",
+     "type": "number",
+     "default": 0.18,
+     "min": 0,
+     "max": 0.5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "shape",
+     "label": "形状",
+     "type": "choice",
+     "default": "square",
+     "min": null,
+     "max": null,
+     "options": [
+      "square",
+      "circle"
+     ],
+     "labels": [
+      "方块",
+      "圆点"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "base",
+     "label": "底色",
+     "type": "color",
+     "default": "line",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "baseOpacity",
+     "label": "底色不透明度",
+     "type": "number",
+     "default": 0.55,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "value",
+     "label": "自动涂色数量",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 10000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "valueColor",
+     "label": "涂色颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "cells",
+     "label": "指定颜色（编号区间, 颜色）",
+     "type": "table",
+     "default": [],
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": [
+      {
+       "key": "sel",
+       "label": "编号如 0-15,20",
+       "type": "text"
+      },
+      {
+       "key": "color",
+       "label": "颜色",
+       "type": "color"
+      }
+     ],
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "order",
+     "label": "显现顺序",
+     "type": "choice",
+     "default": "row",
+     "min": null,
+     "max": null,
+     "options": [
+      "row",
+      "col",
+      "random",
+      "center"
+     ],
+     "labels": [
+      "逐行",
+      "逐列",
+      "随机",
+      "由中心"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "labels",
+     "label": "格内编号",
+     "type": "bool",
+     "default": false,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "name": "图片",
+   "category": "素材",
+   "desc": "导入的位图（PNG/JPG/WebP），包括 ComfyUI 生成的图片。",
+   "aliases": [
+    "图像",
+    "照片",
+    "ComfyUI图片"
+   ],
+   "size": [
+    640,
+    400
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "asset",
+     "label": "图片素材",
+     "type": "asset",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": "image",
+     "anim": false
+    },
+    {
+     "key": "fit",
+     "label": "适配方式",
+     "type": "choice",
+     "default": "contain",
+     "min": null,
+     "max": null,
+     "options": [
+      "contain",
+      "cover",
+      "stretch"
+     ],
+     "labels": [
+      "完整显示",
+      "铺满裁切",
+      "拉伸"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "focusX",
+     "label": "裁切焦点（横）",
+     "type": "number",
+     "default": 0.5,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "focusY",
+     "label": "裁切焦点（纵）",
+     "type": "number",
+     "default": 0.5,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "radius",
+     "label": "圆角",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 1000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "border",
+     "label": "边框",
+     "type": "bool",
+     "default": false,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "borderColor",
+     "label": "边框颜色",
+     "type": "color",
+     "default": "text",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "borderWidth",
+     "label": "边框宽度",
+     "type": "number",
+     "default": 3,
+     "min": 0.5,
+     "max": 40,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "svg",
+   "name": "矢量图",
+   "category": "素材",
+   "desc": "导入的 SVG 矢量图，按输出分辨率清晰绘制；可整体改色（适合单色图标与插画剪影）。",
+   "aliases": [
+    "SVG",
+    "矢量素材"
+   ],
+   "size": [
+    500,
+    500
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "asset",
+     "label": "矢量素材",
+     "type": "asset",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": "image",
+     "anim": false
+    },
+    {
+     "key": "tint",
+     "label": "整体改色",
+     "type": "bool",
+     "default": false,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "color",
+     "label": "改色颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "fit",
+     "label": "适配方式",
+     "type": "choice",
+     "default": "contain",
+     "min": null,
+     "max": null,
+     "options": [
+      "contain",
+      "cover",
+      "stretch"
+     ],
+     "labels": [
+      "完整显示",
+      "铺满裁切",
+      "拉伸"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    }
+   ]
+  },
+  {
+   "type": "icon",
+   "name": "图标",
+   "category": "素材",
+   "desc": "内置约 2 万个开源图标（可中文搜索）。可改颜色、加圆形/圆角底座。图标名写法如 tb:building-bank、pi:bank-duotone、fc:money-transfer、md:satellite-alt。",
+   "aliases": [
+    "符号",
+    "图示"
+   ],
+   "size": [
+    200,
+    200
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "icon",
+     "label": "图标",
+     "type": "icon",
+     "default": "tb:star",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "color",
+     "label": "颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "color2",
+     "label": "双色图标第二色",
+     "type": "color",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "strokeScale",
+     "label": "线条粗细倍数",
+     "type": "number",
+     "default": 1,
+     "min": 0.2,
+     "max": 4,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "recolor",
+     "label": "彩色图标也改色",
+     "type": "bool",
+     "default": false,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "badge",
+     "label": "底座",
+     "type": "choice",
+     "default": "none",
+     "min": null,
+     "max": null,
+     "options": [
+      "none",
+      "circle",
+      "rounded",
+      "ring"
+     ],
+     "labels": [
+      "无",
+      "圆形",
+      "圆角方形",
+      "圆环"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "badgeColor",
+     "label": "底座颜色",
+     "type": "color",
+     "default": "panel",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "badgeOpacity",
+     "label": "底座不透明度",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "padding",
+     "label": "内边距",
+     "type": "number",
+     "default": 0.22,
+     "min": 0,
+     "max": 0.45,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "name": "视频",
+   "category": "素材",
+   "desc": "导入的视频片段（含 ComfyUI 生成的视频），逐帧精确对位。可裁切起点、变速、循环。声音默认静音，可在属性中开启。",
+   "aliases": [
+    "视频片段",
+    "ComfyUI视频"
+   ],
+   "size": [
+    960,
+    540
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "asset",
+     "label": "视频素材",
+     "type": "asset",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": "video",
+     "anim": false
+    },
+    {
+     "key": "trim",
+     "label": "从素材第几秒开始",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 36000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "speed",
+     "label": "播放速度",
+     "type": "number",
+     "default": 1,
+     "min": 0.05,
+     "max": 8,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "loop",
+     "label": "循环",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "audio",
+     "label": "使用视频原声",
+     "type": "bool",
+     "default": false,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "volume",
+     "label": "原声音量",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 2,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "fit",
+     "label": "适配方式",
+     "type": "choice",
+     "default": "contain",
+     "min": null,
+     "max": null,
+     "options": [
+      "contain",
+      "cover",
+      "stretch"
+     ],
+     "labels": [
+      "完整显示",
+      "铺满裁切",
+      "拉伸"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "focusX",
+     "label": "裁切焦点（横）",
+     "type": "number",
+     "default": 0.5,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "focusY",
+     "label": "裁切焦点（纵）",
+     "type": "number",
+     "default": 0.5,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "radius",
+     "label": "圆角",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 1000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "border",
+     "label": "边框",
+     "type": "bool",
+     "default": false,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "borderColor",
+     "label": "边框颜色",
+     "type": "color",
+     "default": "text",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "borderWidth",
+     "label": "边框宽度",
+     "type": "number",
+     "default": 3,
+     "min": 0.5,
+     "max": 40,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "waveform",
+   "name": "音频波形",
+   "category": "素材",
+   "desc": "把声音素材画成波形：滚动示波、整段包络或柱状频谱感。用于声音、振动类解释。",
+   "aliases": [
+    "音频示波",
+    "示波",
+    "声波"
+   ],
+   "size": [
+    1100,
+    320
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "asset",
+     "label": "声音素材",
+     "type": "asset",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": "audio",
+     "anim": false
+    },
+    {
+     "key": "mode",
+     "label": "绘制方式",
+     "type": "choice",
+     "default": "scroll",
+     "min": null,
+     "max": null,
+     "options": [
+      "scroll",
+      "envelope",
+      "bars"
+     ],
+     "labels": [
+      "滚动示波",
+      "整段包络",
+      "柱状"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "window",
+     "label": "显示范围/秒",
+     "type": "number",
+     "default": 0.4,
+     "min": 0.005,
+     "max": 600,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "offset",
+     "label": "素材起点/秒",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 36000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "gain",
+     "label": "显示增益",
+     "type": "number",
+     "default": 1.8,
+     "min": 0.05,
+     "max": 20,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "color",
+     "label": "颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "fillOpacity",
+     "label": "填充不透明度",
+     "type": "number",
+     "default": 0.55,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "grid",
+     "label": "基线与刻度",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "playhead",
+     "label": "播放指针",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "sync",
+     "label": "跟随时间滚动",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    }
+   ]
+  },
+  {
+   "type": "plate3d",
+   "name": "三维底片",
+   "category": "三维",
+   "desc": "播放 Blender 预先渲染好的透明 PNG 序列。没有底片时改用实时三维绘制同一模型。",
+   "aliases": [
+    "底片序列"
+   ],
+   "size": [
+    800,
+    600
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "dir",
+     "label": "底片目录",
+     "type": "text",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "frames",
+     "label": "帧数",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 100000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "fps",
+     "label": "帧率",
+     "type": "number",
+     "default": 24,
+     "min": 1,
+     "max": 120,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "model",
+     "label": "备用：实时模型参数",
+     "type": "json",
+     "default": null,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "fit",
+     "label": "适配",
+     "type": "choice",
+     "default": "contain",
+     "min": null,
+     "max": null,
+     "options": [
+      "contain",
+      "cover"
+     ],
+     "labels": [
+      "完整",
+      "铺满"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "name": "组合",
+   "category": "结构",
+   "desc": "把多个图层组合成一个整体移动、缩放、做动画。组合上的动画预设可设置“交错间隔”，让子元素依次出场。",
+   "aliases": [
+    "编组",
+    "组"
+   ],
+   "size": [
+    600,
+    400
+   ],
+   "background": false,
+   "container": true,
+   "props": []
+  },
+  {
+   "type": "connector",
+   "name": "连线",
+   "category": "图解",
+   "desc": "连接两个图层（按 ID）或两个坐标点的连线，自动贴边、跟随移动。可曲线/直角/弧线，可流动虚线和“数据包”光点，表现信息流、资金流、信号传输。",
+   "aliases": [
+    "箭头连线",
+    "流向",
+    "信息流",
+    "资金流",
+    "连接线"
+   ],
+   "size": [
+    10,
+    10
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "from",
+     "label": "起点（图层ID 或 [x,y]）",
+     "type": "ref",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "to",
+     "label": "终点（图层ID 或 [x,y]）",
+     "type": "ref",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "fromSide",
+     "label": "起点贴边",
+     "type": "choice",
+     "default": "auto",
+     "min": null,
+     "max": null,
+     "options": [
+      "auto",
+      "left",
+      "right",
+      "top",
+      "bottom",
+      "center"
+     ],
+     "labels": [
+      "自动",
+      "左",
+      "右",
+      "上",
+      "下",
+      "中心"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "toSide",
+     "label": "终点贴边",
+     "type": "choice",
+     "default": "auto",
+     "min": null,
+     "max": null,
+     "options": [
+      "auto",
+      "left",
+      "right",
+      "top",
+      "bottom",
+      "center"
+     ],
+     "labels": [
+      "自动",
+      "左",
+      "右",
+      "上",
+      "下",
+      "中心"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "route",
+     "label": "走线",
+     "type": "choice",
+     "default": "curve",
+     "min": null,
+     "max": null,
+     "options": [
+      "curve",
+      "straight",
+      "elbow",
+      "arc"
+     ],
+     "labels": [
+      "曲线",
+      "直线",
+      "直角折线",
+      "弧线"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "curvature",
+     "label": "弯曲程度",
+     "type": "number",
+     "default": 0.45,
+     "min": -1.5,
+     "max": 1.5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "gap",
+     "label": "与图层间距",
+     "type": "number",
+     "default": 12,
+     "min": -100,
+     "max": 200,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "color",
+     "label": "颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "width",
+     "label": "线宽",
+     "type": "number",
+     "default": 4,
+     "min": 0.5,
+     "max": 40,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "dash",
+     "label": "虚线",
+     "type": "bool",
+     "default": false,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "flow",
+     "label": "虚线流动速度",
+     "type": "number",
+     "default": 1.5,
+     "min": -20,
+     "max": 20,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "arrowStart",
+     "label": "起点样式",
+     "type": "choice",
+     "default": "none",
+     "min": null,
+     "max": null,
+     "options": [
+      "none",
+      "arrow",
+      "open",
+      "dot",
+      "bar"
+     ],
+     "labels": [
+      "无",
+      "实心箭头",
+      "开口箭头",
+      "圆点",
+      "短横"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "arrowEnd",
+     "label": "终点样式",
+     "type": "choice",
+     "default": "arrow",
+     "min": null,
+     "max": null,
+     "options": [
+      "none",
+      "arrow",
+      "open",
+      "dot",
+      "bar"
+     ],
+     "labels": [
+      "无",
+      "实心箭头",
+      "开口箭头",
+      "圆点",
+      "短横"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "arrowSize",
+     "label": "箭头大小",
+     "type": "number",
+     "default": 22,
+     "min": 4,
+     "max": 120,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "packets",
+     "label": "数据包数量",
+     "type": "int",
+     "default": 0,
+     "min": 0,
+     "max": 30,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "packetSpeed",
+     "label": "数据包速度（趟/秒）",
+     "type": "number",
+     "default": 0.5,
+     "min": -5,
+     "max": 5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "packetSize",
+     "label": "数据包大小",
+     "type": "number",
+     "default": 9,
+     "min": 2,
+     "max": 80,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "packetColor",
+     "label": "数据包颜色",
+     "type": "color",
+     "default": "accent2",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "packetIcon",
+     "label": "数据包图标（可选）",
+     "type": "icon",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "label",
+     "label": "线上文字",
+     "type": "text",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "labelSize",
+     "label": "文字字号",
+     "type": "number",
+     "default": 26,
+     "min": 8,
+     "max": 120,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "labelPos",
+     "label": "文字位置",
+     "type": "number",
+     "default": 0.5,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "name": "卡片节点",
+   "category": "图解",
+   "desc": "圆角卡片：图标 + 标题 + 说明，可选强调色条。流程图、系统结构、对比说明的基本单元，可被“连线”连接。",
+   "aliases": [
+    "节点",
+    "流程节点",
+    "信息卡"
+   ],
+   "size": [
+    420,
+    150
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "title",
+     "label": "标题",
+     "type": "text",
+     "default": "标题",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "subtitle",
+     "label": "说明",
+     "type": "longtext",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "icon",
+     "label": "图标",
+     "type": "icon",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "layout",
+     "label": "排列",
+     "type": "choice",
+     "default": "row",
+     "min": null,
+     "max": null,
+     "options": [
+      "row",
+      "column"
+     ],
+     "labels": [
+      "图标在左",
+      "图标在上"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "iconColor",
+     "label": "图标颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "iconBadge",
+     "label": "图标底座",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "fill",
+     "label": "卡片颜色",
+     "type": "color",
+     "default": "panel",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "fillOpacity",
+     "label": "卡片不透明度",
+     "type": "number",
+     "default": 0.92,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "border",
+     "label": "边框颜色",
+     "type": "color",
+     "default": "line",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "borderWidth",
+     "label": "边框宽度",
+     "type": "number",
+     "default": 1.5,
+     "min": 0,
+     "max": 20,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "radius",
+     "label": "圆角",
+     "type": "number",
+     "default": 22,
+     "min": 0,
+     "max": 200,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "accentBar",
+     "label": "强调色条",
+     "type": "choice",
+     "default": "none",
+     "min": null,
+     "max": null,
+     "options": [
+      "none",
+      "left",
+      "top"
+     ],
+     "labels": [
+      "无",
+      "左侧",
+      "顶部"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "accent",
+     "label": "强调色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "titleSize",
+     "label": "标题字号",
+     "type": "number",
+     "default": 40,
+     "min": 8,
+     "max": 200,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "subSize",
+     "label": "说明字号",
+     "type": "number",
+     "default": 27,
+     "min": 8,
+     "max": 120,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "titleColor",
+     "label": "标题颜色",
+     "type": "color",
+     "default": "text",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "subColor",
+     "label": "说明颜色",
+     "type": "color",
+     "default": "muted",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "align",
+     "label": "文字对齐",
+     "type": "choice",
+     "default": "left",
+     "min": null,
+     "max": null,
+     "options": [
+      "left",
+      "center"
+     ],
+     "labels": [
+      "左",
+      "中"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "name": "引线标注",
+   "category": "图解",
+   "desc": "一段说明文字，带一条指向目标的引线和端点圆点。目标可以是另一个图层（ID）或相对本框的偏移点。出场时圆点→引线→文字依次出现。",
+   "aliases": [
+    "标注",
+    "注释",
+    "指示线"
+   ],
+   "size": [
+    360,
+    90
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "text",
+     "label": "文字",
+     "type": "longtext",
+     "default": "标注说明",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "size",
+     "label": "字号",
+     "type": "number",
+     "default": 30,
+     "min": 8,
+     "max": 160,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "target",
+     "label": "指向图层 ID（可选）",
+     "type": "ref",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "tx",
+     "label": "目标点 X（相对本框）",
+     "type": "number",
+     "default": -160,
+     "min": -4000,
+     "max": 4000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "ty",
+     "label": "目标点 Y（相对本框）",
+     "type": "number",
+     "default": 120,
+     "min": -4000,
+     "max": 4000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "elbow",
+     "label": "折线引线",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "color",
+     "label": "引线颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "textColor",
+     "label": "文字颜色",
+     "type": "color",
+     "default": "text",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "width",
+     "label": "引线宽度",
+     "type": "number",
+     "default": 2.5,
+     "min": 0.5,
+     "max": 20,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "dot",
+     "label": "端点圆点",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "align",
+     "label": "文字对齐",
+     "type": "choice",
+     "default": "left",
+     "min": null,
+     "max": null,
+     "options": [
+      "left",
+      "right",
+      "center"
+     ],
+     "labels": [
+      "左",
+      "右",
+      "中"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "name": "步骤列表",
+   "category": "图解",
+   "desc": "编号步骤或要点列表，可依次出现，并用“当前步骤”高亮讲到哪一步（可打关键帧）。",
+   "aliases": [
+    "步骤",
+    "流程步骤",
+    "要点列表"
+   ],
+   "size": [
+    760,
+    480
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "items",
+     "label": "条目（每行一条）",
+     "type": "lines",
+     "default": [
+      "第一步",
+      "第二步",
+      "第三步"
+     ],
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "direction",
+     "label": "方向",
+     "type": "choice",
+     "default": "vertical",
+     "min": null,
+     "max": null,
+     "options": [
+      "vertical",
+      "horizontal"
+     ],
+     "labels": [
+      "竖排",
+      "横排"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "marker",
+     "label": "序号样式",
+     "type": "choice",
+     "default": "number",
+     "min": null,
+     "max": null,
+     "options": [
+      "number",
+      "dot",
+      "check",
+      "none"
+     ],
+     "labels": [
+      "数字",
+      "圆点",
+      "对勾",
+      "无"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "active",
+     "label": "当前步骤（0 不高亮）",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 100,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "size",
+     "label": "字号",
+     "type": "number",
+     "default": 36,
+     "min": 8,
+     "max": 120,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "color",
+     "label": "强调色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "textColor",
+     "label": "文字颜色",
+     "type": "color",
+     "default": "text",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "dimInactive",
+     "label": "非当前项变暗",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "connect",
+     "label": "序号连线",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    }
+   ]
+  },
+  {
+   "type": "barChart",
+   "name": "柱状图",
+   "category": "数据图表",
+   "desc": "柱状/条形图。数据为“名称, 数值, 颜色(可选)”表格。出场时柱子依次生长、数值滚动；“高亮第几项”可打关键帧做强调。",
+   "aliases": [
+    "条形图",
+    "柱形图",
+    "数量图表"
+   ],
+   "size": [
+    900,
+    520
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "data",
+     "label": "数据",
+     "type": "table",
+     "default": [
+      [
+       "甲",
+       72
+      ],
+      [
+       "乙",
+       48
+      ],
+      [
+       "丙",
+       31
+      ]
+     ],
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": [
+      {
+       "key": "label",
+       "label": "名称",
+       "type": "text"
+      },
+      {
+       "key": "value",
+       "label": "数值",
+       "type": "number"
+      },
+      {
+       "key": "color",
+       "label": "颜色(可选)",
+       "type": "color"
+      }
+     ],
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "orientation",
+     "label": "方向",
+     "type": "choice",
+     "default": "vertical",
+     "min": null,
+     "max": null,
+     "options": [
+      "vertical",
+      "horizontal"
+     ],
+     "labels": [
+      "竖向柱",
+      "横向条"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "max",
+     "label": "固定最大值（0 自动）",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 1000000000000000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "unit",
+     "label": "单位",
+     "type": "text",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "decimals",
+     "label": "小数位",
+     "type": "int",
+     "default": 0,
+     "min": 0,
+     "max": 6,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "colorMode",
+     "label": "配色",
+     "type": "choice",
+     "default": "single",
+     "min": null,
+     "max": null,
+     "options": [
+      "single",
+      "palette"
+     ],
+     "labels": [
+      "统一主色",
+      "依次换色"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "color",
+     "label": "主色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "highlight",
+     "label": "高亮第几项（0 无）",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 100,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "highlightColor",
+     "label": "高亮色",
+     "type": "color",
+     "default": "accent2",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "showValues",
+     "label": "显示数值",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "grid",
+     "label": "网格线",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "labelSize",
+     "label": "标签字号",
+     "type": "number",
+     "default": 26,
+     "min": 8,
+     "max": 100,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "radius",
+     "label": "柱子圆角",
+     "type": "number",
+     "default": 8,
+     "min": 0,
+     "max": 60,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "barWidth",
+     "label": "柱宽比例",
+     "type": "number",
+     "default": 0.62,
+     "min": 0.1,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "lineChart",
+   "name": "折线图",
+   "category": "数据图表",
+   "desc": "折线/面积图，可多条系列。数据每行为“横轴标签, 系列1数值, 系列2数值…”。出场时从左到右描出。",
+   "aliases": [
+    "趋势图",
+    "曲线图"
+   ],
+   "size": [
+    1000,
+    520
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "data",
+     "label": "数据（标签, 数值…）",
+     "type": "table",
+     "default": [
+      [
+       "1月",
+       12,
+       8
+      ],
+      [
+       "2月",
+       18,
+       11
+      ],
+      [
+       "3月",
+       15,
+       16
+      ],
+      [
+       "4月",
+       26,
+       19
+      ],
+      [
+       "5月",
+       31,
+       22
+      ]
+     ],
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": [
+      {
+       "key": "x",
+       "label": "横轴",
+       "type": "text"
+      },
+      {
+       "key": "v1",
+       "label": "系列1",
+       "type": "number"
+      },
+      {
+       "key": "v2",
+       "label": "系列2",
+       "type": "number"
+      }
+     ],
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "names",
+     "label": "系列名称（每行一个）",
+     "type": "lines",
+     "default": [
+      "系列一",
+      "系列二"
+     ],
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "min",
+     "label": "纵轴最小值",
+     "type": "number",
+     "default": 0,
+     "min": -1000000000000000,
+     "max": 1000000000000000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "max",
+     "label": "纵轴最大值（0 自动）",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 1000000000000000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "unit",
+     "label": "单位",
+     "type": "text",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "smooth",
+     "label": "平滑",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "area",
+     "label": "面积填充",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "points",
+     "label": "数据点",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "endLabel",
+     "label": "末端数值",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "legend",
+     "label": "图例",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "labelSize",
+     "label": "标签字号",
+     "type": "number",
+     "default": 24,
+     "min": 8,
+     "max": 80,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "width",
+     "label": "线宽",
+     "type": "number",
+     "default": 5,
+     "min": 1,
+     "max": 20,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "pieChart",
+   "name": "饼图/环形图",
+   "category": "数据图表",
+   "desc": "占比图。数据为“名称, 数值, 颜色(可选)”。出场时扇区依次扫出；可高亮某一项并外移。",
+   "aliases": [
+    "饼图",
+    "环形图",
+    "占比图"
+   ],
+   "size": [
+    620,
+    520
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "data",
+     "label": "数据",
+     "type": "table",
+     "default": [
+      [
+       "长间隔",
+       80
+      ],
+      [
+       "短间隔",
+       20
+      ]
+     ],
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": [
+      {
+       "key": "label",
+       "label": "名称",
+       "type": "text"
+      },
+      {
+       "key": "value",
+       "label": "数值",
+       "type": "number"
+      },
+      {
+       "key": "color",
+       "label": "颜色(可选)",
+       "type": "color"
+      }
+     ],
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "donut",
+     "label": "中空比例",
+     "type": "number",
+     "default": 0.58,
+     "min": 0,
+     "max": 0.92,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "start",
+     "label": "起始角",
+     "type": "number",
+     "default": -90,
+     "min": -360,
+     "max": 360,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "labels",
+     "label": "标签",
+     "type": "choice",
+     "default": "outside",
+     "min": null,
+     "max": null,
+     "options": [
+      "outside",
+      "legend",
+      "none"
+     ],
+     "labels": [
+      "外侧标注",
+      "右侧图例",
+      "无"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "percent",
+     "label": "显示百分比",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "highlight",
+     "label": "高亮第几项（0 无）",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 100,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "center",
+     "label": "中心文字",
+     "type": "text",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "labelSize",
+     "label": "标签字号",
+     "type": "number",
+     "default": 26,
+     "min": 8,
+     "max": 80,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "gap",
+     "label": "扇区间隙",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 20,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "name": "时间轴",
+   "category": "数据图表",
+   "desc": "历史演变、发展历程。事件为“时间, 标题, 说明(可选)”。主线先画出，事件依次出现；“当前事件”可打关键帧推进。",
+   "aliases": [
+    "时间线",
+    "历程",
+    "年表"
+   ],
+   "size": [
+    1500,
+    360
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "events",
+     "label": "事件",
+     "type": "table",
+     "default": [
+      [
+       "1969",
+       "阿帕网",
+       "四个节点"
+      ],
+      [
+       "1983",
+       "TCP/IP",
+       "统一协议"
+      ],
+      [
+       "1991",
+       "万维网",
+       "网页诞生"
+      ],
+      [
+       "2007",
+       "智能手机",
+       "移动互联"
+      ]
+     ],
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": [
+      {
+       "key": "time",
+       "label": "时间",
+       "type": "text"
+      },
+      {
+       "key": "title",
+       "label": "标题",
+       "type": "text"
+      },
+      {
+       "key": "desc",
+       "label": "说明",
+       "type": "text"
+      }
+     ],
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "active",
+     "label": "当前事件（0 无）",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 100,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "color",
+     "label": "主色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "size",
+     "label": "字号",
+     "type": "number",
+     "default": 28,
+     "min": 8,
+     "max": 80,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "alternate",
+     "label": "上下交错",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    }
+   ]
+  },
+  {
+   "type": "numberLine",
+   "name": "数轴/刻度尺",
+   "category": "数据图表",
+   "desc": "带刻度的数轴，可放标记点和一个可动的指针（“指针数值”可打关键帧）。适合比例、温度、长度、概率等。",
+   "aliases": [
+    "数轴",
+    "刻度",
+    "标尺"
+   ],
+   "size": [
+    1200,
+    200
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "min",
+     "label": "最小值",
+     "type": "number",
+     "default": 0,
+     "min": -1000000000000,
+     "max": 1000000000000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "max",
+     "label": "最大值",
+     "type": "number",
+     "default": 10,
+     "min": -1000000000000,
+     "max": 1000000000000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "step",
+     "label": "刻度间隔",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 1000000000000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "labelEvery",
+     "label": "每几格标数字",
+     "type": "int",
+     "default": 1,
+     "min": 1,
+     "max": 1000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "unit",
+     "label": "单位",
+     "type": "text",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "markers",
+     "label": "标记（数值, 文字, 颜色）",
+     "type": "table",
+     "default": [],
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": [
+      {
+       "key": "v",
+       "label": "数值",
+       "type": "number"
+      },
+      {
+       "key": "label",
+       "label": "文字",
+       "type": "text"
+      },
+      {
+       "key": "color",
+       "label": "颜色",
+       "type": "color"
+      }
+     ],
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "ranges",
+     "label": "区段（起, 止, 颜色）",
+     "type": "table",
+     "default": [],
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": [
+      {
+       "key": "a",
+       "label": "起",
+       "type": "number"
+      },
+      {
+       "key": "b",
+       "label": "止",
+       "type": "number"
+      },
+      {
+       "key": "color",
+       "label": "颜色",
+       "type": "color"
+      }
+     ],
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "pointer",
+     "label": "指针数值（空则不显示）",
+     "type": "number",
+     "default": null,
+     "min": -1000000000000,
+     "max": 1000000000000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "size",
+     "label": "字号",
+     "type": "number",
+     "default": 24,
+     "min": 8,
+     "max": 80,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "color",
+     "label": "主色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "name": "表格",
+   "category": "数据图表",
+   "desc": "数据/对比表格，首行可作表头。逐行出现，可高亮某一行或某一列（可打关键帧）。",
+   "aliases": [
+    "数据表",
+    "对比表"
+   ],
+   "size": [
+    1000,
+    420
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "rows",
+     "label": "单元格（每行一组）",
+     "type": "grid",
+     "default": [
+      [
+       "方案",
+       "速度",
+       "成本"
+      ],
+      [
+       "A",
+       "快",
+       "高"
+      ],
+      [
+       "B",
+       "中",
+       "低"
+      ]
+     ],
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "header",
+     "label": "首行为表头",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "size",
+     "label": "字号",
+     "type": "number",
+     "default": 28,
+     "min": 8,
+     "max": 80,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "highlightRow",
+     "label": "高亮第几行（0 无）",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 200,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "highlightCol",
+     "label": "高亮第几列（0 无）",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 50,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "color",
+     "label": "强调色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "stripe",
+     "label": "隔行底色",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    }
+   ]
+  },
+  {
+   "type": "plot",
+   "name": "函数曲线",
+   "category": "数据图表",
+   "desc": "在坐标系中画出数学函数 y=f(x,t)，t 默认为镜头时间，可做动态曲线（如行波 sin(2*pi*(x-t))）。只支持数学表达式，安全不执行代码。",
+   "aliases": [
+    "函数图像",
+    "坐标系",
+    "曲线"
+   ],
+   "size": [
+    1000,
+    600
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "funcs",
+     "label": "函数（表达式, 颜色, 名称）",
+     "type": "table",
+     "default": [
+      [
+       "sin(x - t)",
+       "accent",
+       "sin"
+      ],
+      [
+       "0.5*cos(2*x)",
+       "accent2",
+       ""
+      ]
+     ],
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": [
+      {
+       "key": "f",
+       "label": "y =",
+       "type": "text"
+      },
+      {
+       "key": "color",
+       "label": "颜色",
+       "type": "color"
+      },
+      {
+       "key": "name",
+       "label": "名称",
+       "type": "text"
+      }
+     ],
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "xMin",
+     "label": "x 最小",
+     "type": "number",
+     "default": -6.3,
+     "min": -1000000,
+     "max": 1000000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "xMax",
+     "label": "x 最大",
+     "type": "number",
+     "default": 6.3,
+     "min": -1000000,
+     "max": 1000000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "yMin",
+     "label": "y 最小",
+     "type": "number",
+     "default": -1.5,
+     "min": -1000000,
+     "max": 1000000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "yMax",
+     "label": "y 最大",
+     "type": "number",
+     "default": 1.5,
+     "min": -1000000,
+     "max": 1000000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "param",
+     "label": "参数 t（空则用时间）",
+     "type": "number",
+     "default": null,
+     "min": -1000000,
+     "max": 1000000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "speed",
+     "label": "时间倍速",
+     "type": "number",
+     "default": 1,
+     "min": -100,
+     "max": 100,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "grid",
+     "label": "网格",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "axes",
+     "label": "坐标轴",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "width",
+     "label": "线宽",
+     "type": "number",
+     "default": 5,
+     "min": 0.5,
+     "max": 20,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "labels",
+     "label": "刻度数字",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "size",
+     "label": "字号",
+     "type": "number",
+     "default": 20,
+     "min": 8,
+     "max": 60,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "wave",
+   "name": "波形曲线",
+   "category": "科学机制",
+   "desc": "可调周期、振幅、相位、谐波与包络的波形，可叠加第二列波演示干涉与拍频。“时间周期”控制波的移动。",
+   "aliases": [
+    "波形",
+    "正弦波",
+    "波动"
+   ],
+   "size": [
+    1100,
+    420
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "cycles",
+     "label": "空间周期",
+     "type": "number",
+     "default": 2.5,
+     "min": 0.15,
+     "max": 40,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "gain",
+     "label": "振幅",
+     "type": "number",
+     "default": 0.68,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "speed",
+     "label": "时间周期",
+     "type": "number",
+     "default": 1.8,
+     "min": -30,
+     "max": 30,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "harmonic",
+     "label": "二次谐波",
+     "type": "number",
+     "default": 0.2,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "phase",
+     "label": "相位（度）",
+     "type": "number",
+     "default": 0,
+     "min": -360,
+     "max": 360,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "stroke",
+     "label": "线宽",
+     "type": "number",
+     "default": 4,
+     "min": 1,
+     "max": 30,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "envelope",
+     "label": "包络",
+     "type": "choice",
+     "default": "平直",
+     "min": null,
+     "max": null,
+     "options": [
+      "平直",
+      "脉冲"
+     ],
+     "labels": [
+      "平直",
+      "脉冲"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "grid",
+     "label": "参考网格",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "color",
+     "label": "颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "dot",
+     "label": "移动光点",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "second",
+     "label": "叠加第二列波",
+     "type": "bool",
+     "default": false,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "cycles2",
+     "label": "第二列空间周期",
+     "type": "number",
+     "default": 2.7,
+     "min": 0.15,
+     "max": 40,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "speed2",
+     "label": "第二列时间周期",
+     "type": "number",
+     "default": 1.8,
+     "min": -30,
+     "max": 30,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "parts",
+     "label": "同时显示两列分量",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "glow",
+     "label": "光晕",
+     "type": "number",
+     "default": 0.24,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "orbit",
+   "name": "轨道",
+   "category": "科学机制",
+   "desc": "中心体与多个轨道体的倾斜投影公转（行星、卫星、电子壳层示意）。轨道体为“名称, 半径比, 速度, 起始角”。",
+   "aliases": [
+    "公转",
+    "行星轨道",
+    "卫星轨道"
+   ],
+   "size": [
+    760,
+    490
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "bodies",
+     "label": "轨道体",
+     "type": "table",
+     "default": [
+      [
+       "内圈",
+       0.54,
+       1.3,
+       0
+      ],
+      [
+       "外圈",
+       0.92,
+       0.72,
+       145
+      ]
+     ],
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": [
+      {
+       "key": "name",
+       "label": "名称",
+       "type": "text"
+      },
+      {
+       "key": "r",
+       "label": "半径比",
+       "type": "number"
+      },
+      {
+       "key": "speed",
+       "label": "速度",
+       "type": "number"
+      },
+      {
+       "key": "phase",
+       "label": "起始角",
+       "type": "number"
+      }
+     ],
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "tilt",
+     "label": "投影扁率",
+     "type": "number",
+     "default": 0.42,
+     "min": 0.12,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "turns",
+     "label": "公转圈数",
+     "type": "number",
+     "default": 0.65,
+     "min": 0,
+     "max": 40,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "core",
+     "label": "中心体大小",
+     "type": "number",
+     "default": 0.11,
+     "min": 0.02,
+     "max": 0.5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "color",
+     "label": "颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "labelSize",
+     "label": "标签字号",
+     "type": "number",
+     "default": 17,
+     "min": 6,
+     "max": 80,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "glow",
+     "label": "光晕",
+     "type": "number",
+     "default": 0.24,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "particles",
+   "name": "粒子场",
+   "category": "科学机制",
+   "desc": "朝一个方向漂移的粒子群，可表现气流、电流、分子运动、氛围尘埃。",
+   "aliases": [
+    "粒子",
+    "微粒",
+    "气流"
+   ],
+   "size": [
+    1320,
+    620
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "count",
+     "label": "粒子数",
+     "type": "int",
+     "default": 64,
+     "min": 1,
+     "max": 2000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "speed",
+     "label": "漂移速度",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 40,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "angle",
+     "label": "流向角度",
+     "type": "number",
+     "default": -20,
+     "min": -180,
+     "max": 180,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "seed",
+     "label": "随机种子",
+     "type": "int",
+     "default": 7,
+     "min": 0,
+     "max": 99999,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "streak",
+     "label": "尾迹长度",
+     "type": "number",
+     "default": 0.6,
+     "min": 0,
+     "max": 6,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "size",
+     "label": "粒子大小倍数",
+     "type": "number",
+     "default": 1,
+     "min": 0.1,
+     "max": 10,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "color",
+     "label": "颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "glow",
+     "label": "光晕",
+     "type": "number",
+     "default": 0.24,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "name": "折射界面",
+   "category": "科学机制",
+   "desc": "光线在两种介质界面的入射、反射、折射与全反射，按斯涅尔定律实时计算，入射角从初始角变到结束角。",
+   "aliases": [
+    "折射",
+    "光的折射",
+    "全反射"
+   ],
+   "size": [
+    900,
+    510
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "n1",
+     "label": "入射折射率",
+     "type": "number",
+     "default": 1.5,
+     "min": 0.1,
+     "max": 5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "n2",
+     "label": "出射折射率",
+     "type": "number",
+     "default": 1,
+     "min": 0.1,
+     "max": 5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "a0",
+     "label": "初始角",
+     "type": "number",
+     "default": 24,
+     "min": 0,
+     "max": 89,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "a1",
+     "label": "结束角",
+     "type": "number",
+     "default": 58,
+     "min": 0,
+     "max": 89,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "color",
+     "label": "颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "glow",
+     "label": "光晕",
+     "type": "number",
+     "default": 0.24,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "graph",
+   "name": "关系网络",
+   "category": "科学机制",
+   "desc": "节点与有向连线，自动分层排布；连线按“阶段”依次点亮并有光点流动。适合流程、依赖、网络拓扑。",
+   "aliases": [
+    "网络图",
+    "流程网络",
+    "节点图"
+   ],
+   "size": [
+    1060,
+    450
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "nodes",
+     "label": "节点（标识, 标签）",
+     "type": "table",
+     "default": [
+      [
+       "a",
+       "输入"
+      ],
+      [
+       "b",
+       "处理"
+      ],
+      [
+       "c",
+       "输出"
+      ]
+     ],
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": [
+      {
+       "key": "id",
+       "label": "标识",
+       "type": "text"
+      },
+      {
+       "key": "label",
+       "label": "标签",
+       "type": "text"
+      }
+     ],
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "edges",
+     "label": "连线（起点, 终点, 阶段）",
+     "type": "table",
+     "default": [
+      [
+       "a",
+       "b",
+       1
+      ],
+      [
+       "b",
+       "c",
+       2
+      ]
+     ],
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": [
+      {
+       "key": "a",
+       "label": "起点",
+       "type": "text"
+      },
+      {
+       "key": "b",
+       "label": "终点",
+       "type": "text"
+      },
+      {
+       "key": "stage",
+       "label": "阶段",
+       "type": "number"
+      }
+     ],
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "layout",
+     "label": "排列方向",
+     "type": "choice",
+     "default": "横向",
+     "min": null,
+     "max": null,
+     "options": [
+      "横向",
+      "纵向"
+     ],
+     "labels": [
+      "横向",
+      "纵向"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "radius",
+     "label": "节点大小",
+     "type": "number",
+     "default": 1,
+     "min": 0.3,
+     "max": 3,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "color",
+     "label": "颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "glow",
+     "label": "光晕",
+     "type": "number",
+     "default": 0.24,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "orb",
+   "name": "立体图形",
+   "category": "科学机制",
+   "desc": "带受光方向的立体感图形（球、圆环、圆盘、六边形、圆角板、菱形、矩形），可选釉面、拉丝金属、哑光、发光、纯色质感。",
+   "aliases": [
+    "球体",
+    "立体",
+    "几何体"
+   ],
+   "size": [
+    240,
+    240
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "geometry",
+     "label": "形态",
+     "type": "choice",
+     "default": "球体",
+     "min": null,
+     "max": null,
+     "options": [
+      "球体",
+      "圆环",
+      "圆盘",
+      "六边形",
+      "圆角板",
+      "菱形",
+      "矩形"
+     ],
+     "labels": [
+      "球体",
+      "圆环",
+      "圆盘",
+      "六边形",
+      "圆角板",
+      "菱形",
+      "矩形"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "material",
+     "label": "表面",
+     "type": "choice",
+     "default": "釉面",
+     "min": null,
+     "max": null,
+     "options": [
+      "釉面",
+      "拉丝金属",
+      "哑光",
+      "发光",
+      "纯色"
+     ],
+     "labels": [
+      "釉面",
+      "拉丝金属",
+      "哑光",
+      "发光",
+      "纯色"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "light",
+     "label": "主光方向",
+     "type": "number",
+     "default": -42,
+     "min": -180,
+     "max": 180,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "detail",
+     "label": "纹理强度",
+     "type": "number",
+     "default": 0.5,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "color",
+     "label": "颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "glow",
+     "label": "光晕",
+     "type": "number",
+     "default": 0.24,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "name": "数量图（旧版样式）",
+   "category": "数据图表",
+   "desc": "1.0 版的横向数量图，保留用于旧工程。",
+   "aliases": [
+    "数量图"
+   ],
+   "size": [
+    850,
+    400
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "values",
+     "label": "名称与数值",
+     "type": "table",
+     "default": [
+      [
+       "甲",
+       72
+      ],
+      [
+       "乙",
+       48
+      ],
+      [
+       "丙",
+       31
+      ]
+     ],
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": [
+      {
+       "key": "n",
+       "label": "名称",
+       "type": "text"
+      },
+      {
+       "key": "v",
+       "label": "数值",
+       "type": "number"
+      }
+     ],
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "unit",
+     "label": "单位",
+     "type": "text",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "cap",
+     "label": "固定量程（0 自动）",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 1000000000000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "color",
+     "label": "颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "glow",
+     "label": "光晕",
+     "type": "number",
+     "default": 0.24,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "bgGradient",
+   "name": "渐变背景",
+   "category": "背景",
+   "desc": "底色 + 柔和光区 + 辅助色光，缓慢漂移，适合大多数镜头。",
+   "aliases": [],
+   "size": [
+    400,
+    240
+   ],
+   "background": true,
+   "container": false,
+   "props": [
+    {
+     "key": "color1",
+     "label": "底色",
+     "type": "color",
+     "default": "bg",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "color2",
+     "label": "光区颜色",
+     "type": "color",
+     "default": "bg2",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "cx",
+     "label": "光区位置（横）",
+     "type": "number",
+     "default": 0.7,
+     "min": -0.5,
+     "max": 1.5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "cy",
+     "label": "光区位置（纵）",
+     "type": "number",
+     "default": 0.36,
+     "min": -0.5,
+     "max": 1.5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "glow",
+     "label": "辅助光强度",
+     "type": "number",
+     "default": 0.12,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "glowColor",
+     "label": "辅助光颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "drift",
+     "label": "缓慢漂移",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "vignette",
+     "label": "暗角",
+     "type": "number",
+     "default": 0.35,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "grain",
+     "label": "胶片颗粒",
+     "type": "number",
+     "default": 0.03,
+     "min": 0,
+     "max": 0.3,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "bgGrid",
+   "name": "网格背景",
+   "category": "背景",
+   "desc": "科技感网格，可选交点十字与透视地面。",
+   "aliases": [],
+   "size": [
+    400,
+    240
+   ],
+   "background": true,
+   "container": false,
+   "props": [
+    {
+     "key": "color1",
+     "label": "底色",
+     "type": "color",
+     "default": "bg",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "color2",
+     "label": "光区颜色",
+     "type": "color",
+     "default": "bg2",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "cx",
+     "label": "光区位置（横）",
+     "type": "number",
+     "default": 0.7,
+     "min": -0.5,
+     "max": 1.5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "cy",
+     "label": "光区位置（纵）",
+     "type": "number",
+     "default": 0.36,
+     "min": -0.5,
+     "max": 1.5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "glow",
+     "label": "辅助光强度",
+     "type": "number",
+     "default": 0.12,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "glowColor",
+     "label": "辅助光颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "drift",
+     "label": "缓慢漂移",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "vignette",
+     "label": "暗角",
+     "type": "number",
+     "default": 0.35,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "grain",
+     "label": "胶片颗粒",
+     "type": "number",
+     "default": 0.03,
+     "min": 0,
+     "max": 0.3,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "spacing",
+     "label": "网格间距",
+     "type": "number",
+     "default": 80,
+     "min": 10,
+     "max": 400,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "lineOpacity",
+     "label": "线条不透明度",
+     "type": "number",
+     "default": 0.08,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "crosses",
+     "label": "交点十字",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "perspective",
+     "label": "透视地面",
+     "type": "bool",
+     "default": false,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    }
+   ]
+  },
+  {
+   "type": "bgStars",
+   "name": "星空背景",
+   "category": "背景",
+   "desc": "深空星点，轻微闪烁与漂移。适合宇宙、卫星、物理主题。",
+   "aliases": [],
+   "size": [
+    400,
+    240
+   ],
+   "background": true,
+   "container": false,
+   "props": [
+    {
+     "key": "color1",
+     "label": "底色",
+     "type": "color",
+     "default": "bg",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "color2",
+     "label": "光区颜色",
+     "type": "color",
+     "default": "bg2",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "cx",
+     "label": "光区位置（横）",
+     "type": "number",
+     "default": 0.7,
+     "min": -0.5,
+     "max": 1.5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "cy",
+     "label": "光区位置（纵）",
+     "type": "number",
+     "default": 0.36,
+     "min": -0.5,
+     "max": 1.5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "glow",
+     "label": "辅助光强度",
+     "type": "number",
+     "default": 0.12,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "glowColor",
+     "label": "辅助光颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "drift",
+     "label": "缓慢漂移",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "vignette",
+     "label": "暗角",
+     "type": "number",
+     "default": 0.35,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "grain",
+     "label": "胶片颗粒",
+     "type": "number",
+     "default": 0.03,
+     "min": 0,
+     "max": 0.3,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "count",
+     "label": "星点数",
+     "type": "int",
+     "default": 360,
+     "min": 0,
+     "max": 3000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "twinkle",
+     "label": "闪烁",
+     "type": "number",
+     "default": 0.4,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "seed",
+     "label": "随机种子",
+     "type": "int",
+     "default": 5,
+     "min": 0,
+     "max": 99999,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "bgBlobs",
+   "name": "光斑背景",
+   "category": "背景",
+   "desc": "几团柔和的彩色光斑缓慢流动，现代感强，适合标题与概念镜头。",
+   "aliases": [],
+   "size": [
+    400,
+    240
+   ],
+   "background": true,
+   "container": false,
+   "props": [
+    {
+     "key": "color1",
+     "label": "底色",
+     "type": "color",
+     "default": "bg",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "color2",
+     "label": "光区颜色",
+     "type": "color",
+     "default": "bg2",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "cx",
+     "label": "光区位置（横）",
+     "type": "number",
+     "default": 0.7,
+     "min": -0.5,
+     "max": 1.5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "cy",
+     "label": "光区位置（纵）",
+     "type": "number",
+     "default": 0.36,
+     "min": -0.5,
+     "max": 1.5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "glow",
+     "label": "辅助光强度",
+     "type": "number",
+     "default": 0.12,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "glowColor",
+     "label": "辅助光颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "drift",
+     "label": "缓慢漂移",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "vignette",
+     "label": "暗角",
+     "type": "number",
+     "default": 0.35,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "grain",
+     "label": "胶片颗粒",
+     "type": "number",
+     "default": 0.03,
+     "min": 0,
+     "max": 0.3,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "intensity",
+     "label": "光斑强度",
+     "type": "number",
+     "default": 0.32,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "speed",
+     "label": "流动速度",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "bgDots",
+   "name": "点阵背景",
+   "category": "背景",
+   "desc": "规则点阵，向四周渐隐，简洁的信息图背景。",
+   "aliases": [],
+   "size": [
+    400,
+    240
+   ],
+   "background": true,
+   "container": false,
+   "props": [
+    {
+     "key": "color1",
+     "label": "底色",
+     "type": "color",
+     "default": "bg",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "color2",
+     "label": "光区颜色",
+     "type": "color",
+     "default": "bg2",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "cx",
+     "label": "光区位置（横）",
+     "type": "number",
+     "default": 0.7,
+     "min": -0.5,
+     "max": 1.5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "cy",
+     "label": "光区位置（纵）",
+     "type": "number",
+     "default": 0.36,
+     "min": -0.5,
+     "max": 1.5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "glow",
+     "label": "辅助光强度",
+     "type": "number",
+     "default": 0.12,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "glowColor",
+     "label": "辅助光颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "drift",
+     "label": "缓慢漂移",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "vignette",
+     "label": "暗角",
+     "type": "number",
+     "default": 0.35,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "grain",
+     "label": "胶片颗粒",
+     "type": "number",
+     "default": 0.03,
+     "min": 0,
+     "max": 0.3,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "spacing",
+     "label": "点距",
+     "type": "number",
+     "default": 36,
+     "min": 8,
+     "max": 200,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "dot",
+     "label": "点大小",
+     "type": "number",
+     "default": 1.6,
+     "min": 0.5,
+     "max": 10,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "dotOpacity",
+     "label": "点不透明度",
+     "type": "number",
+     "default": 0.22,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "bgSolid",
+   "name": "纯色背景",
+   "category": "背景",
+   "desc": "单一颜色。",
+   "aliases": [],
+   "size": [
+    400,
+    240
+   ],
+   "background": true,
+   "container": false,
+   "props": [
+    {
+     "key": "color1",
+     "label": "颜色",
+     "type": "color",
+     "default": "bg",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "vignette",
+     "label": "暗角",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "grain",
+     "label": "胶片颗粒",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 0.3,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "bgImage",
+   "name": "图片背景",
+   "category": "背景",
+   "desc": "以一张图片（如 ComfyUI 生成的场景图）铺满背景，可压暗、模糊，突出前景图形。",
+   "aliases": [],
+   "size": [
+    400,
+    240
+   ],
+   "background": true,
+   "container": false,
+   "props": [
+    {
+     "key": "asset",
+     "label": "图片素材",
+     "type": "asset",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": "image",
+     "anim": false
+    },
+    {
+     "key": "darken",
+     "label": "压暗",
+     "type": "number",
+     "default": 0.35,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "blur",
+     "label": "模糊",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 60,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "zoom",
+     "label": "缓慢推进",
+     "type": "number",
+     "default": 0.04,
+     "min": 0,
+     "max": 0.5,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "vignette",
+     "label": "暗角",
+     "type": "number",
+     "default": 0.4,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "grain",
+     "label": "胶片颗粒",
+     "type": "number",
+     "default": 0.02,
+     "min": 0,
+     "max": 0.3,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "bgVideo",
+   "name": "视频背景",
+   "category": "背景",
+   "desc": "以视频片段（如 ComfyUI 生成的视频）作背景，可压暗。",
+   "aliases": [],
+   "size": [
+    400,
+    240
+   ],
+   "background": true,
+   "container": false,
+   "props": [
+    {
+     "key": "asset",
+     "label": "视频素材",
+     "type": "asset",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": "video",
+     "anim": false
+    },
+    {
+     "key": "trim",
+     "label": "起点/秒",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 36000,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "speed",
+     "label": "速度",
+     "type": "number",
+     "default": 1,
+     "min": 0.05,
+     "max": 8,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "darken",
+     "label": "压暗",
+     "type": "number",
+     "default": 0.35,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "vignette",
+     "label": "暗角",
+     "type": "number",
+     "default": 0.4,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "grain",
+     "label": "胶片颗粒",
+     "type": "number",
+     "default": 0.02,
+     "min": 0,
+     "max": 0.3,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "bgLegacy",
+   "name": "旧版背景",
+   "category": "背景",
+   "desc": "1.0 版工程的背景样式，迁移时自动使用。",
+   "aliases": [],
+   "size": [
+    400,
+    240
+   ],
+   "background": true,
+   "container": false,
+   "props": [
+    {
+     "key": "kind",
+     "label": "样式",
+     "type": "choice",
+     "default": "渐变",
+     "min": null,
+     "max": null,
+     "options": [
+      "渐变",
+      "星尘",
+      "精密网格",
+      "素色"
+     ],
+     "labels": [
+      "渐变",
+      "星尘",
+      "精密网格",
+      "素色"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "vignette",
+     "label": "暗角",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "grain",
+     "label": "胶片颗粒",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 0.3,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    }
+   ]
+  },
+  {
+   "type": "model3d",
+   "name": "实时三维模型",
+   "category": "三维",
+   "desc": "直接渲染 GLB 三维模型：环绕镜头、拆解爆炸图、剖切看内部、透视外壳、部件高亮、材质替换与三种布光。参数都可打关键帧。显卡上实时计算。",
+   "aliases": [
+    "三维模型",
+    "3D模型",
+    "模型"
+   ],
+   "size": [
+    900,
+    680
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "asset",
+     "label": "模型素材（GLB）",
+     "type": "asset",
+     "default": "builtin:coupling.glb",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": "model",
+     "anim": false
+    },
+    {
+     "key": "yaw",
+     "label": "水平角度",
+     "type": "number",
+     "default": 28,
+     "min": -3600,
+     "max": 3600,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "pitch",
+     "label": "俯仰角度",
+     "type": "number",
+     "default": 18,
+     "min": -89,
+     "max": 89,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "spin",
+     "label": "出场期间环绕角度",
+     "type": "number",
+     "default": 24,
+     "min": -3600,
+     "max": 3600,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "rotateSpeed",
+     "label": "持续自转（度/秒）",
+     "type": "number",
+     "default": 0,
+     "min": -720,
+     "max": 720,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "distance",
+     "label": "镜头距离",
+     "type": "number",
+     "default": 1,
+     "min": 0.2,
+     "max": 10,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "fov",
+     "label": "视角（度）",
+     "type": "number",
+     "default": 30,
+     "min": 8,
+     "max": 90,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "panX",
+     "label": "画面横移",
+     "type": "number",
+     "default": 0,
+     "min": -2,
+     "max": 2,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "panY",
+     "label": "画面竖移",
+     "type": "number",
+     "default": 0,
+     "min": -2,
+     "max": 2,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "rig",
+     "label": "布光",
+     "type": "choice",
+     "default": "warmCool",
+     "min": null,
+     "max": null,
+     "options": [
+      "warmCool",
+      "softbox",
+      "rim",
+      "studio"
+     ],
+     "labels": [
+      "冷暖轮廓",
+      "柔光棚",
+      "侧逆光",
+      "标准三点"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "material",
+     "label": "材质",
+     "type": "choice",
+     "default": "original",
+     "min": null,
+     "max": null,
+     "options": [
+      "original",
+      "aluminum",
+      "steel",
+      "copper",
+      "gold",
+      "ceramic",
+      "clay",
+      "plastic",
+      "tint"
+     ],
+     "labels": [
+      "原材质",
+      "拉丝铝",
+      "钢",
+      "铜",
+      "金",
+      "陶瓷",
+      "白模（黏土）",
+      "塑料",
+      "按颜色着色"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "tint",
+     "label": "着色颜色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "exposure",
+     "label": "曝光",
+     "type": "number",
+     "default": 1,
+     "min": 0.1,
+     "max": 4,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "explode",
+     "label": "拆解程度",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 6,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "axis",
+     "label": "拆解方向（Blender 轴）",
+     "type": "choice",
+     "default": "Z",
+     "min": null,
+     "max": null,
+     "options": [
+      "X",
+      "Y",
+      "Z"
+     ],
+     "labels": [
+      "X",
+      "Y",
+      "Z（竖直）"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "parts",
+     "label": "部件位移（部件名, 位移）",
+     "type": "table",
+     "default": [],
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": [
+      {
+       "key": "name",
+       "label": "部件名",
+       "type": "text"
+      },
+      {
+       "key": "d",
+       "label": "位移",
+       "type": "number"
+      }
+     ],
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "highlight",
+     "label": "高亮部件名",
+     "type": "text",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "highlightColor",
+     "label": "高亮颜色",
+     "type": "color",
+     "default": "accent2",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "highlightAmount",
+     "label": "高亮强度",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "cut",
+     "label": "剖切",
+     "type": "choice",
+     "default": "none",
+     "min": null,
+     "max": null,
+     "options": [
+      "none",
+      "x",
+      "y",
+      "z"
+     ],
+     "labels": [
+      "不剖切",
+      "沿 X",
+      "沿竖直方向",
+      "沿前后方向"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "cutPos",
+     "label": "剖切位置",
+     "type": "number",
+     "default": 0,
+     "min": -1.2,
+     "max": 1.2,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "capColor",
+     "label": "剖面颜色",
+     "type": "color",
+     "default": "accent2",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "xray",
+     "label": "外壳透视",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "solidParts",
+     "label": "透视时保持实体的部件（逗号分隔）",
+     "type": "text",
+     "default": "",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "shadow",
+     "label": "地面阴影",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    }
+   ]
+  },
+  {
+   "type": "badge",
+   "name": "徽章",
+   "category": "图解",
+   "desc": "圆形或圆角方形徽章，中间是数字或短文字。常用于步骤序号、标注编号、数量提示。（扩展组件示例）",
+   "aliases": [
+    "数字徽章",
+    "序号"
+   ],
+   "size": [
+    120,
+    120
+   ],
+   "background": false,
+   "container": false,
+   "props": [
+    {
+     "key": "text",
+     "label": "文字",
+     "type": "text",
+     "default": "1",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "shape",
+     "label": "形状",
+     "type": "choice",
+     "default": "circle",
+     "min": null,
+     "max": null,
+     "options": [
+      "circle",
+      "rounded"
+     ],
+     "labels": [
+      "圆形",
+      "圆角方形"
+     ],
+     "columns": null,
+     "kind": null,
+     "anim": false
+    },
+    {
+     "key": "fill",
+     "label": "底色",
+     "type": "color",
+     "default": "accent",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "color",
+     "label": "文字颜色",
+     "type": "color",
+     "default": "bg",
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": true
+    },
+    {
+     "key": "ring",
+     "label": "外环",
+     "type": "bool",
+     "default": true,
+     "min": null,
+     "max": null,
+     "options": null,
+     "labels": null,
+     "columns": null,
+     "kind": null,
+     "anim": false
+    }
+   ]
+  }
+ ],
+ "presets": [
+  {
+   "id": "fadeIn",
+   "name": "淡入",
+   "group": "in",
+   "dur": 0.6,
+   "opts": []
+  },
+  {
+   "id": "rise",
+   "name": "浮起",
+   "group": "in",
+   "dur": 0.7,
+   "opts": [
+    {
+     "key": "dist",
+     "label": "距离",
+     "type": "number",
+     "default": 40,
+     "options": null,
+     "labels": null
+    }
+   ]
+  },
+  {
+   "id": "grow",
+   "name": "放大浮现",
+   "group": "in",
+   "dur": 0.7,
+   "opts": [
+    {
+     "key": "from",
+     "label": "起始比例",
+     "type": "number",
+     "default": 0.85,
+     "options": null,
+     "labels": null
+    }
+   ]
+  },
+  {
+   "id": "slideIn",
+   "name": "滑入",
+   "group": "in",
+   "dur": 0.7,
+   "opts": [
+    {
+     "key": "dir",
+     "label": "方向",
+     "type": "choice",
+     "default": "left",
+     "options": [
+      "left",
+      "right",
+      "up",
+      "down"
+     ],
+     "labels": [
+      "从左",
+      "从右",
+      "从上",
+      "从下"
+     ]
+    },
+    {
+     "key": "dist",
+     "label": "距离",
+     "type": "number",
+     "default": 160,
+     "options": null,
+     "labels": null
+    }
+   ]
+  },
+  {
+   "id": "popIn",
+   "name": "弹出",
+   "group": "in",
+   "dur": 0.55,
+   "opts": []
+  },
+  {
+   "id": "zoomIn",
+   "name": "放大进入",
+   "group": "in",
+   "dur": 0.8,
+   "opts": []
+  },
+  {
+   "id": "blurIn",
+   "name": "模糊进入",
+   "group": "in",
+   "dur": 0.8,
+   "opts": []
+  },
+  {
+   "id": "drawOn",
+   "name": "描绘",
+   "group": "in",
+   "dur": 1.2,
+   "opts": []
+  },
+  {
+   "id": "typewriter",
+   "name": "打字",
+   "group": "in",
+   "dur": 1.5,
+   "opts": []
+  },
+  {
+   "id": "wipeIn",
+   "name": "擦除显现",
+   "group": "in",
+   "dur": 0.8,
+   "opts": [
+    {
+     "key": "dir",
+     "label": "方向",
+     "type": "choice",
+     "default": "left",
+     "options": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "center"
+     ],
+     "labels": [
+      "从左",
+      "从右",
+      "从下",
+      "从上",
+      "从中心"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flipIn",
+   "name": "翻转进入",
+   "group": "in",
+   "dur": 0.6,
+   "opts": []
+  },
+  {
+   "id": "dropIn",
+   "name": "落下",
+   "group": "in",
+   "dur": 0.9,
+   "opts": [
+    {
+     "key": "dist",
+     "label": "高度",
+     "type": "number",
+     "default": 220,
+     "options": null,
+     "labels": null
+    }
+   ]
+  },
+  {
+   "id": "spinIn",
+   "name": "旋入",
+   "group": "in",
+   "dur": 0.8,
+   "opts": []
+  },
+  {
+   "id": "pulse",
+   "name": "脉冲",
+   "group": "emph",
+   "dur": 0.6,
+   "opts": [
+    {
+     "key": "amp",
+     "label": "幅度",
+     "type": "number",
+     "default": 0.12,
+     "options": null,
+     "labels": null
+    }
+   ]
+  },
+  {
+   "id": "shake",
+   "name": "抖动",
+   "group": "emph",
+   "dur": 0.5,
+   "opts": [
+    {
+     "key": "amp",
+     "label": "幅度",
+     "type": "number",
+     "default": 14,
+     "options": null,
+     "labels": null
+    }
+   ]
+  },
+  {
+   "id": "wiggle",
+   "name": "摆动",
+   "group": "emph",
+   "dur": 0.8,
+   "opts": [
+    {
+     "key": "amp",
+     "label": "角度",
+     "type": "number",
+     "default": 8,
+     "options": null,
+     "labels": null
+    }
+   ]
+  },
+  {
+   "id": "bounce",
+   "name": "跳动",
+   "group": "emph",
+   "dur": 0.8,
+   "opts": [
+    {
+     "key": "amp",
+     "label": "高度",
+     "type": "number",
+     "default": 30,
+     "options": null,
+     "labels": null
+    }
+   ]
+  },
+  {
+   "id": "flash",
+   "name": "发光闪烁",
+   "group": "emph",
+   "dur": 0.8,
+   "opts": []
+  },
+  {
+   "id": "highlight",
+   "name": "高亮变色",
+   "group": "emph",
+   "dur": 1,
+   "opts": [
+    {
+     "key": "color",
+     "label": "颜色",
+     "type": "color",
+     "default": "accent2",
+     "options": null,
+     "labels": null
+    }
+   ]
+  },
+  {
+   "id": "breathe",
+   "name": "呼吸",
+   "group": "loop",
+   "dur": 0,
+   "opts": [
+    {
+     "key": "amp",
+     "label": "幅度",
+     "type": "number",
+     "default": 0.04,
+     "options": null,
+     "labels": null
+    },
+    {
+     "key": "period",
+     "label": "周期/秒",
+     "type": "number",
+     "default": 2.4,
+     "options": null,
+     "labels": null
+    }
+   ]
+  },
+  {
+   "id": "float",
+   "name": "漂浮",
+   "group": "loop",
+   "dur": 0,
+   "opts": [
+    {
+     "key": "amp",
+     "label": "幅度",
+     "type": "number",
+     "default": 10,
+     "options": null,
+     "labels": null
+    },
+    {
+     "key": "period",
+     "label": "周期/秒",
+     "type": "number",
+     "default": 3,
+     "options": null,
+     "labels": null
+    }
+   ]
+  },
+  {
+   "id": "spin",
+   "name": "持续旋转",
+   "group": "loop",
+   "dur": 0,
+   "opts": [
+    {
+     "key": "period",
+     "label": "一圈/秒",
+     "type": "number",
+     "default": 6,
+     "options": null,
+     "labels": null
+    }
+   ]
+  },
+  {
+   "id": "blink",
+   "name": "闪烁",
+   "group": "loop",
+   "dur": 0,
+   "opts": [
+    {
+     "key": "period",
+     "label": "周期/秒",
+     "type": "number",
+     "default": 1,
+     "options": null,
+     "labels": null
+    }
+   ]
+  },
+  {
+   "id": "fadeOut",
+   "name": "淡出",
+   "group": "out",
+   "dur": 0.5,
+   "opts": []
+  },
+  {
+   "id": "sink",
+   "name": "下沉消失",
+   "group": "out",
+   "dur": 0.6,
+   "opts": []
+  },
+  {
+   "id": "slideOut",
+   "name": "滑出",
+   "group": "out",
+   "dur": 0.6,
+   "opts": [
+    {
+     "key": "dir",
+     "label": "方向",
+     "type": "choice",
+     "default": "right",
+     "options": [
+      "left",
+      "right",
+      "up",
+      "down"
+     ],
+     "labels": [
+      "向左",
+      "向右",
+      "向上",
+      "向下"
+     ]
+    },
+    {
+     "key": "dist",
+     "label": "距离",
+     "type": "number",
+     "default": 160,
+     "options": null,
+     "labels": null
+    }
+   ]
+  },
+  {
+   "id": "popOut",
+   "name": "缩小消失",
+   "group": "out",
+   "dur": 0.45,
+   "opts": []
+  },
+  {
+   "id": "zoomOut",
+   "name": "放大消失",
+   "group": "out",
+   "dur": 0.6,
+   "opts": []
+  },
+  {
+   "id": "blurOut",
+   "name": "模糊消失",
+   "group": "out",
+   "dur": 0.6,
+   "opts": []
+  },
+  {
+   "id": "wipeOut",
+   "name": "擦除消失",
+   "group": "out",
+   "dur": 0.7,
+   "opts": [
+    {
+     "key": "dir",
+     "label": "方向",
+     "type": "choice",
+     "default": "left",
+     "options": [
+      "left",
+      "right",
+      "up",
+      "down"
+     ],
+     "labels": [
+      "向左",
+      "向右",
+      "向上",
+      "向下"
+     ]
+    }
+   ]
+  }
+ ],
+ "eases": {
+  "linear": "线性",
+  "in": "缓入",
+  "out": "缓出",
+  "inOut": "缓入缓出",
+  "smooth": "平滑",
+  "sineInOut": "正弦缓动",
+  "quintOut": "强缓出",
+  "expoOut": "急停",
+  "expoInOut": "急起急停",
+  "backOut": "回弹",
+  "backIn": "蓄力",
+  "backInOut": "蓄力回弹",
+  "elastic": "弹性",
+  "bounce": "弹跳",
+  "step": "阶跃"
+ },
+ "transitions": {
+  "cut": "切换",
+  "fade": "经底色过渡",
+  "fadeIn": "从底色淡入",
+  "crossfade": "叠化",
+  "wipe": "擦除",
+  "slide": "推移",
+  "zoom": "缩放穿越",
+  "blur": "模糊叠化",
+  "iris": "圆形展开"
+ },
+ "tokens": {
+  "bg": "背景",
+  "bg2": "背景2",
+  "panel": "面板",
+  "text": "正文",
+  "muted": "次要",
+  "accent": "主色",
+  "accent2": "辅色",
+  "accent3": "第三色",
+  "good": "正向",
+  "warn": "警示",
+  "bad": "负向",
+  "line": "线条"
+ },
+ "styles": [
+  {
+   "id": "深海蓝",
+   "dark": true,
+   "colors": {
+    "bg": "#08142a",
+    "bg2": "#173061",
+    "panel": "#132a52",
+    "text": "#f3f6fb",
+    "muted": "#9db0cc",
+    "accent": "#5cc8ff",
+    "accent2": "#ffb35c",
+    "accent3": "#9b8cff",
+    "good": "#4fd1a5",
+    "warn": "#ffd166",
+    "bad": "#ff6b6b",
+    "line": "#2d4a7a"
+   }
+  },
+  {
+   "id": "石墨",
+   "dark": true,
+   "colors": {
+    "bg": "#0f1114",
+    "bg2": "#22262e",
+    "panel": "#1d2128",
+    "text": "#f4f4f5",
+    "muted": "#a1a1aa",
+    "accent": "#22d3ee",
+    "accent2": "#f59e0b",
+    "accent3": "#a78bfa",
+    "good": "#34d399",
+    "warn": "#fbbf24",
+    "bad": "#f87171",
+    "line": "#3a3f48"
+   }
+  },
+  {
+   "id": "科技紫",
+   "dark": true,
+   "colors": {
+    "bg": "#0c0a1d",
+    "bg2": "#251a52",
+    "panel": "#1b1540",
+    "text": "#f5f3ff",
+    "muted": "#a8a0d4",
+    "accent": "#8b6cff",
+    "accent2": "#00e0b8",
+    "accent3": "#ff5ca8",
+    "good": "#00e0b8",
+    "warn": "#ffc857",
+    "bad": "#ff5c7a",
+    "line": "#3a2f73"
+   }
+  },
+  {
+   "id": "森绿",
+   "dark": true,
+   "colors": {
+    "bg": "#0b1712",
+    "bg2": "#173a2a",
+    "panel": "#13301f",
+    "text": "#eef6ee",
+    "muted": "#9fbaa8",
+    "accent": "#7bd389",
+    "accent2": "#f2c14e",
+    "accent3": "#62b6e8",
+    "good": "#7bd389",
+    "warn": "#f2c14e",
+    "bad": "#ef6f6c",
+    "line": "#2a5040"
+   }
+  },
+  {
+   "id": "晨光",
+   "dark": false,
+   "colors": {
+    "bg": "#eef1f7",
+    "bg2": "#ffffff",
+    "panel": "#ffffff",
+    "text": "#131722",
+    "muted": "#5b6475",
+    "accent": "#2f6bff",
+    "accent2": "#ff7a45",
+    "accent3": "#12b886",
+    "good": "#12b886",
+    "warn": "#f59f00",
+    "bad": "#e03131",
+    "line": "#d3d9e4"
+   }
+  },
+  {
+   "id": "纸白",
+   "dark": false,
+   "colors": {
+    "bg": "#f0ebdf",
+    "bg2": "#fffcf3",
+    "panel": "#fffdf7",
+    "text": "#1c2c32",
+    "muted": "#4f6669",
+    "accent": "#16686c",
+    "accent2": "#ad513b",
+    "accent3": "#3d5a99",
+    "good": "#2e7d4f",
+    "warn": "#b7791f",
+    "bad": "#c0392b",
+    "line": "#cfc5b0"
+   }
+  },
+  {
+   "id": "深海蓝（旧版）",
+   "dark": true,
+   "colors": {
+    "bg": "#091123",
+    "bg2": "#1c3053",
+    "panel": "#14264a",
+    "text": "#f6f2e8",
+    "muted": "#b0bdd1",
+    "accent": "#80c9fc",
+    "accent2": "#ffc787",
+    "accent3": "#b5aff8",
+    "good": "#82dfcf",
+    "warn": "#ffc787",
+    "bad": "#f58a9b",
+    "line": "#2d4166"
+   }
+  },
+  {
+   "id": "午夜青",
+   "dark": true,
+   "colors": {
+    "bg": "#07141d",
+    "bg2": "#163440",
+    "panel": "#10303b",
+    "text": "#f5f1df",
+    "muted": "#a8bdc1",
+    "accent": "#9af1dd",
+    "accent2": "#ffad70",
+    "accent3": "#7fb7ff",
+    "good": "#7ee2a8",
+    "warn": "#ffd27a",
+    "bad": "#ff7b72",
+    "line": "#24505c"
+   }
+  },
+  {
+   "id": "暖砂",
+   "dark": true,
+   "colors": {
+    "bg": "#241b1c",
+    "bg2": "#493533",
+    "panel": "#3a2a29",
+    "text": "#fff3df",
+    "muted": "#d5bab1",
+    "accent": "#f3cf8f",
+    "accent2": "#dc909d",
+    "accent3": "#9fc6e8",
+    "good": "#9fd8a8",
+    "warn": "#f3cf8f",
+    "bad": "#e5797a",
+    "line": "#5b4542"
+   }
+  },
+  {
+   "id": "苍兰",
+   "dark": true,
+   "colors": {
+    "bg": "#141325",
+    "bg2": "#353148",
+    "panel": "#24213a",
+    "text": "#f2ecfa",
+    "muted": "#bcb6d1",
+    "accent": "#b5aff8",
+    "accent2": "#82dfcf",
+    "accent3": "#f7b0c8",
+    "good": "#82dfcf",
+    "warn": "#f7d08a",
+    "bad": "#f58a9b",
+    "line": "#45405e"
+   }
+  }
+ ],
+ "baseAnim": {
+  "x": "水平位置",
+  "y": "垂直位置",
+  "w": "宽度",
+  "h": "高度",
+  "rot": "旋转",
+  "scale": "缩放",
+  "sx": "横向缩放",
+  "sy": "纵向缩放",
+  "opacity": "不透明度",
+  "z": "景深",
+  "reveal": "显现进度",
+  "blur": "模糊",
+  "glow": "发光",
+  "shadow": "阴影",
+  "tint": "着色强度"
+ }
+}

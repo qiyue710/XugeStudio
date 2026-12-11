@@ -1,0 +1,1672 @@
+{
+ "format": "xuge-studio",
+ "schema": 2,
+ "name": "听见拍频",
+ "fps": 24,
+ "width": 1920,
+ "height": 1080,
+ "style": "午夜青",
+ "assets": {
+  "assets/169b4a23ecff463d688d.glb": {
+   "name": "双音叉.glb",
+   "kind": "model"
+  },
+  "assets/5e0ea62cd6ee3e6efd00.wav": {
+   "name": "拍频_听辨音轨.wav",
+   "kind": "audio"
+  },
+  "assets/c784c68910bfb6daefe0.wav": {
+   "name": "220Hz.wav",
+   "kind": "audio"
+  },
+  "assets/8ca8b29f7c72f038075a.wav": {
+   "name": "222Hz.wav",
+   "kind": "audio"
+  },
+  "assets/06caccd840c11d67bb71.wav": {
+   "name": "两个纯音叠加.wav",
+   "kind": "audio"
+  }
+ },
+ "tracks": {
+  "audio": [
+   {
+    "id": "a09170631",
+    "asset": "assets/5e0ea62cd6ee3e6efd00.wav",
+    "start": 0,
+    "offset": 0,
+    "volume": 0.87,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "label": "音轨"
+   }
+  ],
+  "captions": []
+ },
+ "captionStyle": {
+  "enabled": true,
+  "size": 44,
+  "position": "bottom",
+  "box": true
+ },
+ "shots": [
+  {
+   "id": "b80dff5a34ca",
+   "name": "听见起伏",
+   "duration": 3.5,
+   "style": "午夜青",
+   "background": {
+    "type": "bgLegacy",
+    "props": {
+     "kind": "渐变",
+     "vignette": 0,
+     "grain": 0
+    },
+    "z": 1000000
+   },
+   "camera": {
+    "x": 0,
+    "y": 0,
+    "zoom": 1,
+    "keys": {
+     "x": [
+      [
+       0,
+       0,
+       "smooth"
+      ],
+      [
+       3.5,
+       21.599999999999998
+      ]
+     ],
+     "y": [
+      [
+       0,
+       0,
+       "smooth"
+      ],
+      [
+       3.5,
+       0
+      ]
+     ],
+     "zoom": [
+      [
+       0,
+       1,
+       "smooth"
+      ],
+      [
+       3.5,
+       1.08
+      ]
+     ]
+    },
+    "rot": 0,
+    "focus": 0,
+    "dof": 0,
+    "shake": 0
+   },
+   "transition": {
+    "type": "cut",
+    "duration": 0.5,
+    "ease": "smooth"
+   },
+   "layers": [
+    {
+     "id": "16db53553c5e",
+     "type": "particles",
+     "name": "空气中的微粒",
+     "x": 1074,
+     "y": 516,
+     "w": 1908,
+     "h": 1020,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 0.34,
+     "z": 1.380952380952381,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "count": 112,
+      "speed": 0.3,
+      "angle": -21,
+      "seed": 7,
+      "streak": 0.15,
+      "size": 1,
+      "color": "主题主色",
+      "glow": 0.24,
+      "unit": 1.2
+     },
+     "anim": [],
+     "keys": {},
+     "fx": {}
+    },
+    {
+     "id": "bcfd0616c8dd",
+     "type": "plate3d",
+     "name": "双音叉 · 原始金属",
+     "x": 1380,
+     "y": 554.4,
+     "w": 1236,
+     "h": 1050,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0.4285714285714286,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "dir": "cache/a3b9ef05c3cf748a09632e4593c22aea44d50259c539e6f2c6684378b44f7fe5",
+      "frames": 84,
+      "fps": 24,
+      "model": null,
+      "fit": "contain"
+     },
+     "anim": [],
+     "keys": {},
+     "fx": {}
+    },
+    {
+     "id": "68b8e7b1d7f5",
+     "type": "text",
+     "name": "栏目",
+     "x": 414,
+     "y": 181.2,
+     "w": 618,
+     "h": 60,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "声音实验室   /   听觉",
+      "size": 30,
+      "weight": 700,
+      "family": "sans",
+      "color": "主题主色",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "0ba27d9e51a8",
+     "type": "text",
+     "name": "主标题",
+     "x": 519.6,
+     "y": 394.8,
+     "w": 837.6,
+     "h": 170.4,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "听见拍频",
+      "size": 142.79999999999998,
+      "weight": 700,
+      "family": "sans",
+      "color": "正文色",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "706a87e6a480",
+     "type": "path",
+     "name": "分隔",
+     "x": 265.2,
+     "y": 536.4,
+     "w": 330,
+     "h": 12,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "points": [
+       [
+        -0.0,
+        0.5
+       ],
+       [
+        1,
+        0.5
+       ]
+      ],
+      "smooth": false,
+      "closed": false,
+      "d": "",
+      "stroke": "主题辅色",
+      "strokeWidth": 2.4,
+      "trackOpacity": 0.19,
+      "fill": "none",
+      "fillOpacity": 0,
+      "dash": false,
+      "flow": 0,
+      "arrowEnd": "none",
+      "arrowSize": 26,
+      "pulses": 0,
+      "pulseSpeed": 0.37142857142857144,
+      "pulseSize": 3,
+      "pulseColor": "accent2"
+     },
+     "anim": [],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "8037c070d368",
+     "type": "text",
+     "name": "提问",
+     "x": 508.79999999999995,
+     "y": 675.6,
+     "w": 814.8,
+     "h": 180,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "两个稳定的音合在一起，\n为什么会忽强忽弱？",
+      "size": 51.6,
+      "weight": 400,
+      "family": "sans",
+      "color": "正文色",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "53ebe59891a4",
+     "type": "text",
+     "name": "音例说明",
+     "x": 530.4,
+     "y": 976.8,
+     "w": 859.1999999999999,
+     "h": 56.4,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "耳听合成纯音   ·   画面为音叉示意",
+      "size": 26.4,
+      "weight": 400,
+      "family": "sans",
+      "color": "次要文字",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "74530d9a0f85",
+   "name": "先分别听",
+   "duration": 5.5,
+   "style": "深海蓝（旧版）",
+   "background": {
+    "type": "bgLegacy",
+    "props": {
+     "kind": "渐变",
+     "vignette": 0,
+     "grain": 0
+    },
+    "z": 1000000
+   },
+   "camera": {
+    "x": 0,
+    "y": 0,
+    "zoom": 1,
+    "keys": {
+     "x": [
+      [
+       0,
+       0,
+       "smooth"
+      ],
+      [
+       5.5,
+       0
+      ]
+     ],
+     "y": [
+      [
+       0,
+       0,
+       "smooth"
+      ],
+      [
+       5.5,
+       0
+      ]
+     ],
+     "zoom": [
+      [
+       0,
+       1,
+       "smooth"
+      ],
+      [
+       5.5,
+       1.025
+      ]
+     ]
+    },
+    "rot": 0,
+    "focus": 0,
+    "dof": 0,
+    "shake": 0
+   },
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.5,
+    "ease": "smooth"
+   },
+   "layers": [
+    {
+     "id": "bd420ad0f698",
+     "type": "text",
+     "name": "小题",
+     "x": 418.8,
+     "y": 126,
+     "w": 636,
+     "h": 62.4,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "单独播放",
+      "size": 32.4,
+      "weight": 700,
+      "family": "sans",
+      "color": "主题主色",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "2ea7e2460fa9",
+     "type": "text",
+     "name": "标题",
+     "x": 864,
+     "y": 253.2,
+     "w": 1525.2,
+     "h": 138,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "先听两个音",
+      "size": 93.6,
+      "weight": 700,
+      "family": "sans",
+      "color": "正文色",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "1c2b285a55d3",
+     "type": "path",
+     "name": "栏线",
+     "x": 955.1999999999999,
+     "y": 356.4,
+     "w": 1699.2,
+     "h": 12,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "points": [
+       [
+        -0.0,
+        0.5
+       ],
+       [
+        1,
+        0.5
+       ]
+      ],
+      "smooth": false,
+      "closed": false,
+      "d": "",
+      "stroke": "次要文字",
+      "strokeWidth": 2.4,
+      "trackOpacity": 0.19,
+      "fill": "none",
+      "fillOpacity": 0,
+      "dash": false,
+      "flow": 0,
+      "arrowEnd": "none",
+      "arrowSize": 26,
+      "pulses": 0,
+      "pulseSpeed": 0.23636363636363636,
+      "pulseSize": 3,
+      "pulseColor": "accent2"
+     },
+     "anim": [],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "6e7942c6523b",
+     "type": "text",
+     "name": "上行频率",
+     "x": 378,
+     "y": 506.4,
+     "w": 552,
+     "h": 102,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "220 Hz",
+      "size": 75.6,
+      "weight": 700,
+      "family": "sans",
+      "color": "主题主色",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "bb5d8e287baf",
+     "type": "waveform",
+     "name": "第一份真实录音",
+     "x": 1248,
+     "y": 518.4,
+     "w": 1020,
+     "h": 170.4,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 2.62,
+     "hidden": false,
+     "props": {
+      "asset": "assets/c784c68910bfb6daefe0.wav",
+      "mode": "scroll",
+      "window": 0.03,
+      "offset": 0.2,
+      "gain": 1.45,
+      "color": "主题主色",
+      "fillOpacity": 0.58,
+      "grid": false,
+      "playhead": true,
+      "sync": true
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "73380164933e",
+     "type": "text",
+     "name": "下行频率",
+     "x": 378,
+     "y": 766.8,
+     "w": 552,
+     "h": 102,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "222 Hz",
+      "size": 75.6,
+      "weight": 700,
+      "family": "sans",
+      "color": "主题辅色",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "617a0fb35eb7",
+     "type": "waveform",
+     "name": "第二份真实录音",
+     "x": 1248,
+     "y": 770.4,
+     "w": 1020,
+     "h": 170.4,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 2.64,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "asset": "assets/8ca8b29f7c72f038075a.wav",
+      "mode": "scroll",
+      "window": 0.03,
+      "offset": 0.24,
+      "gain": 1.45,
+      "color": "主题辅色",
+      "fillOpacity": 0.58,
+      "grid": false,
+      "playhead": true,
+      "sync": true
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": 2.605,
+       "dur": 0.7,
+       "ease": "out"
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "9c8f7a38459d",
+     "type": "text",
+     "name": "说明",
+     "x": 912,
+     "y": 985.1999999999999,
+     "w": 1620,
+     "h": 72,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "各自播放时，音量稳定，音高很接近。",
+      "size": 39.6,
+      "weight": 400,
+      "family": "sans",
+      "color": "次要文字",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "01772f36632e",
+   "name": "将声音叠在一起",
+   "duration": 6,
+   "style": "午夜青",
+   "background": {
+    "type": "bgLegacy",
+    "props": {
+     "kind": "精密网格",
+     "vignette": 0,
+     "grain": 0
+    },
+    "z": 1000000
+   },
+   "camera": {
+    "x": 0,
+    "y": 0,
+    "zoom": 1,
+    "keys": {
+     "x": [
+      [
+       0,
+       0,
+       "smooth"
+      ],
+      [
+       6,
+       0
+      ]
+     ],
+     "y": [
+      [
+       0,
+       0,
+       "smooth"
+      ],
+      [
+       6,
+       0
+      ]
+     ],
+     "zoom": [
+      [
+       0,
+       1,
+       "smooth"
+      ],
+      [
+       6,
+       1.02
+      ]
+     ]
+    },
+    "rot": 0,
+    "focus": 0,
+    "dof": 0,
+    "shake": 0
+   },
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.5,
+    "ease": "smooth"
+   },
+   "layers": [
+    {
+     "id": "b0bd1d6e16db",
+     "type": "text",
+     "name": "小题",
+     "x": 418.8,
+     "y": 123.6,
+     "w": 636,
+     "h": 62.4,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "同时播放",
+      "size": 32.4,
+      "weight": 700,
+      "family": "sans",
+      "color": "主题主色",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "2a94df6d5534",
+     "type": "text",
+     "name": "标题",
+     "x": 864,
+     "y": 246,
+     "w": 1525.2,
+     "h": 150,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "响，然后轻。",
+      "size": 96,
+      "weight": 700,
+      "family": "sans",
+      "color": "正文色",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "c8a4e78acedc",
+     "type": "text",
+     "name": "图例",
+     "x": 355.2,
+     "y": 392.4,
+     "w": 504,
+     "h": 66,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "实际音频振幅",
+      "size": 30,
+      "weight": 400,
+      "family": "sans",
+      "color": "次要文字",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "53f27fc0face",
+     "type": "waveform",
+     "name": "一秒半滑动窗",
+     "x": 960,
+     "y": 595.1999999999999,
+     "w": 1668,
+     "h": 379.2,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "asset": "assets/06caccd840c11d67bb71.wav",
+      "mode": "scroll",
+      "window": 1.5,
+      "offset": 2,
+      "gain": 1.5,
+      "color": "主题主色",
+      "fillOpacity": 0.58,
+      "grid": true,
+      "playhead": true,
+      "sync": true
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "584eb7cbe398",
+     "type": "text",
+     "name": "说明",
+     "x": 936,
+     "y": 938.4,
+     "w": 1668,
+     "h": 100.8,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "波峰对齐时相互增强，错开半个周期时相互抵消。",
+      "size": 43.199999999999996,
+      "weight": 400,
+      "family": "sans",
+      "color": "正文色",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "09d29ecc6444",
+   "name": "半秒与两赫兹",
+   "duration": 4.5,
+   "style": "深海蓝（旧版）",
+   "background": {
+    "type": "bgLegacy",
+    "props": {
+     "kind": "渐变",
+     "vignette": 0,
+     "grain": 0
+    },
+    "z": 1000000
+   },
+   "camera": {
+    "x": 0,
+    "y": 0,
+    "zoom": 1,
+    "keys": {
+     "x": [
+      [
+       0,
+       0,
+       "smooth"
+      ],
+      [
+       4.5,
+       -10.799999999999999
+      ]
+     ],
+     "y": [
+      [
+       0,
+       0,
+       "smooth"
+      ],
+      [
+       4.5,
+       0
+      ]
+     ],
+     "zoom": [
+      [
+       0,
+       1,
+       "smooth"
+      ],
+      [
+       4.5,
+       1.045
+      ]
+     ]
+    },
+    "rot": 0,
+    "focus": 0,
+    "dof": 0,
+    "shake": 0
+   },
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.5,
+    "ease": "smooth"
+   },
+   "layers": [
+    {
+     "id": "7d845f1f5bf4",
+     "type": "particles",
+     "name": "空气中的微粒",
+     "x": 1074,
+     "y": 516,
+     "w": 1908,
+     "h": 1020,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 0.34,
+     "z": 1.380952380952381,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "count": 112,
+      "speed": 0.3,
+      "angle": -21,
+      "seed": 7,
+      "streak": 0.15,
+      "size": 1,
+      "color": "主题主色",
+      "glow": 0.24,
+      "unit": 1.2
+     },
+     "anim": [],
+     "keys": {},
+     "fx": {}
+    },
+    {
+     "id": "4ebc102fb861",
+     "type": "text",
+     "name": "小题",
+     "x": 414,
+     "y": 132,
+     "w": 618,
+     "h": 66,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "把起伏数出来",
+      "size": 32.4,
+      "weight": 700,
+      "family": "sans",
+      "color": "主题主色",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "1bce1d07497a",
+     "type": "text",
+     "name": "公式",
+     "x": 966,
+     "y": 330,
+     "w": 1728,
+     "h": 166.79999999999998,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "222 − 220 = 2 Hz",
+      "size": 115.19999999999999,
+      "weight": 700,
+      "family": "sans",
+      "color": "正文色",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "08041b43232c",
+     "type": "text",
+     "name": "读法",
+     "x": 946.8,
+     "y": 512.4,
+     "w": 1692,
+     "h": 120,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "每秒两次最响，相邻响峰间隔半秒。",
+      "size": 56.4,
+      "weight": 400,
+      "family": "sans",
+      "color": "正文色",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "3464ed7a46b8",
+     "type": "waveform",
+     "name": "对照音轨",
+     "x": 960,
+     "y": 763.1999999999999,
+     "w": 1674,
+     "h": 222,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "asset": "assets/06caccd840c11d67bb71.wav",
+      "mode": "scroll",
+      "window": 1.5,
+      "offset": 3,
+      "gain": 1.35,
+      "color": "主题辅色",
+      "fillOpacity": 0.58,
+      "grid": false,
+      "playhead": true,
+      "sync": true
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "1e53b1c374f9",
+     "type": "text",
+     "name": "条件",
+     "x": 907.1999999999999,
+     "y": 990,
+     "w": 1608,
+     "h": 62.4,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "两个等幅纯音叠加   /   波形显示 1.5 秒的声音",
+      "size": 28.799999999999997,
+      "weight": 400,
+      "family": "sans",
+      "color": "次要文字",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "meta": {
+  "migratedFrom": "schema1",
+  "migratedAt": "2026-12-06T13:18:43.501Z",
+  "plateDevices": {
+   "b65b56b1d0b61469b41b1b0dcc32581a15212628433e48a91c80e4fa45232d67": [
+    "CPU"
+   ]
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "导出中途渲染浏览器被杀": {
+  "state": "failed",
+  "message": "导出失败：渲染器意外退出（浏览器进程结束）",
+  "frames_before": 30,
+  "mp4": [],
+  "stage_dirs_left": [],
+  "ok": true
+ },
+ "导出中途取消": {
+  "state": "cancelled",
+  "message": "已取消，未生成成片",
+  "frames_before": 31,
+  "mp4": [],
+  "stage_dirs_left": [],
+  "ok": true
+ },
+ "程序被强制结束后重新导出": {
+  "after_kill": {
+   "mp4": [],
+   "stage_dirs_left": [
+    ".render-e939b037bc70438c9e6c30cfdfd05379"
+   ]
+  },
+  "rerun_state": "done",
+  "mp4": [
+   "强退测试.mp4"
+  ],
+  "stage_dirs_left": [],
+  "ok": true
+ }
+}

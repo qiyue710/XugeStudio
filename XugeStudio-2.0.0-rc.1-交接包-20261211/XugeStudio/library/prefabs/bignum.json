@@ -1,0 +1,122 @@
+{
+ "id": "bignum",
+ "name": "大数字强调",
+ "category": "数据",
+ "desc": "进度环 + 滚动大数字 + 说明，适合突出一个关键数据。",
+ "asGroup": true,
+ "size": [
+  1300,
+  460
+ ],
+ "layers": [
+  {
+   "id": "ring",
+   "type": "arc",
+   "x": 230,
+   "y": 230,
+   "w": 400,
+   "h": 400,
+   "props": {
+    "start": -90,
+    "end": 198,
+    "thickness": 0.14,
+    "color": "accent"
+   },
+   "anim": [
+    {
+     "preset": "drawOn",
+     "at": 0.2,
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "id": "pct",
+   "type": "counter",
+   "x": 230,
+   "y": 230,
+   "w": 300,
+   "h": 140,
+   "props": {
+    "from": 0,
+    "to": 80,
+    "suffix": "%",
+    "size": 110,
+    "align": "center",
+    "color": "text"
+   },
+   "anim": [
+    {
+     "preset": "drawOn",
+     "at": 0.2,
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "id": "k",
+   "type": "text",
+   "x": 850,
+   "y": 150,
+   "w": 800,
+   "h": 60,
+   "props": {
+    "text": "关键数据",
+    "size": 32,
+    "weight": 700,
+    "color": "accent",
+    "align": "left",
+    "letterSpacing": 0.06
+   },
+   "anim": [
+    {
+     "preset": "fadeIn",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "t",
+   "type": "text",
+   "x": 850,
+   "y": 250,
+   "w": 800,
+   "h": 130,
+   "props": {
+    "text": "用一句话说明这个数字**意味着什么**",
+    "size": 54,
+    "weight": 900,
+    "color": "text",
+    "align": "left"
+   },
+   "anim": [
+    {
+     "preset": "drawOn",
+     "at": 0.7,
+     "dur": 1
+    }
+   ]
+  },
+  {
+   "id": "s",
+   "type": "text",
+   "x": 850,
+   "y": 360,
+   "w": 800,
+   "h": 60,
+   "props": {
+    "text": "数据来源 / 统计口径",
+    "size": 26,
+    "weight": 400,
+    "color": "muted",
+    "align": "left"
+   },
+   "anim": [
+    {
+     "preset": "fadeIn",
+     "at": 1.6
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "all_pass": true,
+ "steps": [
+  {
+   "step": "新建项目",
+   "ok": true,
+   "seconds": 0.23,
+   "detail": "/tmp/xuge-ui-_0vvpboy/projects/自动化测试项目"
+  },
+  {
+   "step": "从素材库添加 4 个组件",
+   "ok": true,
+   "seconds": 1.61,
+   "detail": 4
+  },
+  {
+   "step": "中文搜索图标并添加",
+   "ok": true,
+   "seconds": 1.97,
+   "detail": "tb:satellite"
+  },
+  {
+   "step": "选中两个图层后添加连线（自动连接）",
+   "ok": true,
+   "seconds": 0.46,
+   "detail": [
+    "n58590u5e",
+    "n5r454s4z"
+   ]
+  },
+  {
+   "step": "在属性面板改文字",
+   "ok": true,
+   "seconds": 0.45,
+   "detail": "卫星如何**定位**你"
+  },
+  {
+   "step": "画布拖动图层",
+   "ok": true,
+   "seconds": 0.61,
+   "detail": [
+    "counter",
+    1154,
+    617
+   ]
+  },
+  {
+   "step": "拖动角点缩放（对角固定）",
+   "ok": true,
+   "seconds": 0.79,
+   "detail": [
+    1115,
+    217
+   ]
+  },
+  {
+   "step": "添加动画预设",
+   "ok": true,
+   "seconds": 0.76,
+   "detail": [
+    "drawOn",
+    "pulse"
+   ]
+  },
+  {
+   "step": "属性关键帧（◆ 后在 2 秒处改值）",
+   "ok": true,
+   "seconds": 0.98,
+   "detail": [
+    [
+     0,
+     1017.7,
+     "inOut"
+    ],
+    [
+     2,
+     1200,
+     "inOut"
+    ]
+   ]
+  },
+  {
+   "step": "画布上编辑路径控制点（拖动/加点/删点）",
+   "ok": true,
+   "seconds": 1.3,
+   "detail": [
+    4,
+    5,
+    4
+   ]
+  },
+  {
+   "step": "撤销与重做",
+   "ok": true,
+   "seconds": 0.12,
+   "detail": [
+    16,
+    15,
+    16
+   ]
+  },
+  {
+   "step": "镜头新增/复制/删除",
+   "ok": true,
+   "seconds": 0.4,
+   "detail": 2
+  },
+  {
+   "step": "保存并重新打开（磁盘内容一致）",
+   "ok": true,
+   "seconds": 1.09,
+   "detail": "/tmp/xuge-ui-_0vvpboy/projects/自动化测试项目"
+  },
+  {
+   "step": "导入图片与声音（含空格中文文件名）",
+   "ok": true,
+   "seconds": 1.12,
+   "detail": [
+    "audio",
+    "image"
+   ]
+  },
+  {
+   "step": "导出视频（540p，带音轨）",
+   "ok": true,
+   "seconds": 17.19,
+   "detail": "自动化测试项目-202612061332.mp4"
+  },
+  {
+   "step": "AI 场景导入（含代码块包裹）",
+   "ok": true,
+   "seconds": 0.63,
+   "detail": 2
+  },
+  {
+   "step": "AI 场景错误输入的中文提示",
+   "ok": true,
+   "seconds": 3.98,
+   "detail": "错误提示正确"
+  },
+  {
+   "step": "备份 ZIP 与恢复（逐文件校验）",
+   "ok": true,
+   "seconds": 0.08,
+   "detail": "雨是怎么形成的_2"
+  },
+  {
+   "step": "保存冲突检测",
+   "ok": true,
+   "seconds": 0.17,
+   "detail": "已检测并按选择覆盖"
+  },
+  {
+   "step": "打开 1.0 旧工程（自动迁移，原版保留）",
+   "ok": true,
+   "seconds": 1.62,
+   "detail": "2 个镜头已迁移，原版保留在历史版本"
+  },
+  {
+   "step": "帮助与历史版本对话框",
+   "ok": true,
+   "seconds": 0.19,
+   "detail": "ok"
+  }
+ ],
+ "console_errors": [
+  "error: Failed to load resource: the server responded with a status of 409 (Conflict)"
+ ],
+ "seconds": 39.8,
+ "workdir": "/tmp/xuge-ui-_0vvpboy"
+}

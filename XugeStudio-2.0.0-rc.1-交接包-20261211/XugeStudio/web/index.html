@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>叙格动画工作室</title>
+<link rel="icon" href="/web/favicon.svg">
+<link rel="stylesheet" href="/web/editor.css">
+</head>
+<body>
+<div id="app">
+  <header id="top">
+    <div class="brand"><span class="logo">叙</span><span>叙格动画工作室</span></div>
+    <div class="menu" id="menu-project"><button class="mbtn" data-menu="project">项目 ▾</button></div>
+    <div class="menu" id="menu-edit"><button class="mbtn" data-menu="edit">编辑 ▾</button></div>
+    <div class="menu" id="menu-insert"><button class="mbtn" data-menu="insert">插入 ▾</button></div>
+    <div class="sep"></div>
+    <button class="ibtn" id="btn-undo" title="撤销 (Ctrl+Z)">↶</button>
+    <button class="ibtn" id="btn-redo" title="重做 (Ctrl+Y)">↷</button>
+    <div class="title-wrap"><span id="proj-name">未打开项目</span><span id="dirty-dot" title="有未保存的修改">●</span></div>
+    <div class="grow"></div>
+    <button class="btn ghost" id="btn-ai" title="把 AI 生成的场景描述导入为动画">AI 场景导入</button>
+    <button class="btn ghost" id="btn-audio" title="音轨与字幕">音轨与字幕</button>
+    <button class="btn primary" id="btn-export">导出视频</button>
+    <button class="ibtn" id="btn-help" title="帮助与快捷键">?</button>
+  </header>
+  <aside id="shots">
+    <div class="panel-head"><span>镜头</span><span class="muted" id="total-dur"></span></div>
+    <div id="shot-list"></div>
+    <div class="shot-actions"><button class="btn small" id="btn-add-shot">＋ 新镜头</button><button class="btn small ghost" id="btn-dup-shot" title="复制当前镜头">复制</button><button class="btn small ghost" id="btn-del-shot" title="删除当前镜头">删除</button></div>
+  </aside>
+  <main id="center">
+    <div id="stage-wrap">
+      <div id="stage-box"><canvas id="stage"></canvas><canvas id="overlay"></canvas><div id="stage-msg"></div></div>
+    </div>
+    <div id="transport">
+      <button class="ibtn" id="btn-start" title="回到镜头开头 (Home)">⏮</button>
+      <button class="ibtn play" id="btn-play" title="播放/暂停 (空格)">▶</button>
+      <span id="time-label">00:00.00</span>
+      <select id="play-scope" title="播放范围"><option value="shot">播放本镜头</option><option value="all">从本镜头播到片尾</option></select>
+      <label class="rec" title="开启后，修改可动画的属性会在当前时间写入关键帧"><input type="checkbox" id="rec-keys"> ◆ 记录关键帧</label>
+      <div class="grow"></div>
+      <label class="muted small">预览质量 <select id="preview-q"><option value="0.5">流畅</option><option value="0.75" selected>标准</option><option value="1">精细</option></select></label>
+      <label class="muted small"><input type="checkbox" id="safe-area"> 安全框</label>
+    </div>
+    <div id="timeline"><div id="tl-ruler"></div><div id="tl-rows"></div><div id="tl-playhead"></div></div>
+  </main>
+  <aside id="side">
+    <nav id="tabs"><button data-tab="props" class="on">属性</button><button data-tab="anim">动画</button><button data-tab="layers">图层</button><button data-tab="library">素材库</button></nav>
+    <div id="tab-props" class="tab on"></div>
+    <div id="tab-anim" class="tab"></div>
+    <div id="tab-layers" class="tab"></div>
+    <div id="tab-library" class="tab"></div>
+  </aside>
+  <footer id="status"><span id="status-msg">正在启动…</span><div class="grow"></div><span id="status-right" class="muted"></span></footer>
+</div>
+<div id="dropzone">松开鼠标导入素材</div>
+<div id="toasts"></div>
+<div id="modal-root"></div>
+<div id="popup-root"></div>
+<script type="module" src="/web/editor/app.js"></script>
+</body>
+</html>

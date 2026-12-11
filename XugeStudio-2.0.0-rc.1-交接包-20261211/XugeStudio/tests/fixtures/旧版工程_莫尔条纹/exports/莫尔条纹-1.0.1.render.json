@@ -1,0 +1,30 @@
+{
+  "version": "1.0.1-rc.1",
+  "engine_sha256": "e79a94d66bf484b6bfa4be385258450fad134352fa5e048a4e397a1ffbe00d06",
+  "project": "莫尔条纹",
+  "project_sha256": "610591ec8ea60a8a564060d32c28ca39ab34854587c85ab6be19e2c8711b9e12",
+  "format": [
+    1920,
+    1080,
+    24
+  ],
+  "frames": 264,
+  "seconds": 11.0,
+  "elapsed_seconds": 5.802,
+  "created": "2026-12-01T11:33:58.551882+08:00",
+  "audio": false,
+  "bakes": [],
+  "shots": [
+    {
+      "shot": "两片线栅",
+      "frames": 132,
+      "composite_seconds": 3.145
+    },
+    {
+      "shot": "缩小夹角",
+      "frames": 132,
+      "composite_seconds": 2.534
+    }
+  ],
+  "video_sha256": "802ec962d79e3866ed74784d7c679f3cd50de79c96f134328b9061783b36b105"
+}

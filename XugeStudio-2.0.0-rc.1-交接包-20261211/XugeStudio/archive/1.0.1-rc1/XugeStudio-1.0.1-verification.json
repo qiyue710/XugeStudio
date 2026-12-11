@@ -1,0 +1,484 @@
+{
+  "版本": "1.0.1-rc.1",
+  "状态": "可接手的开发候选版；Windows 正式版保留",
+  "归档": {
+    "filename": "XugeStudio-1.0.1-rc1.zip",
+    "entries": 678,
+    "bytes": 348853151,
+    "sha256": "99d0fd2b8b6070748458b69fabe31468a4748879ae9c8ff84e40a1d4eb851831"
+  },
+  "冻结文件数": 42,
+  "冻结摘要": "a01645f5719663aa1b6ac6f8eab808305ccdb64e332807f8fbfb9e9bd91e7194",
+  "正式打包负向测试": "组合条件未达到，--formal 返回非零且没有生成发行包",
+  "候选版正式验收条件": {
+    "version": "1.0.1-rc.1",
+    "release_qualified": false,
+    "checks": {
+      "冻结文件与清单一致": true,
+      "Windows 离线依赖 5 项齐全且 SHA-256 正确": false,
+      "本机专项回归已完成": true,
+      "Linux 强制结束进程及真实磁盘写满": true,
+      "Windows 11 私有安装、重复离线启动及外部 PATH 检查": false,
+      "Windows 原生 Qt 及文件导出回归": false,
+      "Windows 11 + RTX 4070 真机双设备与 GPU 计算计数": false
+    },
+    "dependency_files": [
+      {
+        "file": "python-3.13.12-embed-amd64.zip",
+        "url": "https://www.python.org/ftp/python/3.13.12/python-3.13.12-embed-amd64.zip",
+        "sha256": "76f238f606250c87c6beac75dccd35ee99070a13490555936abb6cb64ecce3d0",
+        "state": "absent"
+      },
+      {
+        "file": "PyQt5-5.15.11-cp38-abi3-win_amd64.whl",
+        "url": "https://files.pythonhosted.org/packages/56/d5/68eb9f3d19ce65df01b6c7b7a577ad3bbc9ab3a5dd3491a4756e71838ec9/PyQt5-5.15.11-cp38-abi3-win_amd64.whl",
+        "sha256": "bdde598a3bb95022131a5c9ea62e0a96bd6fb28932cc1619fd7ba211531b7517",
+        "state": "absent"
+      },
+      {
+        "file": "PyQt5_Qt5-5.15.2-py3-none-win_amd64.whl",
+        "url": "https://files.pythonhosted.org/packages/37/97/5d3b222b924fa2ed4c2488925155cd0b03fd5d09ee1cfcf7c553c11c9f66/PyQt5_Qt5-5.15.2-py3-none-win_amd64.whl",
+        "sha256": "750b78e4dba6bdf1607febedc08738e318ea09e9b10aea9ff0d73073f11f6962",
+        "state": "absent"
+      },
+      {
+        "file": "PyQt5_sip-12.17.0-cp313-cp313-win_amd64.whl",
+        "url": "https://files.pythonhosted.org/packages/15/ed/ff94d6b2910e7627380cb1fc9a518ff966e6d78285c8e54c9422b68305db/PyQt5_sip-12.17.0-cp313-cp313-win_amd64.whl",
+        "sha256": "672c209d05661fab8e17607c193bf43991d268a1eefbc2c4551fbf30fd8bb2ca",
+        "state": "absent"
+      },
+      {
+        "file": "imageio_ffmpeg-0.6.0-py3-none-win_amd64.whl",
+        "url": "https://files.pythonhosted.org/packages/2c/c6/fa760e12a2483469e2bf5058c5faff664acf66cadb4df2ad6205b016a73d/imageio_ffmpeg-0.6.0-py3-none-win_amd64.whl",
+        "sha256": "02fa47c83703c37df6bfe4896aab339013f62bf02c5ebf2dce6da56af04ffc0a",
+        "state": "absent"
+      }
+    ]
+  },
+  "实测主机": {
+    "kernel": "6.18.64",
+    "platform": "Linux",
+    "host_python": "Debian CPython 3.13.5",
+    "qt": "5.15.15",
+    "pyqt": "5.15.11",
+    "ffmpeg": "7.1.5",
+    "blender": "4.3.2",
+    "tested_backend": "Cycles CPU",
+    "qt_platform": "offscreen",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "nvidia_device_nodes": [],
+    "virtualization_device": false,
+    "windows_guest_or_authorized_runner": false,
+    "windows_dependencies": "五个锁定依赖在原包和工作区均未找到，当前可用传输域不含官方二进制分发站点",
+    "external_software": "未访问用户 Windows / ComfyUI 实例；Linux 侧以独立进程和项目目录验证",
+    "network_proof": "unshare -Urn 隔离；可执行搜索路径只含 FFmpeg 和 ffprobe；Blender 实际解析为 null",
+    "program_freeze": "a01645f5719663aa1b6ac6f8eab808305ccdb64e332807f8fbfb9e9bd91e7194",
+    "engine_sha256": "e79a94d66bf484b6bfa4be385258450fad134352fa5e048a4e397a1ffbe00d06"
+  },
+  "冻结回归": {
+    "all_complete": true,
+    "all_pass": true,
+    "runs": [
+      {
+        "case": "self-test",
+        "exit_code": 0,
+        "wall_seconds": 0.277
+      },
+      {
+        "case": "repair",
+        "exit_code": 0,
+        "wall_seconds": 34.04
+      },
+      {
+        "case": "gui",
+        "exit_code": 0,
+        "wall_seconds": 4.041
+      },
+      {
+        "case": "lifecycle",
+        "exit_code": 0,
+        "wall_seconds": 11.838
+      },
+      {
+        "case": "full-disk",
+        "exit_code": 0,
+        "wall_seconds": 0.94
+      },
+      {
+        "case": "quality",
+        "exit_code": 0,
+        "wall_seconds": 125.762
+      },
+      {
+        "case": "freeze",
+        "exit_code": 0,
+        "wall_seconds": 0.067
+      }
+    ]
+  },
+  "专项案例数": 12,
+  "旧工作簿与GUI回归": {
+    "01_包裹分拣.xlsx": {
+      "shots": 2,
+      "layers": 8
+    },
+    "02_光线转向.xlsx": {
+      "shots": 2,
+      "layers": 8
+    },
+    "03_滤芯分解.xlsx": {
+      "shots": 1,
+      "layers": 4
+    },
+    "04_检测后归集.xlsx": {
+      "shots": 3,
+      "layers": 12
+    },
+    "05_光纤为何能导光.xlsx": {
+      "shots": 4,
+      "layers": 16
+    },
+    "06_免费软件的开发经费.xlsx": {
+      "shots": 2,
+      "layers": 8
+    },
+    "界面闭环": {
+      "actions": 35,
+      "frames": 42,
+      "audio": "AAC",
+      "video_sha256": "a3c29b51c5fb0a51a02233086835a1f7a1fc1b11c2b91fb09d315bbf10de724f"
+    },
+    "移动含空格项目与素材": true,
+    "画布拖动、撤销重做、复制排序、组合跟随和恢复": true,
+    "导出覆盖保护与中断": true,
+    "无 Blender 复用已烘焙模型": 72,
+    "使用平台": "offscreen"
+  },
+  "交付ZIP解包复验": {
+    "complete": true,
+    "version": "1.0.1-rc.1",
+    "engine_sha256": "e79a94d66bf484b6bfa4be385258450fad134352fa5e048a4e397a1ffbe00d06",
+    "files_verified": 677,
+    "qt_platform": "offscreen",
+    "blender": null,
+    "selftest": {
+      "version": "1.0.1-rc.1",
+      "qt": "5.15.15",
+      "pyqt": "5.15.11",
+      "python": "3.13.5",
+      "preview": [
+        320,
+        180
+      ],
+      "ffmpeg": "/tmp/xuge-clean-rehearsal-ob4nq8c6/commands/ffmpeg",
+      "blender": null
+    },
+    "seconds": 34.987,
+    "projects": [
+      {
+        "project": "听见拍频",
+        "shipped": [
+          {
+            "name": "听见拍频-1.0.1.mp4",
+            "video": "h264",
+            "resolution": [
+              1920,
+              1080
+            ],
+            "frames": 468,
+            "fps": "24/1",
+            "audio": [
+              "aac"
+            ]
+          }
+        ],
+        "moved_offline_export": {
+          "video": "h264",
+          "resolution": [
+            960,
+            540
+          ],
+          "frames": 468,
+          "fps": "24/1",
+          "audio": [
+            "aac"
+          ]
+        },
+        "reused_plates": [
+          "a3b9ef05c3cf748a09632e4593c22aea44d50259c539e6f2c6684378b44f7fe5"
+        ]
+      },
+      {
+        "project": "机械结构 · 入门工程",
+        "shipped": [
+          {
+            "name": "机械结构-1.0.1.mp4",
+            "video": "h264",
+            "resolution": [
+              1920,
+              1080
+            ],
+            "frames": 168,
+            "fps": "24/1",
+            "audio": []
+          }
+        ],
+        "moved_offline_export": {
+          "video": "h264",
+          "resolution": [
+            960,
+            540
+          ],
+          "frames": 168,
+          "fps": "24/1",
+          "audio": []
+        },
+        "reused_plates": [
+          "51b0a7aa683d9ccd9b0575c6e44adbd75108ccc8c4e181c3f91147eb448634ed"
+        ]
+      },
+      {
+        "project": "等车的长间隔",
+        "shipped": [
+          {
+            "name": "等车的长间隔-1.0.1.mp4",
+            "video": "h264",
+            "resolution": [
+              1920,
+              1080
+            ],
+            "frames": 264,
+            "fps": "24/1",
+            "audio": []
+          }
+        ],
+        "moved_offline_export": {
+          "video": "h264",
+          "resolution": [
+            960,
+            540
+          ],
+          "frames": 264,
+          "fps": "24/1",
+          "audio": []
+        },
+        "reused_plates": []
+      },
+      {
+        "project": "翠鸟的四色套印",
+        "shipped": [
+          {
+            "name": "翠鸟的四色套印-1.0.1.mp4",
+            "video": "h264",
+            "resolution": [
+              1920,
+              1080
+            ],
+            "frames": 456,
+            "fps": "24/1",
+            "audio": [
+              "aac"
+            ]
+          }
+        ],
+        "moved_offline_export": {
+          "video": "h264",
+          "resolution": [
+            960,
+            540
+          ],
+          "frames": 456,
+          "fps": "24/1",
+          "audio": [
+            "aac"
+          ]
+        },
+        "reused_plates": []
+      },
+      {
+        "project": "莫尔条纹",
+        "shipped": [
+          {
+            "name": "莫尔条纹-1.0.1.mp4",
+            "video": "h264",
+            "resolution": [
+              1920,
+              1080
+            ],
+            "frames": 264,
+            "fps": "24/1",
+            "audio": []
+          }
+        ],
+        "moved_offline_export": {
+          "video": "h264",
+          "resolution": [
+            960,
+            540
+          ],
+          "frames": 264,
+          "fps": "24/1",
+          "audio": []
+        },
+        "reused_plates": []
+      }
+    ],
+    "archive": "XugeStudio-1.0.1-rc1.zip",
+    "archive_sha256": "99d0fd2b8b6070748458b69fabe31468a4748879ae9c8ff84e40a1d4eb851831",
+    "archive_bytes": 348853151,
+    "network": "Linux unshare -Urn",
+    "visible_commands": [
+      "ffmpeg",
+      "ffprobe"
+    ],
+    "wall_seconds": 36.85
+  },
+  "交付ZIP逐项目改稿复验": {
+    "complete": true,
+    "engine_sha256": "e79a94d66bf484b6bfa4be385258450fad134352fa5e048a4e397a1ffbe00d06",
+    "platform": "offscreen",
+    "blender": null,
+    "seconds": 26.95,
+    "edit": "Canvas coordinates (120,800), new native shape #E42D91; median RGB of decoded 10 x 10 pixels at 0.25 s",
+    "projects": [
+      {
+        "project": "听见拍频",
+        "source_directory_absent": true,
+        "saved_and_reopened": true,
+        "original_rgb": [
+          6,
+          25,
+          34
+        ],
+        "changed_rgb": [
+          226,
+          43,
+          142
+        ],
+        "frames": 468,
+        "export_sha256": "0106d6f7ae5b1228626b40076d8e53c754d44fa7f2c60237b8517dcd398bb3a7",
+        "cache_hits": [
+          "a3b9ef05c3cf748a09632e4593c22aea44d50259c539e6f2c6684378b44f7fe5"
+        ]
+      },
+      {
+        "project": "机械结构 · 入门工程",
+        "source_directory_absent": true,
+        "saved_and_reopened": true,
+        "original_rgb": [
+          6,
+          25,
+          34
+        ],
+        "changed_rgb": [
+          226,
+          43,
+          142
+        ],
+        "frames": 168,
+        "export_sha256": "026be6b7feb44eabc993018be8c75392a8ea169debaa986baae514f539733f93",
+        "cache_hits": [
+          "51b0a7aa683d9ccd9b0575c6e44adbd75108ccc8c4e181c3f91147eb448634ed"
+        ]
+      },
+      {
+        "project": "等车的长间隔",
+        "source_directory_absent": true,
+        "saved_and_reopened": true,
+        "original_rgb": [
+          11,
+          20,
+          44
+        ],
+        "changed_rgb": [
+          226,
+          43,
+          142
+        ],
+        "frames": 264,
+        "export_sha256": "c7ac258437a448c7e8980c8826f37812c85187ce9ec5884e32125dd03f7458b3",
+        "cache_hits": []
+      },
+      {
+        "project": "翠鸟的四色套印",
+        "source_directory_absent": true,
+        "saved_and_reopened": true,
+        "original_rgb": [
+          242,
+          237,
+          224
+        ],
+        "changed_rgb": [
+          226,
+          43,
+          142
+        ],
+        "frames": 456,
+        "export_sha256": "0b5f1c839a695f0997232a70eb25242b1db1e6bfa034267d99d5b534f954694b",
+        "cache_hits": []
+      },
+      {
+        "project": "莫尔条纹",
+        "source_directory_absent": true,
+        "saved_and_reopened": true,
+        "original_rgb": [
+          238,
+          233,
+          221
+        ],
+        "changed_rgb": [
+          226,
+          43,
+          142
+        ],
+        "frames": 264,
+        "export_sha256": "a0a5cb23744c37ece323761d4079d644c5c10c6a48d721695cd9fde4bfad74e8",
+        "cache_hits": []
+      }
+    ],
+    "archive": "XugeStudio-1.0.1-rc1.zip",
+    "archive_sha256": "99d0fd2b8b6070748458b69fabe31468a4748879ae9c8ff84e40a1d4eb851831",
+    "network": "Linux unshare -Urn"
+  },
+  "静态文件结构检查": {
+    "checked_zip_members": 678,
+    "actual_registered_hashes": 677,
+    "mapped_history_records": 344,
+    "unique_historical_files": 310,
+    "manual_local_links": 13,
+    "windows_name_static_check": "no reserved names, illegal characters or casefold collisions",
+    "longest_utf16_path_if_top_directory_is_D_XugeStudio101": 132,
+    "executed_on": "Linux; static name check only"
+  },
+  "Linux命令行入口与运行库摘要检查": {
+    "complete": true,
+    "actual_os": "Linux",
+    "entrypoint": "app.py --render",
+    "frames": 168,
+    "cpu_cache_hit": true,
+    "protected_runtime_files_sha256_unchanged": {
+      "/usr/bin/python3.13": "889c603f0d17cb54060951bcf4c4f9b8c9ebd9e52b392c70209bbb9755d797d9",
+      "/usr/bin/ffmpeg": "e8a8d46f5225f3062cec7c07fb145d58ae73c603cb740dcd5bad34bfb54e455a",
+      "/usr/bin/blender": "0dfe9af0f3e67643ecf15327fa5e14e7315f61d1a81afdcafe76a71b1918e2b4",
+      "/usr/lib/python3/dist-packages/PyQt5/QtCore.abi3.so": "c657129c7c92653843d3eef81b1294141eee51e435b4859d402971bc21976e24",
+      "/usr/lib/python3/dist-packages/PyQt5/QtGui.abi3.so": "7ef736196304abf71ecb5771790b2bbb88fefe1f76df8e1af797757bc1b21723",
+      "/usr/lib/python3/dist-packages/PyQt5/QtWidgets.abi3.so": "3e5352d06d44eafa24a04e17b6b0b61446b51f3f2b4f6fc4b2219571374808d4"
+    },
+    "strace_recorded": false,
+    "observed_write_calls_mentioning_protected_prefixes": [],
+    "real_windows_comfyui_tested": false
+  },
+  "发布边界": "Linux 的 6 个运行时文件摘要未改变。运行时调用级追踪没有启用，因此不将此项作为系统全局零写入证明。没有对用户 Windows 或 ComfyUI 运行测试。",
+  "原版归档已复核": [
+    {
+      "filename": "XugeStudio-1.0.0.zip",
+      "size": 126781124,
+      "sha256": "2e5f8c7361f7a900e62a0b0af38ad560eb298ae7c5151ff455764339a3575f50"
+    },
+    {
+      "filename": "叙格动画工作室-1.0.0.zip",
+      "size": 459367825,
+      "sha256": "3769ffdfa67fd4b2d0296ac7a6106c746e54a83b80e05f1f69a867bf0da20eb1"
+    }
+  ]
+}

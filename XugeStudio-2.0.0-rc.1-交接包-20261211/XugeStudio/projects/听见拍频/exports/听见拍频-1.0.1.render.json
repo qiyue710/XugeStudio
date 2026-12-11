@@ -1,0 +1,54 @@
+{
+  "version": "1.0.1-rc.1",
+  "engine_sha256": "e79a94d66bf484b6bfa4be385258450fad134352fa5e048a4e397a1ffbe00d06",
+  "project": "听见拍频",
+  "project_sha256": "993b1fe161f33e7d8b297d8883b771cebe08078f969c14c73bc1b4692b9ab5a4",
+  "format": [
+    1920,
+    1080,
+    24
+  ],
+  "frames": 468,
+  "seconds": 19.5,
+  "elapsed_seconds": 22.057,
+  "created": "2026-12-01T11:33:19.042861+08:00",
+  "audio": true,
+  "bakes": [
+    {
+      "shot": "听见起伏",
+      "layer": "双音叉 · 原始金属",
+      "key": "a3b9ef05c3cf748a09632e4593c22aea44d50259c539e6f2c6684378b44f7fe5",
+      "backend": "CPU",
+      "blender": "4.3.2",
+      "native": [
+        1280,
+        960
+      ],
+      "reused": true,
+      "seconds": 1.27
+    }
+  ],
+  "shots": [
+    {
+      "shot": "听见起伏",
+      "frames": 84,
+      "composite_seconds": 3.109
+    },
+    {
+      "shot": "先分别听",
+      "frames": 132,
+      "composite_seconds": 2.954
+    },
+    {
+      "shot": "将声音叠在一起",
+      "frames": 144,
+      "composite_seconds": 8.626
+    },
+    {
+      "shot": "半秒与两赫兹",
+      "frames": 108,
+      "composite_seconds": 5.974
+    }
+  ],
+  "video_sha256": "0deec0b2901e7875049314c28b5bd1f403abcecb4f8f2a4e61634d49ac0cb46e"
+}

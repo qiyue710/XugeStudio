@@ -1,0 +1,100 @@
+{
+ "id": "chapter",
+ "name": "章节号标题",
+ "category": "标题与字幕",
+ "desc": "大号章节数字 + 章节名，左侧滑入，适合分段。",
+ "asGroup": true,
+ "size": [
+  1100,
+  260
+ ],
+ "layers": [
+  {
+   "id": "num",
+   "type": "text",
+   "x": 150,
+   "y": 130,
+   "w": 300,
+   "h": 240,
+   "props": {
+    "text": "01",
+    "size": 200,
+    "weight": 900,
+    "color": "accent",
+    "align": "center"
+   },
+   "anim": [
+    {
+     "preset": "slideIn",
+     "at": 0,
+     "dir": "left",
+     "dist": 120
+    }
+   ]
+  },
+  {
+   "id": "bar",
+   "type": "rect",
+   "x": 330,
+   "y": 130,
+   "w": 8,
+   "h": 170,
+   "props": {
+    "radius": 4,
+    "fill": "line"
+   },
+   "anim": [
+    {
+     "preset": "wipeIn",
+     "at": 0.25,
+     "dir": "down",
+     "dur": 0.4
+    }
+   ]
+  },
+  {
+   "id": "name",
+   "type": "text",
+   "x": 730,
+   "y": 95,
+   "w": 760,
+   "h": 100,
+   "props": {
+    "text": "章节标题",
+    "size": 72,
+    "weight": 900,
+    "color": "text",
+    "align": "left"
+   },
+   "anim": [
+    {
+     "preset": "slideIn",
+     "at": 0.3,
+     "dir": "right",
+     "dist": 80
+    }
+   ]
+  },
+  {
+   "id": "desc",
+   "type": "text",
+   "x": 730,
+   "y": 180,
+   "w": 760,
+   "h": 60,
+   "props": {
+    "text": "这一章要回答的问题",
+    "size": 34,
+    "weight": 400,
+    "color": "muted",
+    "align": "left"
+   },
+   "anim": [
+    {
+     "preset": "fadeIn",
+     "at": 0.6
+    }
+   ]
+  }
+ ]
+}

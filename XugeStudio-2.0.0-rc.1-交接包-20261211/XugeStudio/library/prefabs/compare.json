@@ -1,0 +1,209 @@
+{
+ "id": "compare",
+ "name": "左右对比",
+ "category": "图解",
+ "desc": "两栏对比（旧/新、甲/乙），中间 VS 标记，要点依次出现。",
+ "asGroup": true,
+ "size": [
+  1640,
+  700
+ ],
+ "layers": [
+  {
+   "id": "L",
+   "type": "rect",
+   "x": 400,
+   "y": 350,
+   "w": 760,
+   "h": 680,
+   "props": {
+    "radius": 26,
+    "fill": "panel",
+    "fillOpacity": 0.85,
+    "stroke": "line",
+    "strokeWidth": 2
+   },
+   "anim": [
+    {
+     "preset": "slideIn",
+     "at": 0,
+     "dir": "left"
+    }
+   ]
+  },
+  {
+   "id": "R",
+   "type": "rect",
+   "x": 1240,
+   "y": 350,
+   "w": 760,
+   "h": 680,
+   "props": {
+    "radius": 26,
+    "fill": "panel",
+    "fillOpacity": 0.85,
+    "stroke": "accent",
+    "strokeWidth": 2
+   },
+   "anim": [
+    {
+     "preset": "slideIn",
+     "at": 0.2,
+     "dir": "right"
+    }
+   ]
+  },
+  {
+   "id": "iL",
+   "type": "icon",
+   "x": 400,
+   "y": 130,
+   "w": 120,
+   "h": 120,
+   "props": {
+    "icon": "tb:hourglass",
+    "badge": "circle",
+    "color": "muted"
+   },
+   "anim": [
+    {
+     "preset": "popIn",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "iR",
+   "type": "icon",
+   "x": 1240,
+   "y": 130,
+   "w": 120,
+   "h": 120,
+   "props": {
+    "icon": "tb:bolt",
+    "badge": "circle",
+    "color": "accent"
+   },
+   "anim": [
+    {
+     "preset": "popIn",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "id": "hL",
+   "type": "text",
+   "x": 400,
+   "y": 250,
+   "w": 600,
+   "h": 70,
+   "props": {
+    "text": "原来的方式",
+    "size": 46,
+    "weight": 900,
+    "color": "muted",
+    "align": "center"
+   },
+   "anim": [
+    {
+     "preset": "fadeIn",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "hR",
+   "type": "text",
+   "x": 1240,
+   "y": 250,
+   "w": 600,
+   "h": 70,
+   "props": {
+    "text": "新的方式",
+    "size": 46,
+    "weight": 900,
+    "color": "accent",
+    "align": "center"
+   },
+   "anim": [
+    {
+     "preset": "fadeIn",
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "id": "sL",
+   "type": "steps",
+   "x": 400,
+   "y": 480,
+   "w": 620,
+   "h": 300,
+   "props": {
+    "items": [
+     "特点一",
+     "特点二",
+     "特点三"
+    ],
+    "marker": "dot",
+    "size": 34,
+    "color": "muted",
+    "connect": false
+   },
+   "anim": [
+    {
+     "preset": "drawOn",
+     "at": 0.9,
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "id": "sR",
+   "type": "steps",
+   "x": 1240,
+   "y": 480,
+   "w": 620,
+   "h": 300,
+   "props": {
+    "items": [
+     "优势一",
+     "优势二",
+     "优势三"
+    ],
+    "marker": "check",
+    "size": 34,
+    "connect": false
+   },
+   "anim": [
+    {
+     "preset": "drawOn",
+     "at": 1.4,
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "id": "vs",
+   "type": "icon",
+   "x": 820,
+   "y": 350,
+   "w": 120,
+   "h": 120,
+   "props": {
+    "icon": "tb:arrows-right",
+    "badge": "circle",
+    "badgeColor": "accent2",
+    "color": "bg",
+    "padding": 0.28
+   },
+   "anim": [
+    {
+     "preset": "popIn",
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}

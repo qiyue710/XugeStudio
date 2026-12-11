@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><title>引擎自检</title><style>html,body{margin:0;background:#111}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+import * as XE from './engine/index.js';
+const assets = new XE.AssetStore({ assetUrl: k => k.startsWith('builtin:') ? '/library/models/' + k.slice(8) : (window.__projectBase || '') + k, framesInfoUrl: null, peaksUrl: null });
+window.XE = XE; window.assets = assets;
+window.ready = (async () => { await XE.loadFonts('/web/fonts/'); return true; })();
+// 渲染若干时刻，返回 PNG dataURL；严格模式会补齐素材再出帧
+window.renderAt = async (doc, times, opts = {}) => {
+  await window.ready;
+  const c = document.getElementById('c'); c.width = opts.width || 1920; c.height = opts.height || 1080; const g = c.getContext('2d');
+  const r = new XE.Renderer({ assets, strict: !!opts.strict, quality: opts.quality || 'final' }); const out = [];
+  for (const t of times) {
+    let res; for (let k = 0; k < 6; k++) { res = r.renderFrame(g, doc, t); if (!res.missing.length && !XE.pendingGL?.().length) break; await assets.settle(30000); }
+    out.push({ t, url: c.toDataURL('image/png'), missing: res.missing, errors: res.errors });
+  }
+  return out;
+};
+</script></body></html>

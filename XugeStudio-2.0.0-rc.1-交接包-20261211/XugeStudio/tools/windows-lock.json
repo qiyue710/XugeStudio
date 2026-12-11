@@ -1,0 +1,10 @@
+{
+ "note": "Windows 私有运行环境：只需要这两个官方文件。下载后逐字节校验 SHA-256，校验通过才解压到 runtime 文件夹；不修改系统 PATH、注册表、系统 Python 或其他软件。镜像地址只用于加速下载，文件同样必须通过同一个 SHA-256 校验。",
+ "files": [
+  {"id": "python", "file": "python-3.13.12-embed-amd64.zip", "sha256": "76f238f606250c87c6beac75dccd35ee99070a13490555936abb6cb64ecce3d0",
+   "urls": ["https://www.python.org/ftp/python/3.13.12/python-3.13.12-embed-amd64.zip", "https://mirrors.huaweicloud.com/python/3.13.12/python-3.13.12-embed-amd64.zip"]},
+  {"id": "ffmpeg", "file": "imageio_ffmpeg-0.6.0-py3-none-win_amd64.whl", "sha256": "02fa47c83703c37df6bfe4896aab339013f62bf02c5ebf2dce6da56af04ffc0a",
+   "urls": ["https://files.pythonhosted.org/packages/2c/c6/fa760e12a2483469e2bf5058c5faff664acf66cadb4df2ad6205b016a73d/imageio_ffmpeg-0.6.0-py3-none-win_amd64.whl", "https://pypi.tuna.tsinghua.edu.cn/packages/2c/c6/fa760e12a2483469e2bf5058c5faff664acf66cadb4df2ad6205b016a73d/imageio_ffmpeg-0.6.0-py3-none-win_amd64.whl"]}
+ ],
+ "browser": "使用 Windows 11 自带的 Microsoft Edge（Chromium 内核），以独立的配置目录运行，不读写日常浏览数据；也可把 Chrome for Testing 解压到 runtime\\chrome。"
+}

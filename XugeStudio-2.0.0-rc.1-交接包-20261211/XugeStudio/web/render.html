@@ -1,0 +1,46 @@
+<!doctype html><html><head><meta charset="utf-8"><title>叙格渲染器</title><style>html,body{margin:0;background:#000;overflow:hidden}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// 导出渲染页：由本地服务以无头模式打开，逐帧渲染并上传 PNG。与编辑器使用同一套引擎。
+import * as XE from './engine/index.js';
+const q = new URLSearchParams(location.search), job = q.get('job'), token = q.get('t');
+const H = { 'X-Xuge-Token': token };
+const post = (u, body, json = true) => fetch(u, { method: 'POST', headers: json ? { ...H, 'Content-Type': 'application/json' } : H, body: json ? JSON.stringify(body) : body });
+async function main() {
+  const info = await (await fetch(`/api/job/scene?job=${job}&t=${token}`)).json();
+  if (info.error) throw new Error(info.error);
+  await XE.loadFonts('/web/fonts/');
+  const lib = await (await fetch('/api/library')).json(); await XE.loadExtensions(lib.extensions || []);
+  const pid = info.pid;
+  const assets = new XE.AssetStore({ assetUrl: k => k.startsWith('builtin:') ? '/library/models/' + k.slice(8) : `/pf/${pid}/${k}`,
+    framesInfoUrl: k => `/api/frames?pid=${pid}&asset=${encodeURIComponent(k)}`, peaksUrl: k => `/api/peaks?pid=${pid}&asset=${encodeURIComponent(k)}`, maxFrames: 120 });
+  let doc = info.doc;
+  const v = XE.validateScene(doc, { assetsOptional: false }); doc = v.doc;
+  if (v.errors) throw new Error('场景有错误：' + v.issues.filter(i => i.level === 'error').map(i => i.where + '：' + i.msg).slice(0, 5).join('；'));
+  // 记录本次渲染实际使用的图形设备（显卡型号或软件渲染），写入导出记录，作为是否用上 GPU 的证据
+  try { const gl = document.createElement('canvas').getContext('webgl2'); const ext = gl && gl.getExtension('WEBGL_debug_renderer_info'); await post(`/api/job/info?job=${job}`, { gpu: gl ? (ext ? gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER)) : '无 WebGL2', ua: navigator.userAgent }); } catch (e) { }
+  const c = document.getElementById('c'); c.width = info.width; c.height = info.height; const g = c.getContext('2d', { alpha: false });
+  const r = new XE.Renderer({ assets, strict: true, quality: 'final' });
+  let chain = Promise.resolve(), stop = null, inflight = 0;
+  for (let f = info.from; f < info.to; f++) {
+    if (stop) break;
+    let res;
+    for (let k = 0; k < 8; k++) {
+      try { res = r.renderFrame(g, doc, f, { byFrame: true }); } catch (e) { throw new Error(`第 ${f + 1} 帧：${e.message}`); }
+      const pend = XE.pendingGL ? XE.pendingGL() : [];
+      if (!res.missing.length && !pend.length) break;
+      await assets.settle(120000); if (pend.length) await Promise.allSettled(pend);
+      if (k === 7) throw new Error(`第 ${f + 1} 帧素材无法加载：${res.missing.slice(0, 3).join('，')}`);
+    }
+    // 直接上传原始像素（RGBA），避免 PNG 编解码；数组缓冲由 JS 垃圾回收及时释放，长片也不会占满浏览器的 Blob 存储
+    const pixels = g.getImageData(0, 0, c.width, c.height).data.buffer;
+    inflight++;
+    const idx = f;
+    chain = chain.then(async () => { if (stop) return; const rr = await post(`/api/job/frame?job=${job}&i=${idx}`, pixels, false); const txt = await rr.text(); inflight--; // 必须读完响应，浏览器才会释放这次请求占用的内存
+      if (rr.status !== 200) { try { stop = JSON.parse(txt).reason || '已停止'; } catch (e) { stop = '已停止'; } } });
+    if (inflight > 2) await chain;
+  }
+  await chain;
+}
+main().then(() => post(`/api/job/done?job=${job}`, {})).catch(async e => { await post(`/api/job/fail?job=${job}`, { message: String(e && e.message || e) }); });
+</script></body></html>

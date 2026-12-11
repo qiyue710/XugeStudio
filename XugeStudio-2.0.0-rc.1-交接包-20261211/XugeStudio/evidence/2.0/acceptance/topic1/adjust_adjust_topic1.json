@@ -1,0 +1,23 @@
+{
+ "project": "/home/claude/xs2/XugeStudio/projects/飞机舷窗为什么是圆角",
+ "adjust": "adjust_topic1.js",
+ "steps": [
+  {
+   "step": "按审片意见修改并保存",
+   "seconds": 0.15,
+   "changes": [
+    "镜头4：16 条力线的光点改为与线条同色、缩小",
+    "镜头6：时间轴字号 26→34",
+    "镜头7：引线标注改为指向加强框右上缘",
+    "镜头7：5.6 秒起三条要点全部恢复正常亮度"
+   ]
+  },
+  {
+   "step": "重新导出",
+   "seconds": 149.44,
+   "message": "已完成：飞机舷窗为什么是圆角-202612061342.mp4　用时 149.2 秒　打开所在文件夹"
+  }
+ ],
+ "export": "/home/claude/xs2/XugeStudio/projects/飞机舷窗为什么是圆角/exports/飞机舷窗为什么是圆角-202612061342.mp4",
+ "page_errors": []
+}

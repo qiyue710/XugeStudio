@@ -1,0 +1,115 @@
+{
+ "id": "roundtrip",
+ "name": "双向往返",
+ "category": "图解",
+ "desc": "两个节点之间一去一回两条弧线（请求/响应、货物/货款、信号/回执）。",
+ "asGroup": true,
+ "size": [
+  1500,
+  500
+ ],
+ "layers": [
+  {
+   "id": "A",
+   "type": "card",
+   "x": 250,
+   "y": 250,
+   "w": 420,
+   "h": 170,
+   "props": {
+    "title": "甲方",
+    "subtitle": "发起",
+    "icon": "tb:user",
+    "accentBar": "left"
+   },
+   "anim": [
+    {
+     "preset": "slideIn",
+     "at": 0,
+     "dir": "left"
+    }
+   ],
+   "fx": {
+    "shadow": 0.45
+   }
+  },
+  {
+   "id": "B",
+   "type": "card",
+   "x": 1250,
+   "y": 250,
+   "w": 420,
+   "h": 170,
+   "props": {
+    "title": "乙方",
+    "subtitle": "回应",
+    "icon": "tb:building",
+    "accentBar": "left",
+    "accent": "accent2",
+    "iconColor": "accent2"
+   },
+   "anim": [
+    {
+     "preset": "slideIn",
+     "at": 0.3,
+     "dir": "right"
+    }
+   ],
+   "fx": {
+    "shadow": 0.45
+   }
+  },
+  {
+   "id": "go",
+   "type": "connector",
+   "x": 0,
+   "y": 0,
+   "w": 10,
+   "h": 10,
+   "props": {
+    "from": "A",
+    "to": "B",
+    "fromSide": "top",
+    "toSide": "top",
+    "route": "arc",
+    "curvature": 0.35,
+    "packets": 3,
+    "label": "去程"
+   },
+   "anim": [
+    {
+     "preset": "drawOn",
+     "at": 0.8,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "id": "back",
+   "type": "connector",
+   "x": 0,
+   "y": 0,
+   "w": 10,
+   "h": 10,
+   "props": {
+    "from": "B",
+    "to": "A",
+    "fromSide": "bottom",
+    "toSide": "bottom",
+    "route": "arc",
+    "curvature": 0.35,
+    "color": "accent2",
+    "packets": 3,
+    "packetColor": "accent",
+    "label": "回程"
+   },
+   "anim": [
+    {
+     "preset": "drawOn",
+     "at": 1.6,
+     "dur": 0.7
+    }
+   ]
+  }
+ ]
+}

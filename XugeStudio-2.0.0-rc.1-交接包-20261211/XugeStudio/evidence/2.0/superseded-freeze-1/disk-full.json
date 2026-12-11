@@ -1,0 +1,12 @@
+{
+ "磁盘写满": {
+  "state": "failed",
+  "message": "导出失败：磁盘空间不足，导出未完成（原项目不受影响）。",
+  "frames": 179,
+  "ffmpeg_tail": "[vost#0:0/libx264 @ 0x5591cf6f54c0] Error submitting a packet to the muxer: No space left on device\n[out#0/mp4 @ 0x5591cf6f4080] Error muxing a packet\n[out#0/mp4 @ 0x5591cf6f4080] Error writing trailer: No space left on device\n[out#0/mp4 @ 0x5591cf6f4080] Error closing file: No space left on device",
+  "mp4": [],
+  "project_intact": true,
+  "stage_dirs_left": [],
+  "ok": true
+ }
+}

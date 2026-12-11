@@ -1,0 +1,40 @@
+{
+  "version": "1.0.1-rc.1",
+  "engine_sha256": "e79a94d66bf484b6bfa4be385258450fad134352fa5e048a4e397a1ffbe00d06",
+  "project": "翠鸟的四色套印",
+  "project_sha256": "078b74e3d1ece77b0dd775ab2b9b85c5c398e0828cd4b7fa7cf7131b5e379277",
+  "format": [
+    1920,
+    1080,
+    24
+  ],
+  "frames": 456,
+  "seconds": 19.0,
+  "elapsed_seconds": 17.559,
+  "created": "2026-12-01T11:32:54.538724+08:00",
+  "audio": true,
+  "bakes": [],
+  "shots": [
+    {
+      "shot": "纸上的一道彩边",
+      "frames": 96,
+      "composite_seconds": 4.168
+    },
+    {
+      "shot": "把图像分成四版",
+      "frames": 132,
+      "composite_seconds": 3.071
+    },
+    {
+      "shot": "只移动一块版",
+      "frames": 144,
+      "composite_seconds": 6.274
+    },
+    {
+      "shot": "把标记对齐",
+      "frames": 84,
+      "composite_seconds": 3.963
+    }
+  ],
+  "video_sha256": "f2b9e94254f7870bcf538212033a992012a45a3863e76f1169b86fbea2fb0311"
+}

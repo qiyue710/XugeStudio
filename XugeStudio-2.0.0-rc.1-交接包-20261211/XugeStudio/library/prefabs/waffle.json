@@ -1,0 +1,98 @@
+{
+ "id": "waffle",
+ "name": "百分比方格",
+ "category": "数据",
+ "desc": "10×10 方格逐个点亮表示百分比，配大数字与图例。",
+ "asGroup": true,
+ "size": [
+  1400,
+  600
+ ],
+ "layers": [
+  {
+   "id": "g",
+   "type": "cellGrid",
+   "x": 300,
+   "y": 300,
+   "w": 560,
+   "h": 560,
+   "props": {
+    "rows": 10,
+    "cols": 10,
+    "value": 80,
+    "valueColor": "accent"
+   },
+   "anim": [
+    {
+     "preset": "drawOn",
+     "at": 0.2,
+     "dur": 1.5
+    }
+   ]
+  },
+  {
+   "id": "n",
+   "type": "counter",
+   "x": 1000,
+   "y": 220,
+   "w": 600,
+   "h": 170,
+   "props": {
+    "from": 0,
+    "to": 80,
+    "suffix": "%",
+    "size": 140,
+    "color": "accent"
+   },
+   "anim": [
+    {
+     "preset": "drawOn",
+     "at": 0.2,
+     "dur": 1.5
+    }
+   ]
+  },
+  {
+   "id": "l",
+   "type": "text",
+   "x": 1000,
+   "y": 360,
+   "w": 700,
+   "h": 80,
+   "props": {
+    "text": "每 100 份里有 80 份",
+    "size": 40,
+    "weight": 700,
+    "color": "text",
+    "align": "left"
+   },
+   "anim": [
+    {
+     "preset": "fadeIn",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "id": "s",
+   "type": "text",
+   "x": 1000,
+   "y": 440,
+   "w": 700,
+   "h": 60,
+   "props": {
+    "text": "一个方格代表 1%",
+    "size": 28,
+    "weight": 400,
+    "color": "muted",
+    "align": "left"
+   },
+   "anim": [
+    {
+     "preset": "fadeIn",
+     "at": 1.8
+    }
+   ]
+  }
+ ]
+}

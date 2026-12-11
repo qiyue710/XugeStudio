@@ -1,0 +1,73 @@
+{
+ "id": "iconlist",
+ "name": "图标要点列表",
+ "category": "图解",
+ "desc": "三行“图标 + 标题 + 说明”，依次滑入。",
+ "asGroup": true,
+ "size": [
+  1000,
+  560
+ ],
+ "anim": [
+  {
+   "preset": "slideIn",
+   "at": 0,
+   "stagger": 0.25,
+   "dir": "left",
+   "dist": 60
+  }
+ ],
+ "layers": [
+  {
+   "id": "r0",
+   "type": "card",
+   "x": 500,
+   "y": 90,
+   "w": 1000,
+   "h": 160,
+   "props": {
+    "title": "要点一",
+    "subtitle": "一句话解释这一点",
+    "icon": "tb:target",
+    "fillOpacity": 0.0,
+    "borderWidth": 0,
+    "iconColor": "accent"
+   },
+   "anim": []
+  },
+  {
+   "id": "r1",
+   "type": "card",
+   "x": 500,
+   "y": 280,
+   "w": 1000,
+   "h": 160,
+   "props": {
+    "title": "要点二",
+    "subtitle": "一句话解释这一点",
+    "icon": "tb:chart-line",
+    "fillOpacity": 0.0,
+    "borderWidth": 0,
+    "iconColor": "accent2"
+   },
+   "anim": []
+  },
+  {
+   "id": "r2",
+   "type": "card",
+   "x": 500,
+   "y": 470,
+   "w": 1000,
+   "h": 160,
+   "props": {
+    "title": "要点三",
+    "subtitle": "一句话解释这一点",
+    "icon": "tb:shield-check",
+    "fillOpacity": 0.0,
+    "borderWidth": 0,
+    "iconColor": "accent3"
+   },
+   "anim": []
+  }
+ ]
+}

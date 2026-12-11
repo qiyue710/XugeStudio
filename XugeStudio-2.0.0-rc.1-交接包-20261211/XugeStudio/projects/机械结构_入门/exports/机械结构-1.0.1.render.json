@@ -1,0 +1,44 @@
+{
+  "version": "1.0.1-rc.1",
+  "engine_sha256": "e79a94d66bf484b6bfa4be385258450fad134352fa5e048a4e397a1ffbe00d06",
+  "project": "机械结构 · 入门工程",
+  "project_sha256": "27805466816efd4bd4557027b230186eab7d743edda14476d161f4a9147247ac",
+  "format": [
+    1920,
+    1080,
+    24
+  ],
+  "frames": 168,
+  "seconds": 7.0,
+  "elapsed_seconds": 5.68,
+  "created": "2026-12-01T11:32:34.620533+08:00",
+  "audio": false,
+  "bakes": [
+    {
+      "shot": "分件与轴线",
+      "layer": "密封接头",
+      "key": "51b0a7aa683d9ccd9b0575c6e44adbd75108ccc8c4e181c3f91147eb448634ed",
+      "backend": "CPU",
+      "blender": "4.3.2",
+      "native": [
+        1280,
+        960
+      ],
+      "reused": true,
+      "seconds": 1.301
+    }
+  ],
+  "shots": [
+    {
+      "shot": "分件与轴线",
+      "frames": 72,
+      "composite_seconds": 2.607
+    },
+    {
+      "shot": "关系与流动",
+      "frames": 96,
+      "composite_seconds": 1.689
+    }
+  ],
+  "video_sha256": "5403d26270d312e87708aec63e3898bfcae714545a78b5fcc2c88b25ed7180f2"
+}

@@ -1,0 +1,4 @@
+{"format":"xuge-studio","schema":2,"name":"自检","fps":24,"width":1920,"height":1080,"style":"深海蓝","assets":{},"tracks":{"audio":[],"captions":[{"start":0.2,"end":1.8,"text":"自检字幕"}]},"meta":{"desc":"启动自检用的 2 秒小片"},
+"shots":[{"id":"s1","name":"自检","duration":2,"background":{"type":"bgGradient","props":{}},"camera":{"x":0,"y":0,"zoom":1,"keys":{"zoom":[[0,1],[2,1.05]]}},"transition":{"type":"cut"},
+"layers":[{"id":"t","type":"text","x":960,"y":460,"w":1400,"h":160,"props":{"text":"叙格动画工作室 **自检**","size":96,"weight":900,"align":"center"},"anim":[{"preset":"drawOn","at":0,"dur":0.8}]},
+{"id":"i","type":"icon","x":960,"y":700,"w":180,"h":180,"props":{"icon":"tb:circle-check","badge":"circle","color":"good"},"anim":[{"preset":"popIn","at":0.6}]}]}]}

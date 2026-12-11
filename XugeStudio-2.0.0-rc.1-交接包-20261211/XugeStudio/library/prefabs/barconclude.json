@@ -1,0 +1,114 @@
+{
+ "id": "barconclude",
+ "name": "柱状图 + 结论",
+ "category": "数据",
+ "desc": "左侧柱状图生长并高亮最后一项，右侧给出结论。",
+ "asGroup": true,
+ "size": [
+  1640,
+  640
+ ],
+ "layers": [
+  {
+   "id": "ch",
+   "type": "barChart",
+   "x": 480,
+   "y": 320,
+   "w": 900,
+   "h": 600,
+   "props": {
+    "data": [
+     [
+      "甲",
+      32
+     ],
+     [
+      "乙",
+      45
+     ],
+     [
+      "丙",
+      51
+     ],
+     [
+      "丁",
+      78
+     ]
+    ],
+    "highlight": 4,
+    "unit": ""
+   },
+   "anim": [
+    {
+     "preset": "drawOn",
+     "at": 0.2,
+     "dur": 1.4
+    }
+   ]
+  },
+  {
+   "id": "k",
+   "type": "text",
+   "x": 1290,
+   "y": 190,
+   "w": 640,
+   "h": 50,
+   "props": {
+    "text": "结论",
+    "size": 30,
+    "weight": 700,
+    "color": "accent2",
+    "align": "left"
+   },
+   "anim": [
+    {
+     "preset": "fadeIn",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "id": "t",
+   "type": "text",
+   "x": 1290,
+   "y": 290,
+   "w": 640,
+   "h": 170,
+   "props": {
+    "text": "最后一项**明显更高**",
+    "size": 60,
+    "weight": 900,
+    "color": "text",
+    "align": "left"
+   },
+   "anim": [
+    {
+     "preset": "drawOn",
+     "at": 1.4,
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s",
+   "type": "text",
+   "x": 1290,
+   "y": 420,
+   "w": 640,
+   "h": 100,
+   "props": {
+    "text": "补充一句原因或含义",
+    "size": 32,
+    "weight": 400,
+    "color": "muted",
+    "align": "left"
+   },
+   "anim": [
+    {
+     "preset": "fadeIn",
+     "at": 2.0
+    }
+   ]
+  }
+ ]
+}

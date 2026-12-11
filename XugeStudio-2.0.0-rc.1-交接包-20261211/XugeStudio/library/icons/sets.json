@@ -1,0 +1,18 @@
+{
+ "tb": {
+  "label": "Tabler Icons (MIT)",
+  "count": 6146
+ },
+ "pi": {
+  "label": "Phosphor Icons (MIT)",
+  "count": 9072
+ },
+ "fc": {
+  "label": "Flat Color Icons (MIT)",
+  "count": 329
+ },
+ "md": {
+  "label": "Material Design Icons (Apache-2.0)",
+  "count": 4341
+ }
+}

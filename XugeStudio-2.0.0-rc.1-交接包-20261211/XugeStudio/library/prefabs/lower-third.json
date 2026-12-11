@@ -1,0 +1,98 @@
+{
+ "id": "lower-third",
+ "name": "下方信息条",
+ "category": "标题与字幕",
+ "desc": "画面左下的标注条（人物、地点、术语解释），不随镜头运动。",
+ "asGroup": true,
+ "size": [
+  760,
+  130
+ ],
+ "fixed": true,
+ "layers": [
+  {
+   "id": "bg",
+   "type": "rect",
+   "x": 380,
+   "y": 65,
+   "w": 760,
+   "h": 130,
+   "props": {
+    "radius": 14,
+    "fill": "panel",
+    "fillOpacity": 0.88
+   },
+   "anim": [
+    {
+     "preset": "wipeIn",
+     "at": 0,
+     "dur": 0.5
+    }
+   ]
+  },
+  {
+   "id": "acc",
+   "type": "rect",
+   "x": 6,
+   "y": 65,
+   "w": 12,
+   "h": 130,
+   "props": {
+    "radius": 4,
+    "fill": "accent"
+   },
+   "anim": [
+    {
+     "preset": "fadeIn",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "t",
+   "type": "text",
+   "x": 395,
+   "y": 46,
+   "w": 700,
+   "h": 56,
+   "props": {
+    "text": "术语或名称",
+    "size": 40,
+    "weight": 700,
+    "color": "text",
+    "align": "left"
+   },
+   "anim": [
+    {
+     "preset": "fadeIn",
+     "at": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s",
+   "type": "text",
+   "x": 395,
+   "y": 96,
+   "w": 700,
+   "h": 40,
+   "props": {
+    "text": "一句话解释",
+    "size": 28,
+    "weight": 400,
+    "color": "muted",
+    "align": "left"
+   },
+   "anim": [
+    {
+     "preset": "fadeIn",
+     "at": 0.4
+    }
+   ]
+  }
+ ],
+ "pos": [
+  520,
+  880
+ ]
+}

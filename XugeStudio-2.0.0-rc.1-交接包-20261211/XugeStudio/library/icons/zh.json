@@ -1,0 +1,1576 @@
+{
+"用户": [
+"tb:user",
+"pi:user-duotone",
+"fc:businessman"
+],
+"人": [
+"tb:user",
+"pi:user-duotone",
+"fc:businessman"
+],
+"个人": [
+"tb:user",
+"pi:user-duotone",
+"fc:businessman"
+],
+"用户群": [
+"tb:users",
+"pi:users-three-duotone",
+"fc:conference-call"
+],
+"人群": [
+"tb:users",
+"pi:users-three-duotone",
+"fc:conference-call"
+],
+"团队": [
+"tb:users",
+"pi:users-three-duotone",
+"fc:conference-call"
+],
+"客户": [
+"tb:user-heart",
+"tb:shopping-bag"
+],
+"消费者": [
+"tb:user-heart",
+"tb:shopping-bag"
+],
+"商户": [
+"tb:building-store",
+"pi:storefront-duotone",
+"fc:shop"
+],
+"商家": [
+"tb:building-store",
+"pi:storefront-duotone",
+"fc:shop"
+],
+"店铺": [
+"tb:building-store",
+"pi:storefront-duotone",
+"fc:shop"
+],
+"商店": [
+"tb:building-store",
+"pi:storefront-duotone",
+"fc:shop"
+],
+"银行": [
+"tb:building-bank",
+"pi:bank-duotone",
+"md:account-balance",
+"fc:library"
+],
+"钱": [
+"tb:cash",
+"pi:money-duotone",
+"fc:money-transfer"
+],
+"货币": [
+"tb:cash",
+"pi:money-duotone",
+"fc:money-transfer"
+],
+"现金": [
+"tb:cash",
+"pi:money-duotone",
+"fc:money-transfer"
+],
+"银行卡": [
+"tb:credit-card",
+"pi:credit-card-duotone",
+"md:credit-card"
+],
+"信用卡": [
+"tb:credit-card",
+"pi:credit-card-duotone",
+"md:credit-card"
+],
+"刷卡": [
+"tb:credit-card",
+"pi:credit-card-duotone",
+"md:credit-card"
+],
+"支付卡": [
+"tb:credit-card",
+"pi:credit-card-duotone",
+"md:credit-card"
+],
+"钱包": [
+"tb:wallet",
+"pi:wallet-duotone"
+],
+"硬币": [
+"tb:coin",
+"pi:coins-duotone"
+],
+"金币": [
+"tb:coin",
+"pi:coins-duotone"
+],
+"人民币": [
+"tb:currency-yuan",
+"pi:currency-cny-duotone"
+],
+"元": [
+"tb:currency-yuan",
+"pi:currency-cny-duotone"
+],
+"美元": [
+"tb:currency-dollar",
+"pi:currency-dollar-duotone"
+],
+"收据": [
+"tb:receipt",
+"pi:receipt-duotone",
+"fc:document"
+],
+"账单": [
+"tb:receipt",
+"pi:receipt-duotone",
+"fc:document"
+],
+"发票": [
+"tb:receipt",
+"pi:receipt-duotone",
+"fc:document"
+],
+"转账": [
+"tb:transfer",
+"pi:arrows-left-right-duotone",
+"fc:money-transfer"
+],
+"汇款": [
+"tb:transfer",
+"pi:arrows-left-right-duotone",
+"fc:money-transfer"
+],
+"手机": [
+"tb:device-mobile",
+"pi:device-mobile-duotone",
+"md:smartphone"
+],
+"智能手机": [
+"tb:device-mobile",
+"pi:device-mobile-duotone",
+"md:smartphone"
+],
+"电脑": [
+"tb:device-laptop",
+"pi:laptop-duotone",
+"md:laptop"
+],
+"笔记本": [
+"tb:device-laptop",
+"pi:laptop-duotone",
+"md:laptop"
+],
+"台式机": [
+"tb:device-desktop",
+"pi:desktop-duotone"
+],
+"显示器": [
+"tb:device-desktop",
+"pi:desktop-duotone"
+],
+"平板": [
+"tb:device-tablet",
+"pi:device-tablet-duotone"
+],
+"服务器": [
+"tb:server",
+"tb:server-2",
+"pi:hard-drives-duotone",
+"md:dns"
+],
+"数据库": [
+"tb:database",
+"pi:database-duotone",
+"fc:database"
+],
+"云": [
+"tb:cloud",
+"pi:cloud-duotone"
+],
+"云端": [
+"tb:cloud",
+"pi:cloud-duotone"
+],
+"云服务": [
+"tb:cloud",
+"pi:cloud-duotone"
+],
+"网络": [
+"tb:world",
+"pi:globe-hemisphere-east-duotone",
+"fc:globe"
+],
+"互联网": [
+"tb:world",
+"pi:globe-hemisphere-east-duotone",
+"fc:globe"
+],
+"全球": [
+"tb:world",
+"pi:globe-hemisphere-east-duotone",
+"fc:globe"
+],
+"路由器": [
+"tb:router",
+"md:router"
+],
+"无线": [
+"tb:wifi",
+"pi:wifi-high-duotone"
+],
+"Wi-Fi": [
+"tb:wifi",
+"pi:wifi-high-duotone"
+],
+"信号": [
+"tb:wifi",
+"pi:wifi-high-duotone"
+],
+"天线": [
+"tb:antenna",
+"pi:cell-tower-duotone",
+"md:cell-tower"
+],
+"基站": [
+"tb:antenna",
+"pi:cell-tower-duotone",
+"md:cell-tower"
+],
+"信号塔": [
+"tb:antenna",
+"pi:cell-tower-duotone",
+"md:cell-tower"
+],
+"卫星": [
+"tb:satellite",
+"md:satellite-alt",
+"pi:planet-duotone"
+],
+"GPS": [
+"tb:map-pin",
+"pi:map-pin-duotone",
+"md:location-on"
+],
+"定位": [
+"tb:map-pin",
+"pi:map-pin-duotone",
+"md:location-on"
+],
+"位置": [
+"tb:map-pin",
+"pi:map-pin-duotone",
+"md:location-on"
+],
+"地点": [
+"tb:map-pin",
+"pi:map-pin-duotone",
+"md:location-on"
+],
+"地图": [
+"tb:map",
+"pi:map-trifold-duotone",
+"fc:globe"
+],
+"导航": [
+"tb:compass",
+"pi:compass-duotone"
+],
+"指南针": [
+"tb:compass",
+"pi:compass-duotone"
+],
+"雷达": [
+"tb:radar",
+"md:radar"
+],
+"芯片": [
+"tb:cpu",
+"pi:cpu-duotone",
+"md:memory"
+],
+"处理器": [
+"tb:cpu",
+"pi:cpu-duotone",
+"md:memory"
+],
+"CPU": [
+"tb:cpu",
+"pi:cpu-duotone",
+"md:memory"
+],
+"内存": [
+"tb:device-sd-card",
+"md:memory"
+],
+"硬盘": [
+"tb:device-floppy",
+"pi:hard-drive-duotone",
+"md:storage"
+],
+"磁盘": [
+"tb:device-floppy",
+"pi:hard-drive-duotone",
+"md:storage"
+],
+"存储": [
+"tb:device-floppy",
+"pi:hard-drive-duotone",
+"md:storage"
+],
+"文件": [
+"tb:file",
+"pi:file-duotone",
+"fc:document"
+],
+"文档": [
+"tb:file",
+"pi:file-duotone",
+"fc:document"
+],
+"文件夹": [
+"tb:folder",
+"pi:folder-duotone",
+"fc:folder"
+],
+"删除": [
+"tb:trash",
+"pi:trash-duotone",
+"fc:full-trash"
+],
+"垃圾桶": [
+"tb:trash",
+"pi:trash-duotone",
+"fc:full-trash"
+],
+"回收站": [
+"tb:trash",
+"pi:trash-duotone",
+"fc:full-trash"
+],
+"恢复": [
+"tb:restore",
+"pi:clock-counter-clockwise-duotone"
+],
+"还原": [
+"tb:restore",
+"pi:clock-counter-clockwise-duotone"
+],
+"锁": [
+"tb:lock",
+"pi:lock-duotone",
+"fc:lock"
+],
+"加密": [
+"tb:lock",
+"pi:lock-duotone",
+"fc:lock"
+],
+"安全": [
+"tb:lock",
+"pi:lock-duotone",
+"fc:lock"
+],
+"解锁": [
+"tb:lock-open",
+"pi:lock-open-duotone"
+],
+"钥匙": [
+"tb:key",
+"pi:key-duotone"
+],
+"密钥": [
+"tb:key",
+"pi:key-duotone"
+],
+"盾牌": [
+"tb:shield-check",
+"pi:shield-check-duotone"
+],
+"防护": [
+"tb:shield-check",
+"pi:shield-check-duotone"
+],
+"警告": [
+"tb:alert-triangle",
+"pi:warning-duotone"
+],
+"注意": [
+"tb:alert-triangle",
+"pi:warning-duotone"
+],
+"错误": [
+"tb:circle-x",
+"pi:x-circle-duotone"
+],
+"失败": [
+"tb:circle-x",
+"pi:x-circle-duotone"
+],
+"成功": [
+"tb:circle-check",
+"pi:check-circle-duotone",
+"fc:ok"
+],
+"正确": [
+"tb:circle-check",
+"pi:check-circle-duotone",
+"fc:ok"
+],
+"完成": [
+"tb:circle-check",
+"pi:check-circle-duotone",
+"fc:ok"
+],
+"问号": [
+"tb:help-circle",
+"pi:question-duotone"
+],
+"疑问": [
+"tb:help-circle",
+"pi:question-duotone"
+],
+"灯泡": [
+"tb:bulb",
+"pi:lightbulb-duotone",
+"fc:idea"
+],
+"想法": [
+"tb:bulb",
+"pi:lightbulb-duotone",
+"fc:idea"
+],
+"创意": [
+"tb:bulb",
+"pi:lightbulb-duotone",
+"fc:idea"
+],
+"设置": [
+"tb:settings",
+"pi:gear-duotone",
+"fc:settings"
+],
+"齿轮": [
+"tb:settings",
+"pi:gear-duotone",
+"fc:settings"
+],
+"工具": [
+"tb:tool",
+"pi:wrench-duotone"
+],
+"扳手": [
+"tb:tool",
+"pi:wrench-duotone"
+],
+"代码": [
+"tb:code",
+"pi:code-duotone"
+],
+"编程": [
+"tb:code",
+"pi:code-duotone"
+],
+"软件": [
+"tb:apps",
+"pi:app-window-duotone"
+],
+"应用": [
+"tb:apps",
+"pi:app-window-duotone"
+],
+"程序": [
+"tb:apps",
+"pi:app-window-duotone"
+],
+"开源": [
+"tb:brand-open-source",
+"pi:git-branch-duotone"
+],
+"免费软件": [
+"tb:brand-open-source",
+"pi:git-branch-duotone"
+],
+"捐赠": [
+"tb:heart-handshake",
+"pi:hand-heart-duotone"
+],
+"赞助": [
+"tb:heart-handshake",
+"pi:hand-heart-duotone"
+],
+"广告": [
+"tb:ad",
+"pi:megaphone-duotone"
+],
+"订阅": [
+"tb:receipt-refund",
+"pi:repeat-duotone"
+],
+"会员": [
+"tb:crown",
+"pi:crown-duotone"
+],
+"高级版": [
+"tb:crown",
+"pi:crown-duotone"
+],
+"时钟": [
+"tb:clock",
+"pi:clock-duotone",
+"fc:clock"
+],
+"时间": [
+"tb:clock",
+"pi:clock-duotone",
+"fc:clock"
+],
+"日历": [
+"tb:calendar",
+"pi:calendar-duotone",
+"fc:calendar"
+],
+"日期": [
+"tb:calendar",
+"pi:calendar-duotone",
+"fc:calendar"
+],
+"沙漏": [
+"tb:hourglass",
+"pi:hourglass-duotone"
+],
+"等待": [
+"tb:hourglass",
+"pi:hourglass-duotone"
+],
+"计时器": [
+"tb:stopwatch",
+"pi:timer-duotone"
+],
+"秒表": [
+"tb:stopwatch",
+"pi:timer-duotone"
+],
+"历史": [
+"tb:history",
+"pi:clock-counter-clockwise-duotone"
+],
+"公交": [
+"tb:bus",
+"pi:bus-duotone",
+"md:directions-bus"
+],
+"公交车": [
+"tb:bus",
+"pi:bus-duotone",
+"md:directions-bus"
+],
+"巴士": [
+"tb:bus",
+"pi:bus-duotone",
+"md:directions-bus"
+],
+"汽车": [
+"tb:car",
+"pi:car-duotone"
+],
+"车": [
+"tb:car",
+"pi:car-duotone"
+],
+"火车": [
+"tb:train",
+"pi:train-duotone"
+],
+"列车": [
+"tb:train",
+"pi:train-duotone"
+],
+"地铁": [
+"tb:train",
+"pi:train-duotone"
+],
+"飞机": [
+"tb:plane",
+"pi:airplane-duotone",
+"md:flight"
+],
+"航班": [
+"tb:plane",
+"pi:airplane-duotone",
+"md:flight"
+],
+"船": [
+"tb:ship",
+"pi:boat-duotone"
+],
+"轮船": [
+"tb:ship",
+"pi:boat-duotone"
+],
+"自行车": [
+"tb:bike",
+"pi:bicycle-duotone"
+],
+"卡车": [
+"tb:truck",
+"pi:truck-duotone"
+],
+"货车": [
+"tb:truck",
+"pi:truck-duotone"
+],
+"物流": [
+"tb:truck",
+"pi:truck-duotone"
+],
+"包裹": [
+"tb:package",
+"pi:package-duotone",
+"fc:package"
+],
+"快递": [
+"tb:package",
+"pi:package-duotone",
+"fc:package"
+],
+"箱子": [
+"tb:package",
+"pi:package-duotone",
+"fc:package"
+],
+"仓库": [
+"tb:building-warehouse",
+"pi:warehouse-duotone"
+],
+"工厂": [
+"tb:building-factory",
+"pi:factory-duotone",
+"fc:factory"
+],
+"房子": [
+"tb:home",
+"pi:house-duotone",
+"fc:home"
+],
+"家": [
+"tb:home",
+"pi:house-duotone",
+"fc:home"
+],
+"住宅": [
+"tb:home",
+"pi:house-duotone",
+"fc:home"
+],
+"城市": [
+"tb:building-skyscraper",
+"pi:city-duotone"
+],
+"建筑": [
+"tb:building-skyscraper",
+"pi:city-duotone"
+],
+"学校": [
+"tb:school",
+"pi:graduation-cap-duotone"
+],
+"教育": [
+"tb:school",
+"pi:graduation-cap-duotone"
+],
+"医院": [
+"tb:building-hospital",
+"pi:first-aid-kit-duotone"
+],
+"医疗": [
+"tb:building-hospital",
+"pi:first-aid-kit-duotone"
+],
+"书": [
+"tb:book",
+"pi:book-open-duotone"
+],
+"书籍": [
+"tb:book",
+"pi:book-open-duotone"
+],
+"知识": [
+"tb:book",
+"pi:book-open-duotone"
+],
+"实验": [
+"tb:flask",
+"pi:flask-duotone"
+],
+"化学": [
+"tb:flask",
+"pi:flask-duotone"
+],
+"烧瓶": [
+"tb:flask",
+"pi:flask-duotone"
+],
+"显微镜": [
+"tb:microscope",
+"pi:microscope-duotone"
+],
+"原子": [
+"tb:atom",
+"pi:atom-duotone"
+],
+"物理": [
+"tb:atom",
+"pi:atom-duotone"
+],
+"磁铁": [
+"tb:magnet",
+"pi:magnet-duotone"
+],
+"磁场": [
+"tb:magnet",
+"pi:magnet-duotone"
+],
+"电": [
+"tb:bolt",
+"pi:lightning-duotone"
+],
+"闪电": [
+"tb:bolt",
+"pi:lightning-duotone"
+],
+"电力": [
+"tb:bolt",
+"pi:lightning-duotone"
+],
+"电池": [
+"tb:battery-3",
+"pi:battery-high-duotone"
+],
+"插头": [
+"tb:plug",
+"pi:plug-duotone"
+],
+"电源": [
+"tb:plug",
+"pi:plug-duotone"
+],
+"光": [
+"tb:sun",
+"pi:sun-duotone",
+"tb:sun-high",
+"pi:flashlight-duotone"
+],
+"太阳": [
+"tb:sun",
+"pi:sun-duotone"
+],
+"阳光": [
+"tb:sun",
+"pi:sun-duotone"
+],
+"月亮": [
+"tb:moon",
+"pi:moon-duotone"
+],
+"夜晚": [
+"tb:moon",
+"pi:moon-duotone"
+],
+"温度": [
+"tb:temperature",
+"pi:thermometer-duotone"
+],
+"温度计": [
+"tb:temperature",
+"pi:thermometer-duotone"
+],
+"水": [
+"tb:droplet",
+"pi:drop-duotone"
+],
+"水滴": [
+"tb:droplet",
+"pi:drop-duotone"
+],
+"火": [
+"tb:flame",
+"pi:fire-duotone"
+],
+"火焰": [
+"tb:flame",
+"pi:fire-duotone"
+],
+"风": [
+"tb:wind",
+"pi:wind-duotone"
+],
+"雪": [
+"tb:snowflake",
+"pi:snowflake-duotone"
+],
+"冰": [
+"tb:snowflake",
+"pi:snowflake-duotone"
+],
+"云朵": [
+"tb:cloud",
+"pi:cloud-sun-duotone"
+],
+"天气": [
+"tb:cloud",
+"pi:cloud-sun-duotone"
+],
+"地球": [
+"tb:world",
+"pi:globe-duotone"
+],
+"世界": [
+"tb:world",
+"pi:globe-duotone"
+],
+"星星": [
+"tb:star",
+"pi:star-duotone"
+],
+"恒星": [
+"tb:star",
+"pi:star-duotone"
+],
+"行星": [
+"tb:planet",
+"pi:planet-duotone"
+],
+"宇宙": [
+"tb:planet",
+"pi:planet-duotone"
+],
+"太空": [
+"tb:planet",
+"pi:planet-duotone"
+],
+"火箭": [
+"tb:rocket",
+"pi:rocket-duotone"
+],
+"发射": [
+"tb:rocket",
+"pi:rocket-duotone"
+],
+"望远镜": [
+"tb:telescope",
+"pi:binoculars-duotone"
+],
+"波": [
+"tb:wave-sine",
+"pi:wave-sine-duotone"
+],
+"波形": [
+"tb:wave-sine",
+"pi:wave-sine-duotone"
+],
+"声波": [
+"tb:wave-sine",
+"pi:wave-sine-duotone"
+],
+"声音": [
+"tb:volume",
+"pi:speaker-high-duotone"
+],
+"音量": [
+"tb:volume",
+"pi:speaker-high-duotone"
+],
+"喇叭": [
+"tb:volume",
+"pi:speaker-high-duotone"
+],
+"麦克风": [
+"tb:microphone",
+"pi:microphone-duotone"
+],
+"录音": [
+"tb:microphone",
+"pi:microphone-duotone"
+],
+"耳机": [
+"tb:headphones",
+"pi:headphones-duotone"
+],
+"听": [
+"tb:headphones",
+"pi:headphones-duotone"
+],
+"音乐": [
+"tb:music",
+"pi:music-notes-duotone"
+],
+"眼睛": [
+"tb:eye",
+"pi:eye-duotone"
+],
+"看": [
+"tb:eye",
+"pi:eye-duotone"
+],
+"视觉": [
+"tb:eye",
+"pi:eye-duotone"
+],
+"耳朵": [
+"tb:ear",
+"pi:ear-duotone"
+],
+"相机": [
+"tb:camera",
+"pi:camera-duotone"
+],
+"照片": [
+"tb:camera",
+"pi:camera-duotone"
+],
+"拍摄": [
+"tb:camera",
+"pi:camera-duotone"
+],
+"视频": [
+"tb:video",
+"pi:video-camera-duotone"
+],
+"摄像": [
+"tb:video",
+"pi:video-camera-duotone"
+],
+"电视": [
+"tb:device-tv",
+"pi:television-duotone"
+],
+"屏幕": [
+"tb:device-tv",
+"pi:television-duotone"
+],
+"图片": [
+"tb:photo",
+"pi:image-duotone"
+],
+"图像": [
+"tb:photo",
+"pi:image-duotone"
+],
+"画笔": [
+"tb:brush",
+"pi:paint-brush-duotone"
+],
+"设计": [
+"tb:brush",
+"pi:paint-brush-duotone"
+],
+"调色板": [
+"tb:palette",
+"pi:palette-duotone"
+],
+"颜色": [
+"tb:palette",
+"pi:palette-duotone"
+],
+"邮件": [
+"tb:mail",
+"pi:envelope-duotone"
+],
+"信件": [
+"tb:mail",
+"pi:envelope-duotone"
+],
+"消息": [
+"tb:mail",
+"pi:envelope-duotone"
+],
+"聊天": [
+"tb:message-circle",
+"pi:chat-circle-duotone"
+],
+"对话": [
+"tb:message-circle",
+"pi:chat-circle-duotone"
+],
+"电话": [
+"tb:phone",
+"pi:phone-duotone"
+],
+"通知": [
+"tb:bell",
+"pi:bell-duotone"
+],
+"铃铛": [
+"tb:bell",
+"pi:bell-duotone"
+],
+"分享": [
+"tb:share",
+"pi:share-network-duotone"
+],
+"链接": [
+"tb:link",
+"pi:link-duotone"
+],
+"二维码": [
+"tb:qrcode",
+"pi:qr-code-duotone"
+],
+"扫码": [
+"tb:qrcode",
+"pi:qr-code-duotone"
+],
+"搜索": [
+"tb:search",
+"pi:magnifying-glass-duotone"
+],
+"查找": [
+"tb:search",
+"pi:magnifying-glass-duotone"
+],
+"放大镜": [
+"tb:zoom-in",
+"pi:magnifying-glass-plus-duotone"
+],
+"筛选": [
+"tb:filter",
+"pi:funnel-duotone"
+],
+"过滤": [
+"tb:filter",
+"pi:funnel-duotone"
+],
+"排序": [
+"tb:arrows-sort",
+"pi:sort-ascending-duotone"
+],
+"下载": [
+"tb:download",
+"pi:download-duotone"
+],
+"上传": [
+"tb:upload",
+"pi:upload-duotone"
+],
+"同步": [
+"tb:refresh",
+"pi:arrows-clockwise-duotone"
+],
+"刷新": [
+"tb:refresh",
+"pi:arrows-clockwise-duotone"
+],
+"图表": [
+"tb:chart-bar",
+"pi:chart-bar-duotone",
+"fc:combo-chart"
+],
+"统计": [
+"tb:chart-bar",
+"pi:chart-bar-duotone",
+"fc:combo-chart"
+],
+"数据": [
+"tb:chart-bar",
+"pi:chart-bar-duotone",
+"fc:combo-chart"
+],
+"趋势": [
+"tb:trending-up",
+"pi:trend-up-duotone",
+"fc:line-chart"
+],
+"增长": [
+"tb:trending-up",
+"pi:trend-up-duotone",
+"fc:line-chart"
+],
+"上升": [
+"tb:trending-up",
+"pi:trend-up-duotone",
+"fc:line-chart"
+],
+"下降": [
+"tb:trending-down",
+"pi:trend-down-duotone"
+],
+"减少": [
+"tb:trending-down",
+"pi:trend-down-duotone"
+],
+"饼图": [
+"tb:chart-pie",
+"pi:chart-pie-duotone",
+"fc:pie-chart"
+],
+"占比": [
+"tb:chart-pie",
+"pi:chart-pie-duotone",
+"fc:pie-chart"
+],
+"百分比": [
+"tb:percentage",
+"pi:percent-duotone"
+],
+"目标": [
+"tb:target",
+"pi:target-duotone"
+],
+"靶心": [
+"tb:target",
+"pi:target-duotone"
+],
+"旗帜": [
+"tb:flag",
+"pi:flag-duotone"
+],
+"里程碑": [
+"tb:flag",
+"pi:flag-duotone"
+],
+"奖杯": [
+"tb:trophy",
+"pi:trophy-duotone"
+],
+"冠军": [
+"tb:trophy",
+"pi:trophy-duotone"
+],
+"礼物": [
+"tb:gift",
+"pi:gift-duotone"
+],
+"购物车": [
+"tb:shopping-cart",
+"pi:shopping-cart-duotone"
+],
+"购物": [
+"tb:shopping-cart",
+"pi:shopping-cart-duotone"
+],
+"标签": [
+"tb:tag",
+"pi:tag-duotone"
+],
+"价格": [
+"tb:tag",
+"pi:tag-duotone"
+],
+"握手": [
+"tb:heart-handshake",
+"pi:handshake-duotone"
+],
+"合作": [
+"tb:heart-handshake",
+"pi:handshake-duotone"
+],
+"心": [
+"tb:heart",
+"pi:heart-duotone"
+],
+"爱心": [
+"tb:heart",
+"pi:heart-duotone"
+],
+"健康": [
+"tb:heart",
+"pi:heart-duotone"
+],
+"大脑": [
+"tb:brain",
+"pi:brain-duotone"
+],
+"思考": [
+"tb:brain",
+"pi:brain-duotone"
+],
+"智能": [
+"tb:brain",
+"pi:brain-duotone"
+],
+"机器人": [
+"tb:robot",
+"pi:robot-duotone"
+],
+"人工智能": [
+"tb:robot",
+"pi:robot-duotone"
+],
+"AI": [
+"tb:robot",
+"pi:robot-duotone"
+],
+"魔法": [
+"tb:wand",
+"pi:magic-wand-duotone"
+],
+"自动": [
+"tb:wand",
+"pi:magic-wand-duotone"
+],
+"齿轮组": [
+"tb:settings-2",
+"pi:gear-six-duotone"
+],
+"机械": [
+"tb:settings-2",
+"pi:gear-six-duotone"
+],
+"发动机": [
+"tb:engine",
+"pi:engine-duotone"
+],
+"引擎": [
+"tb:engine",
+"pi:engine-duotone"
+],
+"螺丝": [
+"pi:screwdriver-duotone"
+],
+"零件": [
+"pi:screwdriver-duotone"
+],
+"管道": [
+"tb:pipeline",
+"pi:pipe-duotone"
+],
+"过滤器": [
+"tb:filter",
+"pi:funnel-duotone"
+],
+"滤芯": [
+"tb:filter",
+"pi:funnel-duotone"
+],
+"窗户": [
+"tb:window",
+"pi:frame-corners-duotone"
+],
+"门": [
+"tb:door",
+"pi:door-duotone"
+],
+"楼梯": [
+"tb:stairs",
+"pi:steps-duotone"
+],
+"桥": [
+"tb:building-bridge",
+"pi:bridge-duotone"
+],
+"桥梁": [
+"tb:building-bridge",
+"pi:bridge-duotone"
+],
+"山": [
+"tb:mountain",
+"pi:mountains-duotone"
+],
+"山峰": [
+"tb:mountain",
+"pi:mountains-duotone"
+],
+"树": [
+"tb:tree",
+"pi:tree-duotone"
+],
+"植物": [
+"tb:tree",
+"pi:tree-duotone"
+],
+"叶子": [
+"tb:leaf",
+"pi:leaf-duotone"
+],
+"环保": [
+"tb:leaf",
+"pi:leaf-duotone"
+],
+"海": [
+"tb:ripple",
+"pi:waves-duotone"
+],
+"海洋": [
+"tb:ripple",
+"pi:waves-duotone"
+],
+"波浪": [
+"tb:ripple",
+"pi:waves-duotone"
+],
+"光缆": [
+"tb:route",
+"pi:path-duotone"
+],
+"光纤": [
+"tb:route",
+"pi:path-duotone"
+],
+"电缆": [
+"tb:route",
+"pi:path-duotone"
+],
+"线缆": [
+"tb:plug-connected",
+"pi:plugs-connected-duotone"
+],
+"网线": [
+"tb:plug-connected",
+"pi:plugs-connected-duotone"
+],
+"光线": [
+"tb:sun-high",
+"pi:flashlight-duotone"
+],
+"激光": [
+"tb:sun-high",
+"pi:flashlight-duotone"
+],
+"棱镜": [
+"tb:prism-light"
+],
+"光谱": [
+"tb:prism-light"
+],
+"透镜": [
+"tb:circle-half",
+"pi:aperture-duotone"
+],
+"箭头": [
+"tb:arrow-right",
+"pi:arrow-right-duotone",
+"tb:arrow-left",
+"tb:arrow-up",
+"tb:arrow-down"
+],
+"向右": [
+"tb:arrow-right",
+"pi:arrow-right-duotone"
+],
+"向左": [
+"tb:arrow-left"
+],
+"向上": [
+"tb:arrow-up"
+],
+"向下": [
+"tb:arrow-down"
+],
+"循环": [
+"tb:repeat",
+"pi:repeat-duotone"
+],
+"往返": [
+"tb:repeat",
+"pi:repeat-duotone"
+],
+"交换": [
+"tb:arrows-exchange",
+"pi:arrows-left-right-duotone"
+],
+"双向": [
+"tb:arrows-exchange",
+"pi:arrows-left-right-duotone"
+],
+"分支": [
+"tb:arrows-split",
+"pi:git-fork-duotone"
+],
+"分流": [
+"tb:arrows-split",
+"pi:git-fork-duotone"
+],
+"合并": [
+"tb:arrows-join",
+"pi:git-merge-duotone"
+],
+"汇聚": [
+"tb:arrows-join",
+"pi:git-merge-duotone"
+],
+"加号": [
+"tb:plus",
+"pi:plus-circle-duotone"
+],
+"增加": [
+"tb:plus",
+"pi:plus-circle-duotone"
+],
+"减号": [
+"tb:minus"
+],
+"乘号": [
+"tb:x"
+],
+"等号": [
+"tb:equal"
+],
+"播放": [
+"tb:player-play",
+"pi:play-circle-duotone"
+],
+"暂停": [
+"tb:player-pause"
+],
+"停止": [
+"tb:player-stop"
+],
+"公式": [
+"tb:math-function",
+"pi:function-duotone"
+],
+"数学": [
+"tb:math-function",
+"pi:function-duotone"
+],
+"函数": [
+"tb:math-function",
+"pi:function-duotone"
+],
+"计算器": [
+"tb:calculator",
+"pi:calculator-duotone"
+],
+"计算": [
+"tb:calculator",
+"pi:calculator-duotone"
+],
+"尺子": [
+"tb:ruler",
+"pi:ruler-duotone"
+],
+"测量": [
+"tb:ruler",
+"pi:ruler-duotone"
+],
+"天平": [
+"tb:scale",
+"pi:scales-duotone"
+],
+"平衡": [
+"tb:scale",
+"pi:scales-duotone"
+],
+"公平": [
+"tb:scale",
+"pi:scales-duotone"
+],
+"骰子": [
+"tb:dice-5",
+"pi:dice-five-duotone"
+],
+"概率": [
+"tb:dice-5",
+"pi:dice-five-duotone"
+],
+"随机": [
+"tb:dice-5",
+"pi:dice-five-duotone"
+],
+"拼图": [
+"tb:puzzle",
+"pi:puzzle-piece-duotone"
+],
+"灯塔": [
+"tb:building-lighthouse",
+"pi:lighthouse-duotone"
+],
+"伞": [
+"tb:umbrella",
+"pi:umbrella-duotone"
+],
+"保险": [
+"tb:umbrella",
+"pi:umbrella-duotone"
+],
+"合同": [
+"tb:writing-sign",
+"pi:signature-duotone"
+],
+"签名": [
+"tb:writing-sign",
+"pi:signature-duotone"
+],
+"法律": [
+"tb:gavel",
+"pi:gavel-duotone"
+],
+"法规": [
+"tb:gavel",
+"pi:gavel-duotone"
+],
+"政府": [
+"tb:building-community"
+],
+"新闻": [
+"tb:news",
+"pi:newspaper-duotone"
+],
+"报纸": [
+"tb:news",
+"pi:newspaper-duotone"
+],
+"指纹": [
+"tb:fingerprint",
+"pi:fingerprint-duotone"
+],
+"身份": [
+"tb:fingerprint",
+"pi:fingerprint-duotone"
+],
+"认证": [
+"tb:fingerprint",
+"pi:fingerprint-duotone"
+],
+"人脸": [
+"tb:face-id",
+"pi:scan-duotone"
+],
+"识别": [
+"tb:face-id",
+"pi:scan-duotone"
+],
+"病毒": [
+"tb:virus",
+"pi:virus-duotone"
+],
+"细菌": [
+"tb:virus",
+"pi:virus-duotone"
+],
+"药": [
+"tb:pill",
+"pi:pill-duotone"
+],
+"药丸": [
+"tb:pill",
+"pi:pill-duotone"
+],
+"DNA": [
+"tb:dna",
+"pi:dna-duotone"
+],
+"基因": [
+"tb:dna",
+"pi:dna-duotone"
+],
+"食物": [
+"tb:tools-kitchen-2",
+"pi:fork-knife-duotone"
+],
+"餐": [
+"tb:tools-kitchen-2",
+"pi:fork-knife-duotone"
+],
+"咖啡": [
+"tb:coffee",
+"pi:coffee-duotone"
+]
+}

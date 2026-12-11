@@ -1,0 +1,27 @@
+{
+ "scene": "topic1_舷窗.json",
+ "height": "1080",
+ "quality": "final",
+ "steps": [
+  {
+   "step": "AI 场景导入·检查",
+   "seconds": 0.85,
+   "summary": "解析成功：7 个镜头，共 00:55.00。错误 0 项，已自动修正 0 项，提示 0 项。",
+   "issues": []
+  },
+  {
+   "step": "导入为新项目并保存",
+   "seconds": 0.25,
+   "path": "/home/claude/xs2/XugeStudio/projects/飞机舷窗为什么是圆角",
+   "shots": 7,
+   "duration": 55
+  },
+  {
+   "step": "导出视频",
+   "seconds": 146.82,
+   "message": "0）成片\n720p（1280×720）\n540p（960×540）快速检查\n质量\n成片质量（较慢）\n快速预览（较快、文件较大）\n范围\n全片（7 个镜头，00:55.00）\n仅当前镜头「开场」\n成片保存在项目的 exports 文件夹；有字幕时同时生成同名 .srt 字幕文件。不会覆盖已有同名成片。\n已完成：飞机舷窗为什么是圆角-202612061338.mp4　用时 146.3 秒　打开所在文件夹"
+  }
+ ],
+ "export": "/home/claude/xs2/XugeStudio/projects/飞机舷窗为什么是圆角/exports/飞机舷窗为什么是圆角-202612061338.mp4",
+ "console_errors": []
+}

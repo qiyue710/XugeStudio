@@ -1,0 +1,76 @@
+{
+ "id": "quote",
+ "name": "金句卡",
+ "category": "标题与字幕",
+ "desc": "引号图标 + 金句（荧光笔强调）+ 出处。",
+ "asGroup": true,
+ "size": [
+  1300,
+  420
+ ],
+ "layers": [
+  {
+   "id": "mark",
+   "type": "icon",
+   "x": 90,
+   "y": 80,
+   "w": 140,
+   "h": 140,
+   "props": {
+    "icon": "tb:quote",
+    "color": "accent"
+   },
+   "anim": [
+    {
+     "preset": "popIn",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "type": "text",
+   "x": 700,
+   "y": 200,
+   "w": 1100,
+   "h": 220,
+   "props": {
+    "text": "复杂的事情，拆成**看得见**的步骤，就不再复杂。",
+    "size": 60,
+    "weight": 700,
+    "color": "text",
+    "align": "left",
+    "markStyle": "marker",
+    "lineHeight": 1.4
+   },
+   "anim": [
+    {
+     "preset": "drawOn",
+     "at": 0.3,
+     "dur": 1.4
+    }
+   ]
+  },
+  {
+   "id": "src",
+   "type": "text",
+   "x": 800,
+   "y": 360,
+   "w": 900,
+   "h": 50,
+   "props": {
+    "text": "—— 出处 / 人名",
+    "size": 30,
+    "weight": 400,
+    "color": "muted",
+    "align": "right"
+   },
+   "anim": [
+    {
+     "preset": "fadeIn",
+     "at": 1.6
+    }
+   ]
+  }
+ ]
+}

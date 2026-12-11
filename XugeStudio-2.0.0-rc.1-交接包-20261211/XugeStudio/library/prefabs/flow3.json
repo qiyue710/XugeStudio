@@ -1,0 +1,129 @@
+{
+ "id": "flow3",
+ "name": "三步流程（横向）",
+ "category": "图解",
+ "desc": "三张卡片 + 两条带数据包的连线。改卡片文字与图标即可。",
+ "asGroup": true,
+ "size": [
+  1640,
+  240
+ ],
+ "layers": [
+  {
+   "id": "c1",
+   "type": "card",
+   "x": 220,
+   "y": 120,
+   "w": 400,
+   "h": 180,
+   "props": {
+    "title": "第一步",
+    "subtitle": "说明文字",
+    "icon": "tb:circle-number-1",
+    "accentBar": "left"
+   },
+   "anim": [
+    {
+     "preset": "slideIn",
+     "at": 0,
+     "dir": "left"
+    }
+   ],
+   "fx": {
+    "shadow": 0.45
+   }
+  },
+  {
+   "id": "c2",
+   "type": "card",
+   "x": 820,
+   "y": 120,
+   "w": 400,
+   "h": 180,
+   "props": {
+    "title": "第二步",
+    "subtitle": "说明文字",
+    "icon": "tb:circle-number-2",
+    "accentBar": "left",
+    "accent": "accent2",
+    "iconColor": "accent2"
+   },
+   "anim": [
+    {
+     "preset": "popIn",
+     "at": 0.7
+    }
+   ],
+   "fx": {
+    "shadow": 0.45
+   }
+  },
+  {
+   "id": "c3",
+   "type": "card",
+   "x": 1420,
+   "y": 120,
+   "w": 400,
+   "h": 180,
+   "props": {
+    "title": "第三步",
+    "subtitle": "说明文字",
+    "icon": "tb:circle-number-3",
+    "accentBar": "left",
+    "accent": "accent3",
+    "iconColor": "accent3"
+   },
+   "anim": [
+    {
+     "preset": "slideIn",
+     "at": 1.4,
+     "dir": "right"
+    }
+   ],
+   "fx": {
+    "shadow": 0.45
+   }
+  },
+  {
+   "id": "l1",
+   "type": "connector",
+   "x": 0,
+   "y": 0,
+   "w": 10,
+   "h": 10,
+   "props": {
+    "from": "c1",
+    "to": "c2",
+    "packets": 2
+   },
+   "anim": [
+    {
+     "preset": "drawOn",
+     "at": 0.45,
+     "dur": 0.5
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "type": "connector",
+   "x": 0,
+   "y": 0,
+   "w": 10,
+   "h": 10,
+   "props": {
+    "from": "c2",
+    "to": "c3",
+    "packets": 2,
+    "color": "accent2"
+   },
+   "anim": [
+    {
+     "preset": "drawOn",
+     "at": 1.15,
+     "dur": 0.5
+    }
+   ]
+  }
+ ]
+}

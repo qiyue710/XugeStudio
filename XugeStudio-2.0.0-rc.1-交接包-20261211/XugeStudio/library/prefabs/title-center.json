@@ -1,0 +1,94 @@
+{
+ "id": "title-center",
+ "name": "开场标题（居中）",
+ "category": "标题与字幕",
+ "desc": "居中的栏目、标题、副标题与装饰线，适合片头与章节开头。",
+ "asGroup": false,
+ "layers": [
+  {
+   "id": "kicker",
+   "type": "text",
+   "x": 960,
+   "y": 380,
+   "w": 1200,
+   "h": 50,
+   "props": {
+    "text": "第一章",
+    "size": 30,
+    "weight": 700,
+    "color": "accent",
+    "align": "center",
+    "letterSpacing": 0.12
+   },
+   "anim": [
+    {
+     "preset": "fadeIn",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "text",
+   "x": 960,
+   "y": 490,
+   "w": 1500,
+   "h": 150,
+   "props": {
+    "text": "为什么**天空**是蓝色的",
+    "size": 100,
+    "weight": 900,
+    "color": "text",
+    "align": "center"
+   },
+   "anim": [
+    {
+     "preset": "blurIn",
+     "at": 0.4,
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "id": "line",
+   "type": "line",
+   "x": 960,
+   "y": 590,
+   "w": 240,
+   "h": 20,
+   "props": {
+    "color": "accent",
+    "width": 4,
+    "arrowEnd": "none"
+   },
+   "anim": [
+    {
+     "preset": "drawOn",
+     "at": 1.0,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "id": "sub",
+   "type": "text",
+   "x": 960,
+   "y": 660,
+   "w": 1200,
+   "h": 70,
+   "props": {
+    "text": "一束阳光里藏着的秘密",
+    "size": 40,
+    "weight": 400,
+    "color": "muted",
+    "align": "center"
+   },
+   "anim": [
+    {
+     "preset": "rise",
+     "at": 1.3
+    }
+   ]
+  }
+ ]
+}

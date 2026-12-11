@@ -1,0 +1,106 @@
+{
+ "id": "explode3d",
+ "name": "三维拆解展示",
+ "category": "结构与三维",
+ "desc": "实时三维模型缓慢环绕并拆开，配两处引线标注。换成自己的 GLB 模型并填写部件名即可。",
+ "asGroup": true,
+ "size": [
+  1600,
+  800
+ ],
+ "layers": [
+  {
+   "id": "m",
+   "type": "model3d",
+   "x": 800,
+   "y": 400,
+   "w": 1000,
+   "h": 760,
+   "props": {
+    "asset": "builtin:coupling.glb",
+    "pitch": 16,
+    "spin": 40,
+    "parts": [
+     [
+      "socket",
+      -0.06
+     ],
+     [
+      "seal",
+      -0.02
+     ],
+     [
+      "spacer",
+      0.02
+     ],
+     [
+      "collar",
+      0.06
+     ]
+    ],
+    "axis": "Z",
+    "rig": "warmCool"
+   },
+   "anim": [
+    {
+     "preset": "fadeIn",
+     "at": 0,
+     "dur": 0.8
+    }
+   ],
+   "keys": {
+    "props.explode": [
+     [
+      0.8,
+      0
+     ],
+     [
+      2.6,
+      1.4,
+      "inOut"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c1",
+   "type": "callout",
+   "x": 1300,
+   "y": 190,
+   "w": 380,
+   "h": 80,
+   "props": {
+    "text": "外部接口",
+    "tx": -260,
+    "ty": 120
+   },
+   "anim": [
+    {
+     "preset": "drawOn",
+     "at": 2.4,
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "callout",
+   "x": 300,
+   "y": 620,
+   "w": 380,
+   "h": 80,
+   "props": {
+    "text": "密封元件",
+    "tx": 290,
+    "ty": -110
+   },
+   "anim": [
+    {
+     "preset": "drawOn",
+     "at": 2.8,
+     "dur": 0.9
+    }
+   ]
+  }
+ ]
+}

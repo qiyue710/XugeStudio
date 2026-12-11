@@ -1,0 +1,472 @@
+{
+  "spec": {
+    "schema": 2,
+    "recipe": {
+      "stage": "e14a9c4750d6cdf4c850313c947135179391be0b28ca97c12180b9e4133feedc",
+      "asset_sha256": "169b4a23ecff463d688dd041742b675fafae2c780cd7921bf77fa51c1552d050",
+      "options": {
+        "parts": [
+          [
+            "Steel fork",
+            0.0
+          ],
+          [
+            "Titanium fork",
+            0.0
+          ]
+        ],
+        "axis": "Z",
+        "spread": 1,
+        "camera": -16.0,
+        "orbit": 24,
+        "elev": 10.0,
+        "rig": "冷暖轮廓",
+        "surface": "原材质",
+        "quality": "标准"
+      },
+      "frames": 84,
+      "fps": 24
+    },
+    "environment": {
+      "arch": "x86_64",
+      "backend": "CPU",
+      "binary_sha256": "0dfe9af0f3e67643ecf15327fa5e14e7315f61d1a81afdcafe76a71b1918e2b4",
+      "blender": "4.3.2",
+      "build": "Unknown",
+      "cycles_device": "CPU",
+      "devices": [
+        {
+          "id": "CPU",
+          "name": "AMD EPYC 9V74 80-Core Processor",
+          "type": "CPU"
+        }
+      ],
+      "drivers": [],
+      "engine": "CYCLES",
+      "ocio_sha256": "e69e319854ecb4034ff0a1cead7b835865e9b14ce1f369d41c541f8ad97e729a",
+      "oidn": false,
+      "os": "Linux",
+      "os_release": "6.18.64",
+      "visibility": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "NVIDIA_VISIBLE_DEVICES": ""
+      }
+    },
+    "parameters": {
+      "adaptive": true,
+      "bit_depth": "8",
+      "bounces": 7,
+      "channels": "RGBA",
+      "clamp_indirect": 3.5,
+      "color": "AgX",
+      "denoise": false,
+      "denoiser": "OFF",
+      "engine": "CYCLES",
+      "exposure": 0.0,
+      "filter_width": 1.3,
+      "format": "PNG",
+      "gamma": 1.0,
+      "height": 960,
+      "look": "None",
+      "noise_threshold": 0.012,
+      "samples": 36,
+      "seed": 17,
+      "threads": 5,
+      "width": 1280
+    }
+  },
+  "observed": {
+    "completed": true,
+    "cycles_device_observed": "CPU",
+    "engine_observed": "CYCLES",
+    "environment": {
+      "arch": "x86_64",
+      "backend": "CPU",
+      "binary_sha256": "0dfe9af0f3e67643ecf15327fa5e14e7315f61d1a81afdcafe76a71b1918e2b4",
+      "blender": "4.3.2",
+      "build": "Unknown",
+      "cycles_device": "CPU",
+      "devices": [
+        {
+          "id": "CPU",
+          "name": "AMD EPYC 9V74 80-Core Processor",
+          "type": "CPU"
+        }
+      ],
+      "drivers": [],
+      "engine": "CYCLES",
+      "ocio_sha256": "e69e319854ecb4034ff0a1cead7b835865e9b14ce1f369d41c541f8ad97e729a",
+      "oidn": false,
+      "os": "Linux",
+      "os_release": "6.18.64",
+      "visibility": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "NVIDIA_VISIBLE_DEVICES": ""
+      }
+    },
+    "frame_end": 84,
+    "height_observed": 960,
+    "parameters": {
+      "adaptive": true,
+      "bit_depth": "8",
+      "bounces": 7,
+      "channels": "RGBA",
+      "clamp_indirect": 3.5,
+      "color": "AgX",
+      "denoise": false,
+      "denoiser": "OFF",
+      "engine": "CYCLES",
+      "exposure": 0.0,
+      "filter_width": 1.3,
+      "format": "PNG",
+      "gamma": 1.0,
+      "height": 960,
+      "look": "None",
+      "noise_threshold": 0.012,
+      "samples": 36,
+      "seed": 17,
+      "threads": 5,
+      "width": 1280
+    },
+    "samples_observed": 36,
+    "width_observed": 1280
+  },
+  "files": [
+    {
+      "size": 1059168,
+      "sha256": "d57cc419ec8d2da1478b29c221481535fe89819e6e5633da7b0dcc8ebc7fc0aa"
+    },
+    {
+      "size": 1058961,
+      "sha256": "fdf0d16fdfb604f68c3d8eb8c357e16bc89af3343a32af8bc032abf7e037b061"
+    },
+    {
+      "size": 1059535,
+      "sha256": "da79d5dce66b5016af6d1554a4860105c424cc007304991f959eb053d74c9b07"
+    },
+    {
+      "size": 1059826,
+      "sha256": "41fe448dc23a62a9fcbc49c98d092057fa0a8b11e8f49ac7a2e9d9ebb0ae7f98"
+    },
+    {
+      "size": 1059306,
+      "sha256": "8f4a00be56f0afa809161e1d20592d45d2263011f089078a38543af266033975"
+    },
+    {
+      "size": 1059509,
+      "sha256": "1794380421b2e4bfbd3dd8ab9e479e77288565350f8cde46a465bd84654a3de5"
+    },
+    {
+      "size": 1059865,
+      "sha256": "690d784be39a697ccb24a747f881706a381018c5b3ca19a9dae3dda85e017561"
+    },
+    {
+      "size": 1058612,
+      "sha256": "03cb230a9d14f39cf476c1e543a4083b8750e8dbedeae91610cf3d2ee2597fe9"
+    },
+    {
+      "size": 1059197,
+      "sha256": "142eec0be3addb00b26bd35d1dc50047d90772b0cd429fe5fe11470fa95936cc"
+    },
+    {
+      "size": 1059320,
+      "sha256": "31183977293856624928131a49d1acd5be12cc62a0b605262acfac9d8f536fac"
+    },
+    {
+      "size": 1058843,
+      "sha256": "f689b7e3b9469da89f90203491563088a5de06e8ad8b555431c0711c82b8a7df"
+    },
+    {
+      "size": 1058434,
+      "sha256": "7b41d35026804a714ef8e42b7da7edac71556588c5d7047cedda59846e5cb333"
+    },
+    {
+      "size": 1059289,
+      "sha256": "5f1e1abb4db91e63d36fc8e332fa7807f4a0bb8b6641527fb827c60a3a16ffd0"
+    },
+    {
+      "size": 1057671,
+      "sha256": "6b8a6d142fd510b89733175a9ba6147327ac3dccd8df878a7898298b8adb379e"
+    },
+    {
+      "size": 1058733,
+      "sha256": "0faafd647abdd20afabdb6012ba2b8e978fd1c0d5225dd7def34b35c1f194da6"
+    },
+    {
+      "size": 1058348,
+      "sha256": "0ea3a75e1a64711456bd5f9f70a7f11143f7fbd8f4242917411df76aa1fa4499"
+    },
+    {
+      "size": 1058199,
+      "sha256": "db05c336c7652d17208f160ddb6c052dde611afce49d6982b555631c2ab1b956"
+    },
+    {
+      "size": 1057220,
+      "sha256": "06f720361fb14e0e65f108f20618ee29e971ef86d6540c0c68533e8bd076a60d"
+    },
+    {
+      "size": 1057950,
+      "sha256": "53ee9546168662bade777126af47565b72b5842a10a90ac4ba8f1aa657b26dbe"
+    },
+    {
+      "size": 1058116,
+      "sha256": "60f63b0f9a0eb00bd4fa9b91ce62abef67255a0132d1982c4004f3eb474e295e"
+    },
+    {
+      "size": 1058394,
+      "sha256": "daec1df54b39206fbd9c9a69d54e69157bf3b7848036e3d50dde7b9b69919818"
+    },
+    {
+      "size": 1057428,
+      "sha256": "4a1e6813779eeb23bf7a07106341ffa46f1c9e952e39d6abdf6e544e0b63e7e8"
+    },
+    {
+      "size": 1059362,
+      "sha256": "1f4557ea7f339710663b39fedfc0617243b2984db4eb707c1d955b035fa36dbd"
+    },
+    {
+      "size": 1060257,
+      "sha256": "7608d3d25715f9433a2f8561d1d868b2578918a307d71a5646706bd81ae48a34"
+    },
+    {
+      "size": 1061386,
+      "sha256": "a0b147cebfb17c45b3ccc358f215f5e2c7f18bb30e50814d976a2f0206f8799f"
+    },
+    {
+      "size": 1062971,
+      "sha256": "b7d49e8708e21cc79f2b2c85bb0459b3ecd863d38254697525e877edcc8921b2"
+    },
+    {
+      "size": 1064707,
+      "sha256": "2c07826b37b32b38a1019610632db1d90ad85f992c52246eddbe4a11ad8a7f9c"
+    },
+    {
+      "size": 1066563,
+      "sha256": "d11fb0a92d0a79adb07c6352a4f5864d76b259af7df1fa9523e0c80f6c85891f"
+    },
+    {
+      "size": 1067888,
+      "sha256": "f024f023f365bd4ddffe310c6a5c9168866688c8ac9900b14194a0c8d8f78df8"
+    },
+    {
+      "size": 1068935,
+      "sha256": "fe855596f26a0d0b1ce2a14ab1b7bf10483a4b1d3318fedc115986f057e5a460"
+    },
+    {
+      "size": 1069863,
+      "sha256": "f3a9c051c373461bdbb5c78b3c1bff6d75ec8aca4fb0b27694404f6112d63705"
+    },
+    {
+      "size": 1070461,
+      "sha256": "a702eaec0f6fdb9697b755387363fe0e24369e71376fc8a76f99e0ae986d6371"
+    },
+    {
+      "size": 1072111,
+      "sha256": "5529fe36f115cb78f65d31a983f714aaf797d86264f97ff66381cc09a9574995"
+    },
+    {
+      "size": 1074129,
+      "sha256": "b88c23c52dea67025a32272020814a8c4a31ed5aea486798fe89f280485a292d"
+    },
+    {
+      "size": 1074857,
+      "sha256": "59a7e0ec9bd04ed26114bfad1561e85b611d8a602ae2b73d293332ab299cdcc5"
+    },
+    {
+      "size": 1075309,
+      "sha256": "5ecaca08172066577f0a2d38c58e9497a334081508b499dd3e65a3248b6b9f6b"
+    },
+    {
+      "size": 1075786,
+      "sha256": "3f6ec186fd3ae4d64144e2888798d0b0733396b5aabd2e0e12b129498ccd6b40"
+    },
+    {
+      "size": 1076528,
+      "sha256": "2e1482dfe9eb20c7b14d43728281c483098ab0f118ecc22660942a9ff5e8cc89"
+    },
+    {
+      "size": 1076500,
+      "sha256": "ea88e61cdf29d4656a66e3e43633328a70c650547dcf07894bf54bc3492e7c19"
+    },
+    {
+      "size": 1076558,
+      "sha256": "87386eccb10ea3290e054744ceadc6b79c1ec9b46c8399236001536cbd40a213"
+    },
+    {
+      "size": 1077415,
+      "sha256": "01dcffe76e3d76d0d8d052d698adb65536a1ca9aa9ddaa213fb10702781e9dd7"
+    },
+    {
+      "size": 1076479,
+      "sha256": "60195dceb15ef48c94c22d31706e91678ca775f14bfc48f02a1d056d6a29daaa"
+    },
+    {
+      "size": 1076943,
+      "sha256": "d7f242ae74eeaec7c056868ba4e59252468c7d7f71d5929dd6d8abaf31ebfa82"
+    },
+    {
+      "size": 1076735,
+      "sha256": "3079568a953c016c1be98b377b442e385f6dc555fb062b276b48e4644d284ad2"
+    },
+    {
+      "size": 1076383,
+      "sha256": "e16447e644711636349df7ea7a0991984cbe52ebe9f489447edb071f50b7c3d1"
+    },
+    {
+      "size": 1077192,
+      "sha256": "a5f733169d7cfae891fb3c069a8ecdede16c221dcd55524e6b297ce8d482fce0"
+    },
+    {
+      "size": 1076364,
+      "sha256": "a79bf970cfcd306b54ad4852ed7afa449dfcc8b1eadd0f7bb38d32b4303697ec"
+    },
+    {
+      "size": 1076981,
+      "sha256": "4c507c66459b3f7d992dad33d7dd246743e3b1ef0fe479f15ef45e0415a5adb8"
+    },
+    {
+      "size": 1076701,
+      "sha256": "cbe126cfddefc1fe7b3d66a6469f804acdc68690f0362ee6a5fc4751400ac237"
+    },
+    {
+      "size": 1075961,
+      "sha256": "97a3e163c1ec6000a9da93a87d3cd683d39a9d00603db2566e4bc7a6f5f8740e"
+    },
+    {
+      "size": 1075088,
+      "sha256": "11b8432092144e9583aad82ebbe03b73507289d49c37d06d03c942aaa4aff17c"
+    },
+    {
+      "size": 1075159,
+      "sha256": "69b3de1c3ca064043038ac41059999d09a37522493b25fea7e2c947de81dc12a"
+    },
+    {
+      "size": 1074994,
+      "sha256": "64ee13aeb8e5c1e07fcb674475d76427ca38ae92b38287e4877bcacc631bde94"
+    },
+    {
+      "size": 1074731,
+      "sha256": "8d179c6a95839bafb2fda4243c90ecb01ab1c9af42d156e32696570391445925"
+    },
+    {
+      "size": 1073622,
+      "sha256": "0d4bd37a9c8f7a36bf8bec6793d4c69437953a43b1f9f2e30d669fa2d272d280"
+    },
+    {
+      "size": 1072937,
+      "sha256": "cdf5f6b07c1666d023d330c3919e80f017daa0a2d97f5cea5c3534047a8c2625"
+    },
+    {
+      "size": 1073159,
+      "sha256": "d658a2995ccbba9254d88f880a26a4b747d1892d6f70d708ab082545e295bda3"
+    },
+    {
+      "size": 1072910,
+      "sha256": "584d47ea1e7e0f62bf42400cde4fdb9572e945e42c3450244db0ed82471412e0"
+    },
+    {
+      "size": 1072087,
+      "sha256": "fe36567da8ff1b1c843a16c5a8b20cfb9520509b9fe27dd0ef48e5d671880e5c"
+    },
+    {
+      "size": 1071483,
+      "sha256": "50f7e796ef32ca13c159c2c8b432be7704e92b4821b8d5b98685a2ae0c4b9b67"
+    },
+    {
+      "size": 1071381,
+      "sha256": "62c3c6dbb5277df5bb06ad480d019222bd3dc57c6b04b979b87dd594cb903c9b"
+    },
+    {
+      "size": 1070086,
+      "sha256": "273e9d1c39385df8650e8803623ecba8a64db06e51722bcfe7119bc063a851c6"
+    },
+    {
+      "size": 1069654,
+      "sha256": "e8a1f1f13d79f94275f1b4d5c29f1292db240b8660d0bcc6ce133e3408d564f5"
+    },
+    {
+      "size": 1070253,
+      "sha256": "a451d963b78043d149c387852bc03c7b51df42329100e8f4544a2fb6b892f61e"
+    },
+    {
+      "size": 1069306,
+      "sha256": "0b5096d14b0983ce50b82dd4501dbf2cd354a7a96ae8ea4e7c2d86dc40e38498"
+    },
+    {
+      "size": 1069014,
+      "sha256": "78e10a83ee4b4609787d5851a7967cff1326c4e8b60245a13af14921febd15fe"
+    },
+    {
+      "size": 1068657,
+      "sha256": "8a13fa0bcaaf47bb32dbddcdf553fa0f113fdec45af6435daf13d588e0588ab9"
+    },
+    {
+      "size": 1068023,
+      "sha256": "4aa2dade3d85d3d03664a2068b509dfe38548bea417e1eaded190b53157aaa6c"
+    },
+    {
+      "size": 1067708,
+      "sha256": "7b56212700d7799c8f87a66e5a16606c87721f7f6f2b805414ee92195cdaebca"
+    },
+    {
+      "size": 1067930,
+      "sha256": "b1d35ace750c4c4a40ca026ae874b2cb4d258f66cedf4fca0b6a0a7bb381b263"
+    },
+    {
+      "size": 1067429,
+      "sha256": "294b297605d4c9bea4de3cbc6d72f0759bc1035b5fdbf09caaf85d75bc487b6c"
+    },
+    {
+      "size": 1067249,
+      "sha256": "2953187cd676417b3f596cab18f3215232934a4768a15c96d0957f8e8ba56616"
+    },
+    {
+      "size": 1067460,
+      "sha256": "929fae45e77714b644ac625e3fb63be26baa6935c80a48a29b084896451c304c"
+    },
+    {
+      "size": 1067094,
+      "sha256": "71a5fa548e20557da3dbcc9f9464d8e02db223d066f2a539622163c770c3210d"
+    },
+    {
+      "size": 1066265,
+      "sha256": "733e5f7627b569981f9def6a978b099469332ee250725eb9f16bb04299a3773c"
+    },
+    {
+      "size": 1065598,
+      "sha256": "a4d6ef632b88e35b39f38030ff6d6a551cb8fe9cec05159ab100211d0381bd1b"
+    },
+    {
+      "size": 1065454,
+      "sha256": "3e856dc237a350ea93c0d3c7d96681db68ebb1cebfb0a3adec2c9512264a3a3c"
+    },
+    {
+      "size": 1065510,
+      "sha256": "9f87cdaa590fd1fdda24576ad15539e2d1d175ab265e9cc292bb85cfffff4eaa"
+    },
+    {
+      "size": 1065585,
+      "sha256": "69d89d01a1d4b6e2a9bf214c3a89df4f3772423a062f935d3a93b4c776847903"
+    },
+    {
+      "size": 1065656,
+      "sha256": "183077a92bcb1145bc037c9d6273c90e06b9e6a90656311f92797dbbae32594a"
+    },
+    {
+      "size": 1065609,
+      "sha256": "3644468a93b37ff737fb3e68f912fd06f0bac3a96366d8bb627afe554b5c650f"
+    },
+    {
+      "size": 1065926,
+      "sha256": "95e9f5e33ddc9ace9cbe577e8c87378e99b94b7b485612d79b6a2420ecd9810b"
+    },
+    {
+      "size": 1065270,
+      "sha256": "78b5de7fe9b8a7e207eb53e68bcd14569b1fefe96fd56579fba6d01a4663787d"
+    },
+    {
+      "size": 1065221,
+      "sha256": "c8ba956d9046e2c963517e885fdd31aa4cc57bfffe1347935fe036c3bdaabe55"
+    }
+  ]
+}

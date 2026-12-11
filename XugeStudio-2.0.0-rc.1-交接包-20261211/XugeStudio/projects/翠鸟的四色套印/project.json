@@ -1,0 +1,2783 @@
+{
+ "format": "xuge-studio",
+ "schema": 2,
+ "name": "翠鸟的四色套印",
+ "fps": 24,
+ "width": 1920,
+ "height": 1080,
+ "style": "纸白",
+ "assets": {
+  "assets/8f720810b9871b3e17c4.png": {
+   "name": "C_青版.png",
+   "kind": "image"
+  },
+  "assets/0d41c0f11f3e092a099b.png": {
+   "name": "M_品红版.png",
+   "kind": "image"
+  },
+  "assets/6cb71f1f0053a594f9c6.png": {
+   "name": "Y_黄版.png",
+   "kind": "image"
+  },
+  "assets/7a0353f2c8f9f8631e6e.png": {
+   "name": "K_黑版.png",
+   "kind": "image"
+  },
+  "assets/e2810ba1d67af312ebdf.wav": {
+   "name": "纸张与滚筒_合成拟音.wav",
+   "kind": "audio"
+  }
+ },
+ "tracks": {
+  "audio": [
+   {
+    "id": "a0c3h6f6m",
+    "asset": "assets/e2810ba1d67af312ebdf.wav",
+    "start": 0,
+    "offset": 0,
+    "volume": 0.9,
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "label": "音轨"
+   }
+  ],
+  "captions": []
+ },
+ "captionStyle": {
+  "enabled": true,
+  "size": 44,
+  "position": "bottom",
+  "box": true
+ },
+ "shots": [
+  {
+   "id": "21a2a3a2b452",
+   "name": "纸上的一道彩边",
+   "duration": 4,
+   "style": "纸白",
+   "background": {
+    "type": "bgLegacy",
+    "props": {
+     "kind": "渐变",
+     "vignette": 0,
+     "grain": 0
+    },
+    "z": 1000000
+   },
+   "camera": {
+    "x": 0,
+    "y": 0,
+    "zoom": 1,
+    "keys": {
+     "x": [
+      [
+       0,
+       0,
+       "smooth"
+      ],
+      [
+       4,
+       -12
+      ]
+     ],
+     "y": [
+      [
+       0,
+       0,
+       "smooth"
+      ],
+      [
+       4,
+       0
+      ]
+     ],
+     "zoom": [
+      [
+       0,
+       1,
+       "smooth"
+      ],
+      [
+       4,
+       1.045
+      ]
+     ]
+    },
+    "rot": 0,
+    "focus": 0,
+    "dof": 0,
+    "shake": 0
+   },
+   "transition": {
+    "type": "cut",
+    "duration": 0.5,
+    "ease": "smooth"
+   },
+   "layers": [
+    {
+     "id": "8bcb7f3406d1",
+     "type": "image",
+     "name": "青版",
+     "x": 559.1999999999999,
+     "y": 555.6,
+     "w": 1056,
+     "h": 936,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0.4285714285714286,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "asset": "assets/8f720810b9871b3e17c4.png",
+      "fit": "contain",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "radius": 0,
+      "border": false,
+      "borderColor": "主题主色",
+      "borderWidth": 2.4
+     },
+     "anim": [],
+     "keys": {},
+     "fx": {
+      "blend": "multiply"
+     }
+    },
+    {
+     "id": "0e5ce4f096af",
+     "type": "image",
+     "name": "品红版",
+     "x": 559.1999999999999,
+     "y": 555.6,
+     "w": 1056,
+     "h": 936,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0.4285714285714286,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "asset": "assets/0d41c0f11f3e092a099b.png",
+      "fit": "contain",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "radius": 0,
+      "border": false,
+      "borderColor": "主题主色",
+      "borderWidth": 2.4
+     },
+     "anim": [],
+     "keys": {
+      "x": [
+       [
+        -0.0,
+        559.1999999999999,
+        "smooth"
+       ],
+       [
+        0.70833,
+        559.1999999999999,
+        "smooth"
+       ],
+       [
+        2.41667,
+        591.6,
+        "smooth"
+       ],
+       [
+        3.79167,
+        591.6,
+        "smooth"
+       ]
+      ],
+      "y": [
+       [
+        -0.0,
+        555.6,
+        "smooth"
+       ],
+       [
+        0.70833,
+        555.6,
+        "smooth"
+       ],
+       [
+        2.41667,
+        542.4,
+        "smooth"
+       ],
+       [
+        3.79167,
+        542.4,
+        "smooth"
+       ]
+      ],
+      "scale": [
+       [
+        -0.0,
+        1,
+        "smooth"
+       ],
+       [
+        0.70833,
+        1,
+        "smooth"
+       ],
+       [
+        2.41667,
+        1,
+        "smooth"
+       ],
+       [
+        3.79167,
+        1,
+        "smooth"
+       ]
+      ],
+      "rot": [
+       [
+        -0.0,
+        0,
+        "smooth"
+       ],
+       [
+        0.70833,
+        0,
+        "smooth"
+       ],
+       [
+        2.41667,
+        0,
+        "smooth"
+       ],
+       [
+        3.79167,
+        0,
+        "smooth"
+       ]
+      ],
+      "opacity": [
+       [
+        -0.0,
+        1,
+        "smooth"
+       ],
+       [
+        0.70833,
+        1,
+        "smooth"
+       ],
+       [
+        2.41667,
+        1,
+        "smooth"
+       ],
+       [
+        3.79167,
+        1,
+        "smooth"
+       ]
+      ]
+     },
+     "fx": {
+      "blend": "multiply"
+     }
+    },
+    {
+     "id": "d9610bd1e686",
+     "type": "image",
+     "name": "黄版",
+     "x": 559.1999999999999,
+     "y": 555.6,
+     "w": 1056,
+     "h": 936,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0.4285714285714286,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "asset": "assets/6cb71f1f0053a594f9c6.png",
+      "fit": "contain",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "radius": 0,
+      "border": false,
+      "borderColor": "主题主色",
+      "borderWidth": 2.4
+     },
+     "anim": [],
+     "keys": {},
+     "fx": {
+      "blend": "multiply"
+     }
+    },
+    {
+     "id": "26f1d9bb50ee",
+     "type": "image",
+     "name": "黑版",
+     "x": 559.1999999999999,
+     "y": 555.6,
+     "w": 1056,
+     "h": 936,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0.4285714285714286,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "asset": "assets/7a0353f2c8f9f8631e6e.png",
+      "fit": "contain",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "radius": 0,
+      "border": false,
+      "borderColor": "主题主色",
+      "borderWidth": 2.4
+     },
+     "anim": [],
+     "keys": {},
+     "fx": {
+      "blend": "multiply"
+     }
+    },
+    {
+     "id": "2db2e5e3fb10",
+     "type": "path",
+     "name": "纸面边线",
+     "x": 960,
+     "y": 124.8,
+     "w": 1716,
+     "h": 12,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "points": [
+       [
+        -0.0,
+        0.5
+       ],
+       [
+        1,
+        0.5
+       ]
+      ],
+      "smooth": false,
+      "closed": false,
+      "d": "",
+      "stroke": "次要文字",
+      "strokeWidth": 2.4,
+      "trackOpacity": 0.19,
+      "fill": "none",
+      "fillOpacity": 0,
+      "dash": false,
+      "flow": 0,
+      "arrowEnd": "none",
+      "arrowSize": 26,
+      "pulses": 0,
+      "pulseSpeed": 0.325,
+      "pulseSize": 3,
+      "pulseColor": "accent2"
+     },
+     "anim": [],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "9a4c8d33a809",
+     "type": "text",
+     "name": "栏目",
+     "x": 368.4,
+     "y": 86.39999999999999,
+     "w": 534,
+     "h": 48,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "版画与印刷",
+      "size": 27.599999999999998,
+      "weight": 700,
+      "family": "sans",
+      "color": "次要文字",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "02f5ac657018",
+     "type": "text",
+     "name": "上题",
+     "x": 1417.2,
+     "y": 338.4,
+     "w": 780,
+     "h": 108,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "四色套印",
+      "size": 58.8,
+      "weight": 700,
+      "family": "sans",
+      "color": "主题辅色",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "e425df7c97ba",
+     "type": "text",
+     "name": "大标题",
+     "x": 1416,
+     "y": 572.4,
+     "w": 768,
+     "h": 303.59999999999997,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "这圈彩边\n从哪来？",
+      "size": 116.39999999999999,
+      "weight": 700,
+      "family": "sans",
+      "color": "正文色",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "d571f5271619",
+     "type": "text",
+     "name": "引子",
+     "x": 1482,
+     "y": 823.1999999999999,
+     "w": 702,
+     "h": 109.2,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "仔细看翠鸟的喙和眼睛。",
+      "size": 40.8,
+      "weight": 400,
+      "family": "sans",
+      "color": "次要文字",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "39ebd7ad2f17",
+     "type": "text",
+     "name": "图注",
+     "x": 316.8,
+     "y": 982.8,
+     "w": 432,
+     "h": 50.4,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "原画  /  翠鸟",
+      "size": 26.4,
+      "weight": 400,
+      "family": "sans",
+      "color": "次要文字",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "33de1c8ef014",
+   "name": "把图像分成四版",
+   "duration": 5.5,
+   "style": "纸白",
+   "background": {
+    "type": "bgLegacy",
+    "props": {
+     "kind": "素色",
+     "vignette": 0,
+     "grain": 0
+    },
+    "z": 1000000
+   },
+   "camera": {
+    "x": 0,
+    "y": 0,
+    "zoom": 1,
+    "keys": {},
+    "rot": 0,
+    "focus": 0,
+    "dof": 0,
+    "shake": 0
+   },
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.5,
+    "ease": "smooth"
+   },
+   "layers": [
+    {
+     "id": "736bcd79eebf",
+     "type": "path",
+     "name": "纸面边线",
+     "x": 960,
+     "y": 124.8,
+     "w": 1716,
+     "h": 12,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "points": [
+       [
+        -0.0,
+        0.5
+       ],
+       [
+        1,
+        0.5
+       ]
+      ],
+      "smooth": false,
+      "closed": false,
+      "d": "",
+      "stroke": "次要文字",
+      "strokeWidth": 2.4,
+      "trackOpacity": 0.19,
+      "fill": "none",
+      "fillOpacity": 0,
+      "dash": false,
+      "flow": 0,
+      "arrowEnd": "none",
+      "arrowSize": 26,
+      "pulses": 0,
+      "pulseSpeed": 0.23636363636363636,
+      "pulseSize": 3,
+      "pulseColor": "accent2"
+     },
+     "anim": [],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "0d68b17aa508",
+     "type": "text",
+     "name": "栏目",
+     "x": 370.8,
+     "y": 86.39999999999999,
+     "w": 540,
+     "h": 48,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "印刷  /  分色",
+      "size": 27.599999999999998,
+      "weight": 700,
+      "family": "sans",
+      "color": "次要文字",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "89869228fb1f",
+     "type": "text",
+     "name": "标题",
+     "x": 954,
+     "y": 243.6,
+     "w": 1704,
+     "h": 144,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "先把一幅画分成四块版",
+      "size": 86.39999999999999,
+      "weight": 700,
+      "family": "sans",
+      "color": "正文色",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "c75f147628c6",
+     "type": "image",
+     "name": "青版",
+     "x": 288,
+     "y": 576,
+     "w": 462,
+     "h": 422.4,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0.4285714285714286,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "asset": "assets/8f720810b9871b3e17c4.png",
+      "fit": "contain",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "radius": 0,
+      "border": false,
+      "borderColor": "主题主色",
+      "borderWidth": 2.4
+     },
+     "anim": [],
+     "keys": {
+      "x": [
+       [
+        -0.0,
+        960,
+        "smooth"
+       ],
+       [
+        0.41667,
+        960,
+        "smooth"
+       ],
+       [
+        2.25,
+        288,
+        "smooth"
+       ]
+      ],
+      "y": [
+       [
+        -0.0,
+        570,
+        "smooth"
+       ],
+       [
+        0.41667,
+        570,
+        "smooth"
+       ],
+       [
+        2.25,
+        576,
+        "smooth"
+       ]
+      ],
+      "scale": [
+       [
+        -0.0,
+        1,
+        "smooth"
+       ],
+       [
+        0.41667,
+        1,
+        "smooth"
+       ],
+       [
+        2.25,
+        1,
+        "smooth"
+       ]
+      ],
+      "rot": [
+       [
+        -0.0,
+        0,
+        "smooth"
+       ],
+       [
+        0.41667,
+        0,
+        "smooth"
+       ],
+       [
+        2.25,
+        0,
+        "smooth"
+       ]
+      ],
+      "opacity": [
+       [
+        -0.0,
+        1,
+        "smooth"
+       ],
+       [
+        0.41667,
+        1,
+        "smooth"
+       ],
+       [
+        2.25,
+        1,
+        "smooth"
+       ]
+      ]
+     },
+     "fx": {
+      "blend": "multiply"
+     }
+    },
+    {
+     "id": "038ad3aec9c6",
+     "type": "image",
+     "name": "品红版",
+     "x": 744,
+     "y": 576,
+     "w": 462,
+     "h": 422.4,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0.4285714285714286,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "asset": "assets/0d41c0f11f3e092a099b.png",
+      "fit": "contain",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "radius": 0,
+      "border": false,
+      "borderColor": "主题主色",
+      "borderWidth": 2.4
+     },
+     "anim": [],
+     "keys": {
+      "x": [
+       [
+        -0.0,
+        960,
+        "smooth"
+       ],
+       [
+        0.41667,
+        960,
+        "smooth"
+       ],
+       [
+        2.25,
+        744,
+        "smooth"
+       ]
+      ],
+      "y": [
+       [
+        -0.0,
+        570,
+        "smooth"
+       ],
+       [
+        0.41667,
+        570,
+        "smooth"
+       ],
+       [
+        2.25,
+        576,
+        "smooth"
+       ]
+      ],
+      "scale": [
+       [
+        -0.0,
+        1,
+        "smooth"
+       ],
+       [
+        0.41667,
+        1,
+        "smooth"
+       ],
+       [
+        2.25,
+        1,
+        "smooth"
+       ]
+      ],
+      "rot": [
+       [
+        -0.0,
+        0,
+        "smooth"
+       ],
+       [
+        0.41667,
+        0,
+        "smooth"
+       ],
+       [
+        2.25,
+        0,
+        "smooth"
+       ]
+      ],
+      "opacity": [
+       [
+        -0.0,
+        1,
+        "smooth"
+       ],
+       [
+        0.41667,
+        1,
+        "smooth"
+       ],
+       [
+        2.25,
+        1,
+        "smooth"
+       ]
+      ]
+     },
+     "fx": {
+      "blend": "multiply"
+     }
+    },
+    {
+     "id": "eddaf56d606d",
+     "type": "image",
+     "name": "黄版",
+     "x": 1196.3999999999999,
+     "y": 576,
+     "w": 462,
+     "h": 422.4,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0.4285714285714286,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "asset": "assets/6cb71f1f0053a594f9c6.png",
+      "fit": "contain",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "radius": 0,
+      "border": false,
+      "borderColor": "主题主色",
+      "borderWidth": 2.4
+     },
+     "anim": [],
+     "keys": {
+      "x": [
+       [
+        -0.0,
+        960,
+        "smooth"
+       ],
+       [
+        0.41667,
+        960,
+        "smooth"
+       ],
+       [
+        2.25,
+        1196.3999999999999,
+        "smooth"
+       ]
+      ],
+      "y": [
+       [
+        -0.0,
+        570,
+        "smooth"
+       ],
+       [
+        0.41667,
+        570,
+        "smooth"
+       ],
+       [
+        2.25,
+        576,
+        "smooth"
+       ]
+      ],
+      "scale": [
+       [
+        -0.0,
+        1,
+        "smooth"
+       ],
+       [
+        0.41667,
+        1,
+        "smooth"
+       ],
+       [
+        2.25,
+        1,
+        "smooth"
+       ]
+      ],
+      "rot": [
+       [
+        -0.0,
+        0,
+        "smooth"
+       ],
+       [
+        0.41667,
+        0,
+        "smooth"
+       ],
+       [
+        2.25,
+        0,
+        "smooth"
+       ]
+      ],
+      "opacity": [
+       [
+        -0.0,
+        1,
+        "smooth"
+       ],
+       [
+        0.41667,
+        1,
+        "smooth"
+       ],
+       [
+        2.25,
+        1,
+        "smooth"
+       ]
+      ]
+     },
+     "fx": {
+      "blend": "multiply"
+     }
+    },
+    {
+     "id": "044f183ee111",
+     "type": "image",
+     "name": "黑版",
+     "x": 1650,
+     "y": 576,
+     "w": 462,
+     "h": 422.4,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0.4285714285714286,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "asset": "assets/7a0353f2c8f9f8631e6e.png",
+      "fit": "contain",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "radius": 0,
+      "border": false,
+      "borderColor": "主题主色",
+      "borderWidth": 2.4
+     },
+     "anim": [],
+     "keys": {
+      "x": [
+       [
+        -0.0,
+        960,
+        "smooth"
+       ],
+       [
+        0.41667,
+        960,
+        "smooth"
+       ],
+       [
+        2.25,
+        1650,
+        "smooth"
+       ]
+      ],
+      "y": [
+       [
+        -0.0,
+        570,
+        "smooth"
+       ],
+       [
+        0.41667,
+        570,
+        "smooth"
+       ],
+       [
+        2.25,
+        576,
+        "smooth"
+       ]
+      ],
+      "scale": [
+       [
+        -0.0,
+        1,
+        "smooth"
+       ],
+       [
+        0.41667,
+        1,
+        "smooth"
+       ],
+       [
+        2.25,
+        1,
+        "smooth"
+       ]
+      ],
+      "rot": [
+       [
+        -0.0,
+        0,
+        "smooth"
+       ],
+       [
+        0.41667,
+        0,
+        "smooth"
+       ],
+       [
+        2.25,
+        0,
+        "smooth"
+       ]
+      ],
+      "opacity": [
+       [
+        -0.0,
+        1,
+        "smooth"
+       ],
+       [
+        0.41667,
+        1,
+        "smooth"
+       ],
+       [
+        2.25,
+        1,
+        "smooth"
+       ]
+      ]
+     },
+     "fx": {
+      "blend": "multiply"
+     }
+    },
+    {
+     "id": "45b3bfae5cc7",
+     "type": "text",
+     "name": "C  青",
+     "x": 288,
+     "y": 824.4,
+     "w": 324,
+     "h": 86.39999999999999,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 1.4,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "C  青",
+      "size": 48,
+      "weight": 700,
+      "family": "sans",
+      "color": "#136b79",
+      "align": "center",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": 1.365,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": 1.365,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "f83f0f0c47cd",
+     "type": "text",
+     "name": "M  品红",
+     "x": 744,
+     "y": 824.4,
+     "w": 324,
+     "h": 86.39999999999999,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 1.4,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "M  品红",
+      "size": 48,
+      "weight": 700,
+      "family": "sans",
+      "color": "#a83356",
+      "align": "center",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": 1.365,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": 1.365,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "f136b3f0135c",
+     "type": "text",
+     "name": "Y  黄",
+     "x": 1196.3999999999999,
+     "y": 824.4,
+     "w": 324,
+     "h": 86.39999999999999,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 1.4,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "Y  黄",
+      "size": 48,
+      "weight": 700,
+      "family": "sans",
+      "color": "#84600b",
+      "align": "center",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": 1.365,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": 1.365,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "8ebf76f7d5aa",
+     "type": "text",
+     "name": "K  黑",
+     "x": 1650,
+     "y": 824.4,
+     "w": 324,
+     "h": 86.39999999999999,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 1.4,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "K  黑",
+      "size": 48,
+      "weight": 700,
+      "family": "sans",
+      "color": "#32464c",
+      "align": "center",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": 1.365,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": 1.365,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "523ecb50c1f6",
+     "type": "text",
+     "name": "说明",
+     "x": 955.1999999999999,
+     "y": 975.5999999999999,
+     "w": 1704,
+     "h": 79.2,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "四块版各自决定对应油墨落在哪里、落多少。",
+      "size": 38.4,
+      "weight": 400,
+      "family": "sans",
+      "color": "次要文字",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "08ecf03692f3",
+   "name": "只移动一块版",
+   "duration": 6,
+   "style": "纸白",
+   "background": {
+    "type": "bgLegacy",
+    "props": {
+     "kind": "渐变",
+     "vignette": 0,
+     "grain": 0
+    },
+    "z": 1000000
+   },
+   "camera": {
+    "x": 0,
+    "y": 0,
+    "zoom": 1,
+    "keys": {
+     "x": [
+      [
+       0,
+       0,
+       "smooth"
+      ],
+      [
+       6,
+       0
+      ]
+     ],
+     "y": [
+      [
+       0,
+       0,
+       "smooth"
+      ],
+      [
+       6,
+       0
+      ]
+     ],
+     "zoom": [
+      [
+       0,
+       1,
+       "smooth"
+      ],
+      [
+       6,
+       1.035
+      ]
+     ]
+    },
+    "rot": 0,
+    "focus": 0,
+    "dof": 0,
+    "shake": 0
+   },
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.5,
+    "ease": "smooth"
+   },
+   "layers": [
+    {
+     "id": "59671d0736cd",
+     "type": "image",
+     "name": "青版",
+     "x": 1278,
+     "y": 561.6,
+     "w": 1170,
+     "h": 1006.8,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0.4285714285714286,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "asset": "assets/8f720810b9871b3e17c4.png",
+      "fit": "contain",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "radius": 0,
+      "border": false,
+      "borderColor": "主题主色",
+      "borderWidth": 2.4
+     },
+     "anim": [],
+     "keys": {},
+     "fx": {
+      "blend": "multiply"
+     }
+    },
+    {
+     "id": "3fb12d8632c6",
+     "type": "image",
+     "name": "品红版",
+     "x": 1278,
+     "y": 561.6,
+     "w": 1170,
+     "h": 1006.8,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0.4285714285714286,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "asset": "assets/0d41c0f11f3e092a099b.png",
+      "fit": "contain",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "radius": 0,
+      "border": false,
+      "borderColor": "主题主色",
+      "borderWidth": 2.4
+     },
+     "anim": [],
+     "keys": {
+      "x": [
+       [
+        -0.0,
+        1348.8,
+        "smooth"
+       ],
+       [
+        1.91667,
+        1348.8,
+        "smooth"
+       ],
+       [
+        4.45833,
+        1278,
+        "smooth"
+       ],
+       [
+        5.79167,
+        1278,
+        "smooth"
+       ]
+      ],
+      "y": [
+       [
+        -0.0,
+        526.8,
+        "smooth"
+       ],
+       [
+        1.91667,
+        526.8,
+        "smooth"
+       ],
+       [
+        4.45833,
+        561.6,
+        "smooth"
+       ],
+       [
+        5.79167,
+        561.6,
+        "smooth"
+       ]
+      ],
+      "scale": [
+       [
+        -0.0,
+        1,
+        "smooth"
+       ],
+       [
+        1.91667,
+        1,
+        "smooth"
+       ],
+       [
+        4.45833,
+        1,
+        "smooth"
+       ],
+       [
+        5.79167,
+        1,
+        "smooth"
+       ]
+      ],
+      "rot": [
+       [
+        -0.0,
+        0,
+        "smooth"
+       ],
+       [
+        1.91667,
+        0,
+        "smooth"
+       ],
+       [
+        4.45833,
+        0,
+        "smooth"
+       ],
+       [
+        5.79167,
+        0,
+        "smooth"
+       ]
+      ],
+      "opacity": [
+       [
+        -0.0,
+        1,
+        "smooth"
+       ],
+       [
+        1.91667,
+        1,
+        "smooth"
+       ],
+       [
+        4.45833,
+        1,
+        "smooth"
+       ],
+       [
+        5.79167,
+        1,
+        "smooth"
+       ]
+      ]
+     },
+     "fx": {
+      "blend": "multiply"
+     }
+    },
+    {
+     "id": "ceda10b128b6",
+     "type": "image",
+     "name": "黄版",
+     "x": 1278,
+     "y": 561.6,
+     "w": 1170,
+     "h": 1006.8,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0.4285714285714286,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "asset": "assets/6cb71f1f0053a594f9c6.png",
+      "fit": "contain",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "radius": 0,
+      "border": false,
+      "borderColor": "主题主色",
+      "borderWidth": 2.4
+     },
+     "anim": [],
+     "keys": {},
+     "fx": {
+      "blend": "multiply"
+     }
+    },
+    {
+     "id": "de8e03dc8bed",
+     "type": "image",
+     "name": "黑版",
+     "x": 1278,
+     "y": 561.6,
+     "w": 1170,
+     "h": 1006.8,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0.4285714285714286,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "asset": "assets/7a0353f2c8f9f8631e6e.png",
+      "fit": "contain",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "radius": 0,
+      "border": false,
+      "borderColor": "主题主色",
+      "borderWidth": 2.4
+     },
+     "anim": [],
+     "keys": {},
+     "fx": {
+      "blend": "multiply"
+     }
+    },
+    {
+     "id": "3dfab0e60507",
+     "type": "path",
+     "name": "纸面边线",
+     "x": 960,
+     "y": 124.8,
+     "w": 1716,
+     "h": 12,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "points": [
+       [
+        -0.0,
+        0.5
+       ],
+       [
+        1,
+        0.5
+       ]
+      ],
+      "smooth": false,
+      "closed": false,
+      "d": "",
+      "stroke": "次要文字",
+      "strokeWidth": 2.4,
+      "trackOpacity": 0.19,
+      "fill": "none",
+      "fillOpacity": 0,
+      "dash": false,
+      "flow": 0,
+      "arrowEnd": "none",
+      "arrowSize": 26,
+      "pulses": 0,
+      "pulseSpeed": 0.21666666666666667,
+      "pulseSize": 3,
+      "pulseColor": "accent2"
+     },
+     "anim": [],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "70ff15dc0f55",
+     "type": "text",
+     "name": "栏目",
+     "x": 370.8,
+     "y": 86.39999999999999,
+     "w": 540,
+     "h": 48,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "印刷  /  套准",
+      "size": 27.599999999999998,
+      "weight": 700,
+      "family": "sans",
+      "color": "次要文字",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "92415ffd1e70",
+     "type": "text",
+     "name": "标题",
+     "x": 453.59999999999997,
+     "y": 338.4,
+     "w": 738,
+     "h": 126,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "只挪一块版",
+      "size": 84,
+      "weight": 700,
+      "family": "sans",
+      "color": "正文色",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "6520f4643d5d",
+     "type": "text",
+     "name": "说明",
+     "x": 430.8,
+     "y": 546,
+     "w": 661.1999999999999,
+     "h": 186,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "品红版偏出去，\n羽毛边缘就会露出彩边。",
+      "size": 44.4,
+      "weight": 400,
+      "family": "sans",
+      "color": "次要文字",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "fe4b5a0bc23a",
+     "type": "path",
+     "name": "引线",
+     "x": 466.79999999999995,
+     "y": 516,
+     "w": 703.1999999999999,
+     "h": 564,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0.5,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "points": [
+       [
+        -0.0,
+        0.99
+       ],
+       [
+        0.56,
+        0.99
+       ],
+       [
+        0.95,
+        0.08
+       ],
+       [
+        1,
+        -0.0
+       ]
+      ],
+      "smooth": false,
+      "closed": false,
+      "d": "",
+      "stroke": "#985044",
+      "strokeWidth": 2.4,
+      "trackOpacity": 0.19,
+      "fill": "none",
+      "fillOpacity": 0,
+      "dash": false,
+      "flow": 0,
+      "arrowEnd": "none",
+      "arrowSize": 26,
+      "pulses": 0,
+      "pulseSpeed": 0.23636363636363636,
+      "pulseSize": 3,
+      "pulseColor": "#e6d3c1"
+     },
+     "anim": [],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "34dbdd6fcb1c",
+     "type": "text",
+     "name": "动作注记",
+     "x": 416.4,
+     "y": 894,
+     "w": 646.8,
+     "h": 86.39999999999999,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 2.7,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "品红版归位",
+      "size": 37.199999999999996,
+      "weight": 700,
+      "family": "sans",
+      "color": "主题辅色",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": 2.665,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": 2.665,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "5dffc53bcb6a",
+   "name": "把标记对齐",
+   "duration": 3.5,
+   "style": "纸白",
+   "background": {
+    "type": "bgLegacy",
+    "props": {
+     "kind": "渐变",
+     "vignette": 0,
+     "grain": 0
+    },
+    "z": 1000000
+   },
+   "camera": {
+    "x": 0,
+    "y": 0,
+    "zoom": 1,
+    "keys": {
+     "x": [
+      [
+       0,
+       0,
+       "smooth"
+      ],
+      [
+       3.5,
+       -12
+      ]
+     ],
+     "y": [
+      [
+       0,
+       0,
+       "smooth"
+      ],
+      [
+       3.5,
+       0
+      ]
+     ],
+     "zoom": [
+      [
+       0,
+       1,
+       "smooth"
+      ],
+      [
+       3.5,
+       1.065
+      ]
+     ]
+    },
+    "rot": 0,
+    "focus": 0,
+    "dof": 0,
+    "shake": 0
+   },
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.5,
+    "ease": "smooth"
+   },
+   "layers": [
+    {
+     "id": "787b3e3e5cbb",
+     "type": "image",
+     "name": "青版",
+     "x": 572.4,
+     "y": 548.4,
+     "w": 1080,
+     "h": 970.8,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0.4285714285714286,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "asset": "assets/8f720810b9871b3e17c4.png",
+      "fit": "contain",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "radius": 0,
+      "border": false,
+      "borderColor": "主题主色",
+      "borderWidth": 2.4
+     },
+     "anim": [],
+     "keys": {},
+     "fx": {
+      "blend": "multiply"
+     }
+    },
+    {
+     "id": "c2e16dbfa8a0",
+     "type": "image",
+     "name": "品红版",
+     "x": 572.4,
+     "y": 548.4,
+     "w": 1080,
+     "h": 970.8,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0.4285714285714286,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "asset": "assets/0d41c0f11f3e092a099b.png",
+      "fit": "contain",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "radius": 0,
+      "border": false,
+      "borderColor": "主题主色",
+      "borderWidth": 2.4
+     },
+     "anim": [],
+     "keys": {},
+     "fx": {
+      "blend": "multiply"
+     }
+    },
+    {
+     "id": "4f55afeb326e",
+     "type": "image",
+     "name": "黄版",
+     "x": 572.4,
+     "y": 548.4,
+     "w": 1080,
+     "h": 970.8,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0.4285714285714286,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "asset": "assets/6cb71f1f0053a594f9c6.png",
+      "fit": "contain",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "radius": 0,
+      "border": false,
+      "borderColor": "主题主色",
+      "borderWidth": 2.4
+     },
+     "anim": [],
+     "keys": {},
+     "fx": {
+      "blend": "multiply"
+     }
+    },
+    {
+     "id": "7ae46609da5a",
+     "type": "image",
+     "name": "黑版",
+     "x": 572.4,
+     "y": 548.4,
+     "w": 1080,
+     "h": 970.8,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0.4285714285714286,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "asset": "assets/7a0353f2c8f9f8631e6e.png",
+      "fit": "contain",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "radius": 0,
+      "border": false,
+      "borderColor": "主题主色",
+      "borderWidth": 2.4
+     },
+     "anim": [],
+     "keys": {},
+     "fx": {
+      "blend": "multiply"
+     }
+    },
+    {
+     "id": "e8ea75498503",
+     "type": "path",
+     "name": "纸面边线",
+     "x": 960,
+     "y": 124.8,
+     "w": 1716,
+     "h": 12,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "points": [
+       [
+        -0.0,
+        0.5
+       ],
+       [
+        1,
+        0.5
+       ]
+      ],
+      "smooth": false,
+      "closed": false,
+      "d": "",
+      "stroke": "次要文字",
+      "strokeWidth": 2.4,
+      "trackOpacity": 0.19,
+      "fill": "none",
+      "fillOpacity": 0,
+      "dash": false,
+      "flow": 0,
+      "arrowEnd": "none",
+      "arrowSize": 26,
+      "pulses": 0,
+      "pulseSpeed": 0.37142857142857144,
+      "pulseSize": 3,
+      "pulseColor": "accent2"
+     },
+     "anim": [],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "c8110f6524d0",
+     "type": "text",
+     "name": "栏目",
+     "x": 372,
+     "y": 86.39999999999999,
+     "w": 540,
+     "h": 48,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "印刷  /  套准标记",
+      "size": 27.599999999999998,
+      "weight": 700,
+      "family": "sans",
+      "color": "次要文字",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "a1f633dd50f9",
+     "type": "text",
+     "name": "结论",
+     "x": 1432.8,
+     "y": 478.79999999999995,
+     "w": 799.1999999999999,
+     "h": 270,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "标记重合，\n画也合上了。",
+      "size": 87.6,
+      "weight": 700,
+      "family": "sans",
+      "color": "正文色",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "1e8e0cb7ea41",
+     "type": "text",
+     "name": "解释",
+     "x": 1405.2,
+     "y": 750,
+     "w": 750,
+     "h": 168,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "四种墨落在预定的位置，\n就能叠出完整的羽色。",
+      "size": 44.4,
+      "weight": 400,
+      "family": "sans",
+      "color": "次要文字",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    },
+    {
+     "id": "afd07f539503",
+     "type": "text",
+     "name": "图注",
+     "x": 316.8,
+     "y": 982.8,
+     "w": 432,
+     "h": 50.4,
+     "rot": 0,
+     "scale": 1,
+     "opacity": 1,
+     "z": 0,
+     "start": 0,
+     "end": 0,
+     "hidden": false,
+     "props": {
+      "text": "原画  /  翠鸟",
+      "size": 26.4,
+      "weight": 400,
+      "family": "sans",
+      "color": "次要文字",
+      "align": "left",
+      "valign": "middle",
+      "lineHeight": 1.3,
+      "letterSpacing": 0,
+      "autoFit": true,
+      "markColor": "accent",
+      "markColor2": "accent2",
+      "markStyle": "color",
+      "revealMode": "fade",
+      "box": "none",
+      "boxColor": "panel",
+      "boxOpacity": 0.85,
+      "stroke": 0,
+      "strokeColor": "bg",
+      "rule": false,
+      "ruleColor": "",
+      "unit": 1.2
+     },
+     "anim": [
+      {
+       "preset": "fadeIn",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out"
+      },
+      {
+       "preset": "rise",
+       "at": -0.035,
+       "dur": 0.7,
+       "ease": "out",
+       "dist": 43.199999999999996,
+       "fade": 0
+      }
+     ],
+     "keys": {},
+     "fx": {},
+     "fixed": true
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "meta": {
+  "migratedFrom": "schema1",
+  "migratedAt": "2026-12-06T13:18:43.636Z",
+  "plateDevices": {}
+ }
+}

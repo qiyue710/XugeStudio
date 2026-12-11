@@ -1,0 +1,341 @@
+{
+  "schema": 1,
+  "name": "机械结构 · 入门工程",
+  "fps": 24,
+  "shots": [
+    {
+      "id": "062d8f5965f5",
+      "name": "分件与轴线",
+      "duration": 3,
+      "theme": "午夜青",
+      "bg": "渐变",
+      "camX": 16,
+      "camY": 0,
+      "zoom": 1.04,
+      "transition": "切换",
+      "layers": [
+        {
+          "id": "48b5b282be1d",
+          "kind": "particles",
+          "name": "微尘光场",
+          "x": 800,
+          "y": 450,
+          "w": 1600,
+          "h": 900,
+          "rot": 0,
+          "opacity": 0.33,
+          "color": "主题主色",
+          "start": 0,
+          "end": 0,
+          "intro": "淡入",
+          "ease": "缓入缓出",
+          "depth": 0.25,
+          "blend": "正常",
+          "visible": true,
+          "follow": "",
+          "orient": false,
+          "glow": 0.24,
+          "keys": [],
+          "p": {
+            "count": 92,
+            "speed": 0.25,
+            "angle": -30,
+            "seed": 7,
+            "streak": 0.6
+          }
+        },
+        {
+          "id": "f8c0125e0bc7",
+          "kind": "model",
+          "name": "密封接头",
+          "x": 1060,
+          "y": 441,
+          "w": 1065,
+          "h": 800,
+          "rot": 0,
+          "opacity": 1,
+          "color": "主题主色",
+          "start": 0,
+          "end": 0,
+          "intro": "直接",
+          "ease": "缓入缓出",
+          "depth": 1,
+          "blend": "正常",
+          "visible": true,
+          "follow": "",
+          "orient": false,
+          "glow": 0.24,
+          "keys": [],
+          "p": {
+            "asset": "assets/dde65353b958a1ba2f13.glb",
+            "parts": [
+              [
+                "socket",
+                -1.2
+              ],
+              [
+                "seal",
+                -0.4
+              ],
+              [
+                "spacer",
+                0.35
+              ],
+              [
+                "collar",
+                1.2
+              ]
+            ],
+            "axis": "X",
+            "spread": 1,
+            "camera": 35,
+            "orbit": -17,
+            "elev": 23,
+            "rig": "冷暖轮廓",
+            "surface": "原材质",
+            "quality": "标准"
+          }
+        },
+        {
+          "id": "0056b9ae9afd",
+          "kind": "text",
+          "name": "结构解剖",
+          "x": 318,
+          "y": 205,
+          "w": 480,
+          "h": 72,
+          "rot": 0,
+          "opacity": 1,
+          "color": "主题主色",
+          "start": 0,
+          "end": 0,
+          "intro": "淡入",
+          "ease": "缓入缓出",
+          "depth": 0,
+          "blend": "正常",
+          "visible": true,
+          "follow": "",
+          "orient": false,
+          "glow": 0.24,
+          "keys": [],
+          "p": {
+            "text": "结构解剖",
+            "size": 28,
+            "weight": "粗体",
+            "align": "左",
+            "rule": true
+          }
+        },
+        {
+          "id": "737ed406fd45",
+          "kind": "text",
+          "name": "密封接头",
+          "x": 375,
+          "y": 337,
+          "w": 605,
+          "h": 145,
+          "rot": 0,
+          "opacity": 1,
+          "color": "象牙白",
+          "start": 0,
+          "end": 0,
+          "intro": "浮起",
+          "ease": "缓入缓出",
+          "depth": 0.25,
+          "blend": "正常",
+          "visible": true,
+          "follow": "",
+          "orient": false,
+          "glow": 0.24,
+          "keys": [],
+          "p": {
+            "text": "密封接头",
+            "size": 109,
+            "weight": "粗体",
+            "align": "左",
+            "rule": false
+          }
+        },
+        {
+          "id": "90263b549f2b",
+          "kind": "text",
+          "name": "同一根轴线上的四个部件，",
+          "x": 356,
+          "y": 494,
+          "w": 558,
+          "h": 129,
+          "rot": 0,
+          "opacity": 1,
+          "color": "灰蓝",
+          "start": 0,
+          "end": 0,
+          "intro": "淡入",
+          "ease": "缓入缓出",
+          "depth": 0.25,
+          "blend": "正常",
+          "visible": true,
+          "follow": "",
+          "orient": false,
+          "glow": 0.24,
+          "keys": [],
+          "p": {
+            "text": "同一根轴线上的四个部件，\n拆开后看见密封环的位置。",
+            "size": 33,
+            "weight": "常规",
+            "align": "左",
+            "rule": false
+          }
+        },
+        {
+          "id": "0b97eae9a369",
+          "kind": "text",
+          "name": "座体   /   密封环   /   隔圈 ",
+          "x": 450,
+          "y": 788,
+          "w": 750,
+          "h": 65,
+          "rot": 0,
+          "opacity": 1,
+          "color": "主题辅色",
+          "start": 0,
+          "end": 0,
+          "intro": "淡入",
+          "ease": "缓入缓出",
+          "depth": 0,
+          "blend": "正常",
+          "visible": true,
+          "follow": "",
+          "orient": false,
+          "glow": 0.24,
+          "keys": [],
+          "p": {
+            "text": "座体   /   密封环   /   隔圈   /   压套",
+            "size": 24,
+            "weight": "常规",
+            "align": "左",
+            "rule": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "049c4a3a40ec",
+      "name": "关系与流动",
+      "duration": 4,
+      "theme": "深海蓝",
+      "bg": "精密网格",
+      "camX": 0,
+      "camY": 0,
+      "zoom": 1.06,
+      "transition": "叠化",
+      "layers": [
+        {
+          "id": "9fa2816e7ff0",
+          "kind": "graph",
+          "name": "分拣路径",
+          "x": 820,
+          "y": 510,
+          "w": 1410,
+          "h": 525,
+          "rot": 0,
+          "opacity": 1,
+          "color": "主题主色",
+          "start": 0,
+          "end": 0,
+          "intro": "淡入",
+          "ease": "缓入缓出",
+          "depth": 1,
+          "blend": "正常",
+          "visible": true,
+          "follow": "",
+          "orient": false,
+          "glow": 0.24,
+          "keys": [],
+          "p": {
+            "nodes": [
+              [
+                "a",
+                "来件"
+              ],
+              [
+                "b",
+                "读取标签"
+              ],
+              [
+                "c",
+                "东线"
+              ],
+              [
+                "d",
+                "西线"
+              ]
+            ],
+            "edges": [
+              [
+                "a",
+                "b",
+                1
+              ],
+              [
+                "b",
+                "c",
+                2
+              ],
+              [
+                "b",
+                "d",
+                2
+              ]
+            ],
+            "layout": "横向",
+            "radius": 1
+          }
+        },
+        {
+          "id": "eee7563148ec",
+          "kind": "text",
+          "name": "一个节点，两个去向。",
+          "x": 750,
+          "y": 165,
+          "w": 1320,
+          "h": 135,
+          "rot": 0,
+          "opacity": 1,
+          "color": "象牙白",
+          "start": 0,
+          "end": 0,
+          "intro": "淡入",
+          "ease": "缓入缓出",
+          "depth": 1,
+          "blend": "正常",
+          "visible": true,
+          "follow": "",
+          "orient": false,
+          "glow": 0.24,
+          "keys": [],
+          "p": {
+            "text": "一个节点，两个去向。",
+            "size": 78,
+            "weight": "粗体",
+            "align": "左",
+            "rule": false
+          }
+        }
+      ]
+    }
+  ],
+  "assets": {
+    "assets/dde65353b958a1ba2f13.glb": {
+      "name": "coupling.glb",
+      "kind": "model"
+    }
+  },
+  "audio": "",
+  "audioStart": 0,
+  "audioVolume": 1,
+  "plateDevices": {
+    "a58718e16565b217d6e10b7a475a8fd18f30884793faa559616f66c33c60bfc0": [
+      "CPU"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><title>组件目录</title></head><body>
+<script type="module">
+// 导出组件注册表（供生成《组件目录》与《AI 场景规范》使用；扩展组件同样会被收录）
+import * as XE from './engine/index.js';
+window.catalog = async () => {
+  try { const lib = await (await fetch('/api/library')).json(); await XE.loadExtensions(lib.extensions || []); } catch (e) {}
+  const comps = XE.components().map(c => ({ type: c.type, name: c.name, category: c.category, desc: c.desc || '', aliases: c.aliases || [], size: c.size, background: !!c.background, container: !!c.container,
+    props: c.props.filter(p => !p.hidden).map(p => ({ key: p.key, label: p.label, type: p.type, default: p.default, min: p.min, max: p.max, options: p.options, labels: p.labels, columns: p.columns, kind: p.kind, anim: !!p.anim })) }));
+  const presets = Object.entries(XE.PRESETS).map(([k, p]) => ({ id: k, name: p.name, group: p.group, dur: p.dur, opts: (p.opts || []).map(o => ({ key: o.key, label: o.label, type: o.type, default: o.default, options: o.options, labels: o.labels })) }));
+  const styles = Object.entries(XE.STYLES).map(([k, s]) => ({ id: k, dark: s.dark, colors: s.colors }));
+  return { version: XE.VERSION, components: comps, presets, eases: XE.EASE_NAMES, transitions: XE.TRANSITIONS, tokens: XE.TOKENS, styles, baseAnim: XE.BASE_ANIM_NAMES };
+};
+window.catalogReady = true;
+</script></body></html>
